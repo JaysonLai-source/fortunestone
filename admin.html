@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>内容管理 — Fortune Stone</title>
+<style>
+:root{
+  --bg:#1a1d23;--card:#22262e;--border:#333a45;--text:#e0e0e8;--muted:#8890a0;
+  --blue:#00a0e9;--accent:#f58220;--green:#10b981;--red:#ef4444;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+h2{font-size:1.25rem;font-weight:700}
+h3{font-size:1rem;font-weight:600}
+
+/* Top bar */
+.topbar{background:#16181d;border-bottom:1px solid var(--border);padding:10px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.topbar .logo{font-weight:700;font-size:1rem}.topbar .logo span{color:var(--blue)}
+.topbar-actions{display:flex;gap:8px;align-items:center}
+.ping-dot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;margin-right:4px}
+.ping-dot.off{background:var(--red)}
+
+.btn{display:inline-flex;align-items:center;gap:5px;padding:7px 16px;border-radius:7px;font-size:0.82rem;font-weight:600;cursor:pointer;border:none;font-family:inherit;white-space:nowrap;transition:all 0.15s}
+.btn-accent{background:var(--accent);color:#fff}.btn-accent:hover{filter:brightness(1.15)}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{filter:brightness(1.15)}
+.btn-green{background:var(--green);color:#fff}.btn-green:hover{filter:brightness(1.15)}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--border)}.btn-outline:hover{background:rgba(255,255,255,0.03)}
+.btn-danger{background:var(--red);color:#fff}.btn-danger:hover{filter:brightness(1.15)}
+.btn-sm{padding:5px 10px;font-size:0.75rem}.btn-xs{padding:3px 8px;font-size:0.7rem;border-radius:5px}
+
+.container{max-width:1440px;margin:0 auto;padding:20px}
+
+/* Tabs */
+.tabs{display:flex;gap:0;margin-bottom:20px;border-bottom:1px solid var(--border)}
+.tab{padding:10px 22px;cursor:pointer;color:var(--muted);font-size:0.9rem;border-bottom:2px solid transparent;transition:all 0.15s;user-select:none;display:flex;align-items:center;gap:6px}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--blue);border-bottom-color:var(--blue)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
+.stat{background:var(--card);border-radius:10px;padding:16px;border:1px solid var(--border);text-align:center}
+.stat .num{font-size:1.8rem;font-weight:700;color:var(--blue)}
+.stat .lbl{font-size:0.78rem;color:var(--muted);margin-top:3px}
+
+/* Toolbar */
+.toolbar{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
+.toolbar input,.toolbar select{padding:7px 12px;background:#16181d;border:1px solid var(--border);border-radius:7px;color:var(--text);font-size:0.82rem;font-family:inherit;outline:none}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--blue)}
+
+/* Card */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--border);transition:all 0.15s}
+.card:hover{border-color:var(--blue)}
+.card-top{display:flex;gap:10px}
+.card-img{width:110px;height:82px;background:#16181d;border-radius:7px;flex-shrink:0;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;cursor:pointer;border:1px solid var(--border)}
+.card-img:hover{border-color:var(--accent)}
+.card-img img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.card-img .no-img{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:0.68rem;text-align:center;line-height:1.3;z-index:0}
+.card-body{flex:1;min-width:0}
+.card-body h4{font-size:0.88rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card-body .meta{font-size:0.72rem;color:var(--muted);margin-top:2px}
+.card-body .desc{font-size:0.76rem;color:var(--muted);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-actions{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.hot-tag{position:absolute;top:4px;right:4px;background:var(--accent);color:#fff;font-size:0.6rem;padding:1px 6px;border-radius:6px;font-weight:700}
+
+/* Modal */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.65);z-index:200;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal{background:var(--card);border-radius:14px;padding:24px;width:100%;max-width:700px;max-height:90vh;overflow-y:auto;border:1px solid var(--border)}
+.modal h2{font-size:1.1rem;margin-bottom:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
+.form-row.single{grid-template-columns:1fr}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-size:0.78rem;font-weight:600;margin-bottom:4px;color:var(--muted)}
+.fg input,.fg select,.fg textarea{width:100%;padding:8px 12px;background:#16181d;border:1px solid var(--border);border-radius:7px;color:var(--text);font-size:0.85rem;font-family:inherit;outline:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--blue)}
+.fg textarea{min-height:65px;resize:vertical}
+
+/* Image picker grid */
+.picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px;max-height:260px;overflow-y:auto;padding:8px;background:#16181d;border-radius:8px;margin-top:4px}
+.picker-item{aspect-ratio:4/3;background:#0d0e12;border-radius:6px;cursor:pointer;overflow:hidden;border:3px solid transparent;transition:all 0.15s;display:flex;align-items:center;justify-content:center}
+.picker-item:hover{border-color:var(--accent);transform:scale(1.03)}
+.picker-item.selected{border-color:var(--green)}
+.picker-item img{width:100%;height:100%;object-fit:cover}
+.picker-item .empty{color:var(--muted);font-size:0.65rem;text-align:center;line-height:1.3}
+.picker-empty{grid-column:1/-1;text-align:center;padding:30px;color:var(--muted);font-size:0.85rem}
+
+/* Toast */
+.toast{position:fixed;bottom:20px;right:20px;z-index:9999;padding:10px 18px;border-radius:8px;color:#fff;font-weight:600;font-size:0.8rem;animation:slideIn 0.3s}
+@keyframes slideIn{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
+.toast-ok{background:var(--green)}.toast-err{background:var(--red)}
+
+@media(max-width:768px){.card-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.container{padding:12px}.tabs{overflow-x:auto}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">Fortune<span>Stone</span> · 内容管理</div>
+  <div class="topbar-actions">
+    <span id="ping-status"><span class="ping-dot off"></span> 服务器未连接</span>
+    <button class="btn btn-outline btn-sm" onclick="window.open('/','_blank')">🔗 预览网站</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="tabs">
+    <div class="tab active" data-tab="products">📦 产品管理</div>
+    <div class="tab" data-tab="certs">📜 证书管理</div>
+    <div class="tab" data-tab="news">📰 新闻管理</div>
+    <div class="tab" data-tab="site-images">🏠 网站图片</div>
+  </div>
+  <div id="content"><div style="text-align:center;padding:60px;color:var(--muted)">加载中...</div></div>
+</div>
+
+<!-- Hidden file input -->
+<input type="file" id="file-input" style="display:none" accept="image/*" multiple>
+
+<script>
+/* ════════════════════════════════════════════
+   MCM Admin Panel — Talks to server.py API
+   ════════════════════════════════════════════ */
+
+const API = '';
+let products=[], certs=[], newsList=[];
+
+// ── Init ──
+(async function init(){
+  setupTabs();
+  const ok = await ping();
+  if (ok) await loadAll();
+  renderPage();
+})();
+
+async function api(method, url, body) {
+  const opts = {method};
+  if (body !== undefined) {
+    opts.headers = {'Content-Type': 'application/json'};
+    opts.body = JSON.stringify(body);
+  }
+  const r = await fetch(API + url, opts);
+  if (!r.ok) {
+    const err = await r.json().catch(()=>({error: r.statusText}));
+    throw new Error(err.error || r.statusText);
+  }
+  return r.json();
+}
+
+async function apiUpload(folder, file, targetName) {
+  const fd = new FormData();
+  fd.append('file', file);
+  let url = `${API}/api/upload?folder=${encodeURIComponent(folder)}`;
+  if (targetName) url += `&name=${encodeURIComponent(targetName)}`;
+  const r = await fetch(url, {method:'POST',body:fd});
+  if (!r.ok) {
+    const err = await r.json().catch(()=>({error: r.statusText}));
+    throw new Error(err.error || r.statusText);
+  }
+  return r.json();
+}
+
+async function ping() {
+  try {
+    await api('GET','/api/ping');
+    document.getElementById('ping-status').innerHTML = '<span class="ping-dot"></span> 服务器已连接';
+    return true;
+  } catch(e) {
+    document.getElementById('ping-status').innerHTML = '<span class="ping-dot off"></span> 服务器未连接';
+    return false;
+  }
+}
+
+async function loadAll() {
+  try {
+    [products, certs, newsList] = await Promise.all([
+      api('GET','/api/data?file=data/products.json'),
+      api('GET','/api/data?file=data/certs.json'),
+      api('GET','/api/data?file=news/news-list.json')
+    ]);
+  } catch(e) { toast('加载数据失败: '+e.message,'err'); }
+}
+
+async function loadImages(folder) {
+  try { return await api('GET',`/api/images?folder=${encodeURIComponent(folder)}`); }
+  catch(e) { return []; }
+}
+
+// ── Tabs ──
+function setupTabs() {
+  document.querySelectorAll('.tab').forEach(t => {
+    t.addEventListener('click',()=>{
+      document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+      t.classList.add('active');
+      renderPage();
+    });
+  });
+}
+function activeTab(){ return document.querySelector('.tab.active')?.dataset.tab||'products'; }
+
+// ── Render ──
+async function renderPage() {
+  const tab = activeTab();
+  if (tab==='products') await renderProducts();
+  else if (tab==='certs') await renderCerts();
+  else if (tab==='news') await renderNews();
+  else if (tab==='site-images') await renderSiteImages();
+}
+
+// ══════════ PRODUCTS ══════════
+let productImages = [];
+
+async function renderProducts() {
+  productImages = await loadImages('images/products');
+  const catNames = {travertine:'洞石纹',wood:'木纹',litchi:'荔枝纹',limestone:'石灰石纹',slate:'板岩纹',linen:'亚麻编织纹'};
+  const featured = products.filter(p=>p.featured).length;
+
+  let html = `
+    <div class="stats">
+      <div class="stat"><div class="num">${products.length}</div><div class="lbl">产品总数</div></div>
+      <div class="stat"><div class="num">${featured}</div><div class="lbl">热门产品</div></div>
+      <div class="stat"><div class="num">${productImages.length}</div><div class="lbl">可用图片</div></div>
+      <div class="stat"><div class="num">6</div><div class="lbl">纹理系列</div></div>
+    </div>
+    <div class="toolbar">
+      <select id="pf" onchange="renderProducts()">
+        <option value="all">全部纹理</option>${Object.entries(catNames).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}
+      </select>
+      <input type="text" id="ps" placeholder="搜索产品..." oninput="filterProducts()" style="width:180px">
+      <button class="btn btn-accent btn-sm" onclick="addProduct()">+ 添加产品</button>
+      <button class="btn btn-accent btn-sm" onclick="uploadProductImage()">📤 上传产品图片</button>
+      <button class="btn btn-green btn-sm" onclick="saveProducts()">💾 保存产品数据</button>
+    </div>
+    <div class="card-grid" id="prod-grid">`;
+
+  let list = products;
+  const pf = document.getElementById('pf')?.value||'all';
+  const ps = (document.getElementById('ps')?.value||'').toLowerCase();
+  if (pf!=='all') list = list.filter(p=>p.category===pf);
+  if (ps) list = list.filter(p=>p.name.toLowerCase().includes(ps)||p.description.toLowerCase().includes(ps));
+
+  html += list.map(p => {
+    const imgName = p.image.split('/').pop();
+    const imgPath = p.image;
+    return `
+    <div class="card" data-id="${p.id}">
+      <div class="card-top">
+        <div class="card-img" onclick="showImagePicker('${p.id}','image','${escAttr(imgPath)}')" title="点击选择产品图片">
+          ${p.featured?'<span class="hot-tag">HOT</span>':''}
+          <span class="no-img">📷<br>${imgName}</span>
+        </div>
+        <div class="card-body">
+          <h4>${esc(p.name)}</h4>
+          <div class="meta">${catNames[p.category]||p.category} · ${p.id}</div>
+          <div class="desc">${esc(p.description)}</div>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-outline btn-xs" onclick="editProductModal('${p.id}')">✏️ 编辑信息</button>
+        <button class="btn btn-outline btn-xs" onclick="showImagePicker('${p.id}','image','${escAttr(imgPath)}')">🖼️ 换图片</button>
+        <button class="btn btn-outline btn-xs" onclick="toggleHot('${p.id}')">${p.featured?'⭐取消热门':'☆设为热门'}</button>
+        <button class="btn btn-danger btn-xs" onclick="deleteProduct('${p.id}')">🗑️ 删除</button>
+      </div>
+    </div>`;
+  }).join('');
+
+  html += `</div><p style="margin-top:10px;color:var(--muted);font-size:0.78rem">显示 ${list.length} / ${products.length} 款产品</p>`;
+  document.getElementById('content').innerHTML = html;
+}
+
+function filterProducts(){ renderProducts(); }
+
+// ── Image Picker Modal ──
+let _pickerCallback = null;
+
+function showImagePicker(prodId, field, currentPath) {
+  const p = products.find(x=>x.id===prodId);
+  if (!p) return;
+  const folder = currentPath.substring(0, currentPath.lastIndexOf('/'));
+
+  loadImages(folder).then(imgs => {
+    const overlay = document.createElement('div');
+    overlay.className = 'modal-overlay';
+    overlay.innerHTML = `
+      <div class="modal" style="max-width:600px">
+        <h2>🖼️ 选择图片 — ${esc(p.name)}</h2>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath}</p>
+        <div class="picker-grid" id="picker-grid">
+          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片<br><small>请先上传图片到 ${folder}/</small></div>` : ''}
+          ${imgs.map(img => `
+            <div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')">
+              <img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'">
+            </div>`).join('')}
+        </div>
+        <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefresh('${folder}','${prodId}','${field}')">📤 上传新图片到此文件夹</button>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-accent btn-sm" onclick="confirmPick('${prodId}','${field}')">✅ 确认选择</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(overlay);
+    overlay.addEventListener('click', e => { if (e.target===overlay) overlay.remove(); });
+    window._pickerSelected = currentPath;
+  });
+}
+
+function selectPickerItem(el, path) {
+  document.querySelectorAll('.picker-item').forEach(x=>x.classList.remove('selected'));
+  el.classList.add('selected');
+  window._pickerSelected = path;
+}
+
+function confirmPick(prodId, field) {
+  const p = products.find(x=>x.id===prodId);
+  if (!p||!window._pickerSelected) return;
+  p[field] = window._pickerSelected;
+  if (field==='image') {
+    // auto-update scenes paths to same folder convention
+    const base = p.image.replace(/\.(jpg|jpeg|png)$/i,'');
+    p.scenes = [base+'-scene1.jpg', base+'-scene2.jpg'];
+  }
+  saveProducts().then(() => {
+    document.querySelector('.modal-overlay')?.remove();
+    renderPage();
+    toast('✅ 图片已更新','ok');
+  });
+}
+
+async function uploadAndRefresh(folder, prodId, field) {
+  await uploadToFolder(folder);
+  // Re-open picker with fresh images
+  document.querySelector('.modal-overlay')?.remove();
+  const p = products.find(x=>x.id===prodId);
+  if (p) showImagePicker(prodId, field, p[field]);
+}
+
+async function uploadProductImage() {
+  await uploadToFolder('images/products');
+  renderPage();
+  toast('✅ 上传完成','ok');
+}
+
+async function uploadToFolder(folder) {
+  return new Promise((resolve) => {
+    const input = document.getElementById('file-input');
+    input.value = '';
+    input.accept = 'image/*';
+    input.onchange = async () => {
+      const files = Array.from(input.files);
+      if (files.length===0) { resolve(); return; }
+      try {
+        let totalBefore = 0, totalAfter = 0;
+        for (const f of files) {
+          totalBefore += f.size;
+          const compressed = await compressImage(f);
+          totalAfter += compressed.size;
+          await apiUpload(folder, compressed);
+        }
+        const pct = Math.round((1 - totalAfter/totalBefore) * 100);
+        toast(`✅ 已上传 ${files.length} 个文件，压缩 ${pct}% (${formatKB(totalBefore)}→${formatKB(totalAfter)})`,'ok');
+      } catch(e) { toast('上传失败: '+e.message,'err'); }
+      resolve();
+    };
+    input.click();
+  });
+}
+
+// ── Product Edit Modal ──
+function editProductModal(id) {
+  const p = products.find(x=>x.id===id); if (!p) return;
+  const overlay = document.createElement('div'); overlay.className='modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal">
+      <h2>✏️ 编辑产品</h2>
+      <div class="form-row">
+        <div class="fg"><label>产品名称</label><input id="en" value="${esc(p.name)}"></div>
+        <div class="fg"><label>纹理分类</label><select id="ec">${['travertine','wood','litchi','limestone','slate','linen'].map(c=>`<option value="${c}" ${p.category===c?'selected':''}>${c}</option>`).join('')}</select></div>
+      </div>
+      <div class="fg"><label>描述</label><textarea id="ed">${esc(p.description)}</textarea></div>
+      <div class="form-row">
+        <div class="fg"><label>规格尺寸</label><input id="esz" value="${esc(p.specs.size)}"></div>
+        <div class="fg"><label>厚度</label><input id="eth" value="${esc(p.specs.thickness)}"></div>
+        <div class="fg"><label>重量</label><input id="ewt" value="${esc(p.specs.weight)}"></div>
+      </div>
+      <div class="form-row">
+        <div class="fg"><label>防火等级</label><input id="efr" value="${esc(p.specs.fireRating)}"></div>
+        <div class="fg"><label>颜色</label><input id="eco" value="${esc(p.specs.color)}"></div>
+        <div class="fg"><label>表面</label><input id="efi" value="${esc(p.specs.finish)}"></div>
+      </div>
+      <div class="fg"><label>设为热门产品</label><select id="eh"><option value="0" ${p.featured?'':'selected'}>否</option><option value="1" ${p.featured?'selected':''}>是 ⭐</option></select></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+        <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+        <button class="btn btn-accent btn-sm" onclick="saveProductEdit('${id}')">💾 保存</button>
+      </div>
+    </div>`;
+  document.body.appendChild(overlay);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
+}
+
+function saveProductEdit(id) {
+  const p = products.find(x=>x.id===id); if(!p) return;
+  p.name = document.getElementById('en')?.value||p.name;
+  p.category = document.getElementById('ec')?.value||p.category;
+  p.description = document.getElementById('ed')?.value||p.description;
+  p.specs.size = document.getElementById('esz')?.value||p.specs.size;
+  p.specs.thickness = document.getElementById('eth')?.value||p.specs.thickness;
+  p.specs.weight = document.getElementById('ewt')?.value||p.specs.weight;
+  p.specs.fireRating = document.getElementById('efr')?.value||p.specs.fireRating;
+  p.specs.color = document.getElementById('eco')?.value||p.specs.color;
+  p.specs.finish = document.getElementById('efi')?.value||p.specs.finish;
+  p.featured = document.getElementById('eh')?.value==='1';
+  const catLabels = {travertine:'Travertine Texture',wood:'Wood Texture',litchi:'Litchi Texture',limestone:'Limestone Texture',slate:'Slate Texture',linen:'Linen Weaving Texture'};
+  p.categoryLabel = catLabels[p.category]||p.categoryLabel;
+  saveProducts().then(()=>{
+    document.querySelector('.modal-overlay')?.remove();
+    renderPage();
+    toast('✅ 已保存','ok');
+  });
+}
+
+function toggleHot(id) {
+  const p = products.find(x=>x.id===id); if(p){p.featured=!p.featured;saveProducts().then(()=>renderPage());}
+}
+
+function addProduct() {
+  const cats = ['travertine','wood','litchi','limestone','slate','linen'];
+  const catLabels = {travertine:'Travertine Texture',wood:'Wood Texture',litchi:'Litchi Texture',limestone:'Limestone Texture',slate:'Slate Texture',linen:'Linen Weaving Texture'};
+  // Auto-generate ID
+  let maxN = 0;
+  products.forEach(p => { const m = p.id.match(/\d+/); if (m) maxN = Math.max(maxN, parseInt(m[0])); });
+  const id = 'product-' + String(maxN + 1).padStart(2, '0');
+  const cat = cats[0];
+  products.push({
+    id, name: 'New Product', category: cat, categoryLabel: catLabels[cat],
+    description: 'Product description here.',
+    specs: { size: '1200×600mm', thickness: '2-4mm', weight: '3-5 kg/m²', fireRating: 'A2', color: 'Natural', finish: 'Matte' },
+    image: 'images/products/' + id + '.jpg',
+    scenes: ['images/products/scenes/' + id + '-scene1.jpg', 'images/products/scenes/' + id + '-scene2.jpg'],
+    featured: false
+  });
+  saveProducts().then(() => renderPage());
+}
+
+function deleteProduct(id) {
+  if (!confirm('确定删除该产品？此操作需点击"保存产品数据"生效。')) return;
+  products = products.filter(x => x.id !== id);
+  saveProducts().then(() => renderPage());
+}
+
+async function saveProducts() {
+  await api('PUT','/api/data?file=data/products.json',products);
+  toast('💾 产品数据已保存','ok');
+}
+
+// ══════════ CERTS ══════════
+async function renderCerts() {
+  let html = `
+    <div class="toolbar">
+      <button class="btn btn-accent btn-sm" onclick="addCert()">+ 添加证书</button>
+      <button class="btn btn-green btn-sm" onclick="saveCerts()">💾 保存</button>
+    </div>
+    <div class="card-grid">`;
+
+  for (const c of certs) {
+    html += `
+    <div class="card">
+      <div class="card-top">
+        <div class="card-img" onclick="showCertImagePicker('${c.id}','${escAttr(c.image)}')" title="点击选择证书图片">
+          <span class="no-img">📜<br>${c.image.split('/').pop()}</span>
+        </div>
+        <div class="card-body">
+          <h4>${esc(c.name)}</h4>
+          <div class="desc">${esc(c.desc)}</div>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-outline btn-xs" onclick="editCertModal('${c.id}')">✏️ 编辑</button>
+        <button class="btn btn-outline btn-xs" onclick="showCertImagePicker('${c.id}','${escAttr(c.image)}')">🖼️ 换图片</button>
+        <button class="btn btn-danger btn-xs" onclick="deleteCert('${c.id}')">🗑️ 删除</button>
+      </div>
+    </div>`;
+  }
+
+  html += `</div>`;
+  document.getElementById('content').innerHTML = html;
+}
+
+function showCertImagePicker(certId, currentPath) {
+  const folder = 'images/certs';
+  loadImages(folder).then(imgs => {
+    const overlay = document.createElement('div'); overlay.className='modal-overlay';
+    overlay.innerHTML = `
+      <div class="modal" style="max-width:600px">
+        <h2>🖼️ 选择证书图片</h2>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath}</p>
+        <div class="picker-grid">
+          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片</div>` : ''}
+          ${imgs.map(img => `<div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')"><img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'"></div>`).join('')}
+        </div>
+        <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshCert('${folder}','${certId}')">📤 上传新图片</button>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-accent btn-sm" onclick="confirmCertPick('${certId}')">✅ 确认选择</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(overlay);
+    overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
+    window._pickerSelected = currentPath;
+  });
+}
+
+function confirmCertPick(certId) {
+  const c = certs.find(x=>x.id===certId);
+  if (!c||!window._pickerSelected) return;
+  c.image = window._pickerSelected;
+  saveCerts().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();toast('✅ 已更新','ok');});
+}
+
+async function uploadAndRefreshCert(folder, certId) {
+  await uploadToFolder(folder);
+  document.querySelector('.modal-overlay')?.remove();
+  const c = certs.find(x=>x.id===certId);
+  if (c) showCertImagePicker(certId, c.image);
+}
+
+function addCert() {
+  const id = 'cert-'+String(certs.length+1).padStart(2,'0');
+  certs.push({id,name:'新证书',image:'images/certs/'+id+'.jpg',desc:'证书描述'});
+  saveCerts().then(()=>renderPage());
+}
+
+function editCertModal(id) {
+  const c = certs.find(x=>x.id===id); if(!c) return;
+  const overlay = document.createElement('div'); overlay.className='modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal"><h2>编辑证书</h2>
+      <div class="fg"><label>名称</label><input id="cn" value="${esc(c.name)}"></div>
+      <div class="fg"><label>描述</label><textarea id="cd">${esc(c.desc)}</textarea></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+        <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+        <button class="btn btn-accent btn-sm" onclick="saveCertEdit('${id}')">保存</button></div></div>`;
+  document.body.appendChild(overlay);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
+}
+
+function saveCertEdit(id) {
+  const c = certs.find(x=>x.id===id); if(!c)return;
+  c.name = document.getElementById('cn')?.value||c.name;
+  c.desc = document.getElementById('cd')?.value||c.desc;
+  saveCerts().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();});
+}
+
+function deleteCert(id) {
+  if(!confirm('确定删除？'))return;
+  certs=certs.filter(x=>x.id!==id);
+  saveCerts().then(()=>renderPage());
+}
+
+async function saveCerts() {
+  await api('PUT','/api/data?file=data/certs.json',certs);
+  toast('💾 证书数据已保存','ok');
+}
+
+// ══════════ NEWS ══════════
+async function renderNews() {
+  let html = `
+    <div class="toolbar">
+      <button class="btn btn-accent btn-sm" onclick="addNews()">+ 添加新闻</button>
+      <button class="btn btn-accent btn-sm" onclick="uploadNewsImage()">📤 上传新闻封面图</button>
+      <button class="btn btn-green btn-sm" onclick="saveNews()">💾 保存</button>
+    </div>
+    <div class="card-grid">`;
+
+  for (const n of newsList) {
+    const imgName = (n.image||'').split('/').pop() || 'no-image';
+    const imgUrl = n.image ? n.image + '?t=' + Date.now() : '';
+    html += `
+    <div class="card">
+      <div class="card-top">
+        <div class="card-img" onclick="showNewsImagePicker('${n.id}','${escAttr(n.image||'')}')" title="点击选择封面图">
+          ${imgUrl ? `<img src="${imgUrl}" alt="" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover">` : ''}
+          <span class="no-img">📷<br>${imgName}</span>
+        </div>
+        <div class="card-body" style="flex:1">
+          <h4>${esc(n.title)}</h4>
+          <div class="meta">📅 ${n.date} · 🏷️ ${esc(n.tag)} · 📄 ${n.docx}</div>
+          <div class="desc">${esc(n.summary)}</div>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-outline btn-xs" onclick="editNewsModal('${n.id}')">✏️ 编辑</button>
+        <button class="btn btn-outline btn-xs" onclick="showNewsImagePicker('${n.id}','${escAttr(n.image||'')}')">🖼️ 封面图</button>
+        <button class="btn btn-outline btn-xs" onclick="uploadNewsDocx('${n.docx}')">📤 上传Word</button>
+        <button class="btn btn-danger btn-xs" onclick="deleteNews('${n.id}')">🗑️ 删除</button>
+      </div>
+    </div>`;
+  }
+
+  html += `</div>`;
+  document.getElementById('content').innerHTML = html;
+}
+
+function addNews() {
+  const id = 'news-'+String(newsList.length+1).padStart(2,'0');
+  newsList.push({id,title:'新新闻标题',date:new Date().toISOString().split('T')[0],summary:'新闻摘要...',tag:'News',image:'images/news/'+id+'.jpg',docx:'news/docx/'+id+'.docx'});
+  saveNews().then(()=>renderPage());
+}
+
+function editNewsModal(id) {
+  const n = newsList.find(x=>x.id===id); if(!n) return;
+  const overlay = document.createElement('div'); overlay.className='modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal"><h2>编辑新闻</h2>
+      <div class="fg"><label>标题</label><input id="nt" value="${esc(n.title)}"></div>
+      <div class="form-row"><div class="fg"><label>日期</label><input id="nd" type="date" value="${n.date}"></div>
+      <div class="fg"><label>标签</label><input id="ng" value="${esc(n.tag)}"></div></div>
+      <div class="fg"><label>摘要</label><textarea id="ns">${esc(n.summary)}</textarea></div>
+      <div class="form-row">
+        <div class="fg"><label>封面图片路径</label><input id="nim" value="${esc(n.image||'')}"></div>
+        <div class="fg"><label>Word文档路径</label><input id="nx" value="${esc(n.docx)}"></div>
+      </div>
+      <button class="btn btn-outline btn-xs" style="margin-top:4px" onclick="pickNewsImageFromModal('${id}')">🖼️ 从文件夹选择封面图</button>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+        <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+        <button class="btn btn-accent btn-sm" onclick="saveNewsEdit('${id}')">保存</button></div></div>`;
+  document.body.appendChild(overlay);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
+}
+
+function pickNewsImageFromModal(id) {
+  const n = newsList.find(x=>x.id===id);
+  document.querySelector('.modal-overlay')?.remove();
+  showNewsImagePicker(id, n.image||'');
+}
+
+function saveNewsEdit(id) {
+  const n = newsList.find(x=>x.id===id); if(!n)return;
+  n.title = document.getElementById('nt')?.value||n.title;
+  n.date = document.getElementById('nd')?.value||n.date;
+  n.tag = document.getElementById('ng')?.value||n.tag;
+  n.summary = document.getElementById('ns')?.value||n.summary;
+  n.image = document.getElementById('nim')?.value||n.image;
+  n.docx = document.getElementById('nx')?.value||n.docx;
+  saveNews().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();});
+}
+
+function showNewsImagePicker(newsId, currentPath) {
+  const folder = currentPath ? currentPath.substring(0, currentPath.lastIndexOf('/')) : 'images/news';
+  loadImages(folder).then(imgs => {
+    const overlay = document.createElement('div'); overlay.className='modal-overlay';
+    overlay.innerHTML = `
+      <div class="modal" style="max-width:600px">
+        <h2>🖼️ 选择新闻封面图</h2>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath||'无'}</p>
+        <div class="picker-grid">
+          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片<br><small>请先上传图片到 ${folder}/</small></div>` : ''}
+          ${imgs.map(img => `<div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')"><img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'"></div>`).join('')}
+        </div>
+        <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshNewsImg('${folder}','${newsId}','${escAttr(currentPath||'')}')">📤 上传新图片到此文件夹</button>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-accent btn-sm" onclick="confirmNewsImagePick('${newsId}')">✅ 确认选择</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(overlay);
+    overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
+    window._pickerSelected = currentPath;
+  });
+}
+
+function confirmNewsImagePick(newsId) {
+  const n = newsList.find(x=>x.id===newsId);
+  if (!n||!window._pickerSelected) return;
+  n.image = window._pickerSelected;
+  saveNews().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();toast('✅ 封面图已更新','ok');});
+}
+
+async function uploadAndRefreshNewsImg(folder, newsId, currentPath) {
+  await uploadToFolder(folder);
+  document.querySelector('.modal-overlay')?.remove();
+  const n = newsList.find(x=>x.id===newsId);
+  if (n) showNewsImagePicker(newsId, n.image||currentPath);
+}
+
+async function uploadNewsImage() {
+  await uploadToFolder('images/news');
+  renderPage();
+  toast('✅ 上传完成','ok');
+}
+
+async function uploadNewsDocx(targetPath) {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.docx';
+  input.onchange = async () => {
+    const file = input.files[0];
+    if (!file) return;
+    try {
+      const folder = targetPath.substring(0, targetPath.lastIndexOf('/'));
+      const result = await apiUpload(folder, file);
+      if (result.path !== targetPath) {
+        const n = newsList.find(x=>x.docx===targetPath);
+        if (n) n.docx = result.path;
+        await saveNews();
+      }
+      renderPage();
+      toast('✅ Word文档已上传','ok');
+    } catch(e) { toast('上传失败: '+e.message,'err'); }
+  };
+  input.click();
+}
+
+function deleteNews(id) {
+  if(!confirm('确定删除？'))return;
+  newsList=newsList.filter(x=>x.id!==id);
+  saveNews().then(()=>renderPage());
+}
+
+async function saveNews() {
+  await api('PUT','/api/data?file=news/news-list.json',newsList);
+  toast('💾 新闻数据已保存','ok');
+}
+
+
+
+// ══════════ SITE IMAGES ══════════
+let siteImageFolders = {
+  factory: {folder:'images/factory', label:'工厂图片', count:6, prefix:'factory-', ext:'.jpg'},
+  apps: {folder:'images/apps', label:'应用场景图片', count:3, names:['app-residential','app-commercial','app-exterior'], ext:'.jpg'},
+  projects: {folder:'images/projects', label:'项目案例图片', count:6, prefix:'project-', ext:'.jpg'},
+  hero: {folder:'images/bg', label:'首页大图背景', count:1, names:['hero-bg'], ext:'.jpg'},
+  company: {folder:'images/factory', label:'首页公司展示图', count:1, names:['factory-01'], ext:'.jpg', displayName:'公司/工厂展示图'}
+};
+
+let _sitePickerTarget = null;  // {path, name}
+
+async function renderSiteImages() {
+  const sections = [
+    {key:'hero', title:'首页 Hero 大图背景', hint:'位置: 首页顶部全屏背景图 — 建议尺寸 1920×1080', single:'hero-bg.jpg'},
+    {key:'company', title:'首页公司展示图', hint:'位置: 首页 Who We Are 区域 — 建议尺寸 800×600', single:'factory-01.jpg'},
+    {key:'factory', title:'工厂图片 (6张)', hint:'位置: 工厂页面 (factory.html)', grid:true},
+    {key:'apps', title:'应用场景图片 (3张)', hint:'位置: 首页应用区域 + 应用场景页面', grid:true},
+    {key:'projects', title:'项目案例图片 (6张)', hint:'位置: 首页项目区域 + 项目案例页面', grid:true}
+  ];
+
+  let html = '<h2 style="margin-bottom:8px">🏠 网站全局图片管理</h2>';
+  html += '<p style="color:var(--muted);font-size:0.82rem;margin-bottom:20px">点击图片选择文件夹中的图片进行替换，无需手动输入文件名</p>';
+
+  // Batch compress buttons
+  const allFolders = [...new Set(Object.values(siteImageFolders).map(c => c.folder))];
+  html += '<div class="toolbar" style="margin-bottom:14px"><span style="font-size:0.78rem;color:var(--muted);margin-right:8px">🗜️ 批量压缩:</span>';
+  for (const f of allFolders) {
+    html += `<button class="btn btn-outline btn-xs" onclick="batchCompressFolder('${f}')">${f}</button>`;
+  }
+  html += '</div>';
+
+  for (const sec of sections) {
+    const cfg = siteImageFolders[sec.key];
+    let imgs = [];
+    if (sec.single) {
+      imgs = [{name: sec.single, path: cfg.folder + '/' + sec.single}];
+    } else {
+      if (cfg.names) {
+        imgs = cfg.names.map(n => ({name: n + cfg.ext, path: cfg.folder + '/' + n + cfg.ext}));
+      } else if (cfg.prefix) {
+        for (let i = 1; i <= cfg.count; i++) {
+          const n = cfg.prefix + String(i).padStart(2,'0') + cfg.ext;
+          imgs.push({name: n, path: cfg.folder + '/' + n});
+        }
+      }
+    }
+
+    html += `<div style="background:var(--card);border-radius:10px;padding:16px;margin-bottom:14px;border:1px solid var(--border)">
+      <h3 style="margin-bottom:4px;font-size:0.95rem">${sec.title}</h3>
+      <p style="color:var(--muted);font-size:0.75rem;margin-bottom:12px">${sec.hint} · 文件夹: ${cfg.folder}/</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">`;
+
+    for (const img of imgs) {
+      html += `
+        <div style="text-align:center">
+          <div class="card-img" style="width:150px;height:110px;cursor:pointer;margin:0 auto"
+               onclick="openSiteImagePicker('${img.path}','${img.name}','${cfg.folder}')" title="点击替换 ${img.name}">
+            <img src="${img.path}?t=${Date.now()}" alt="${img.name}"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+                 style="width:100%;height:100%;object-fit:cover">
+            <span class="no-img" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%">📷<br>${img.name}</span>
+          </div>
+          <div style="font-size:0.68rem;color:var(--muted);margin-top:4px">${img.name}</div>
+        </div>`;
+    }
+
+    html += `</div>
+      <div style="margin-top:10px">
+        <button class="btn btn-outline btn-xs" onclick="uploadToSiteFolder('${cfg.folder}')">📤 上传图片到 ${cfg.folder}/</button>
+      </div>
+    </div>`;
+  }
+
+  document.getElementById('content').innerHTML = html;
+}
+
+async function openSiteImagePicker(targetPath, displayName, folder) {
+  _sitePickerTarget = { path: targetPath, name: displayName, folder };
+  const imgs = await loadImages(folder);
+
+  const overlay = document.createElement('div'); overlay.className = 'modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal" style="max-width:600px">
+      <h2>🖼️ 选择图片替换 ${esc(displayName)}</h2>
+      <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前目标: ${esc(targetPath)}</p>
+      <div class="picker-grid">
+        ${imgs.length === 0 ? '<div class="picker-empty">此文件夹暂无图片<br><small>请先上传</small></div>' : ''}
+        ${imgs.map(img => `
+          <div class="picker-item ${img.path === targetPath ? 'selected' : ''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')">
+            <img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'">
+          </div>`).join('')}
+      </div>
+      <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
+        <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshSitePicker('${folder}')">📤 上传新图片到此文件夹</button>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+          <button class="btn btn-accent btn-sm" onclick="confirmSiteImagePick()">✅ 确认替换</button>
+        </div>
+      </div>
+    </div>`;
+  document.body.appendChild(overlay);
+  overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
+  window._pickerSelected = targetPath;
+}
+
+async function confirmSiteImagePick() {
+  if (!_sitePickerTarget || !window._pickerSelected) return;
+  const { path: targetPath, name: targetName, folder } = _sitePickerTarget;
+  const sourcePath = window._pickerSelected;
+
+  if (sourcePath === targetPath) {
+    document.querySelector('.modal-overlay')?.remove();
+    toast('⚠ 选择的是同一个文件','err');
+    return;
+  }
+
+  try {
+    // Fetch the selected image as blob, then re-upload with target filename
+    const res = await fetch(sourcePath);
+    if (!res.ok) throw new Error('无法读取所选图片');
+    const blob = await res.blob();
+    let file = new File([blob], targetName, { type: blob.type || 'image/jpeg' });
+    file = await compressImage(file);
+    await apiUpload(folder, file, targetName);
+    document.querySelector('.modal-overlay')?.remove();
+    renderPage();
+    toast('✅ ' + targetName + ' 已替换! 刷新网站页面查看','ok');
+  } catch(e) {
+    toast('替换失败: ' + e.message, 'err');
+  }
+}
+
+async function uploadAndRefreshSitePicker(folder) {
+  await uploadToFolder(folder);
+  document.querySelector('.modal-overlay')?.remove();
+  if (_sitePickerTarget) {
+    openSiteImagePicker(_sitePickerTarget.path, _sitePickerTarget.name, _sitePickerTarget.folder);
+  }
+}
+
+async function uploadToSiteFolder(folder) {
+  await uploadToFolder(folder);
+  renderPage();
+  toast('✅ 上传完成 — 刷新后可在图片选择器中看到新图片','ok');
+}
+
+// ── Image Compression ──
+function compressImage(file, opts={}) {
+  const maxW = opts.maxWidth || 1600;
+  const quality = opts.quality || 0.85;
+  const minKB = opts.minKB || 100;
+  return new Promise((resolve) => {
+    // Don't compress small files
+    if (file.size < minKB * 1024) { resolve(file); return; }
+    // Don't compress SVGs
+    if (file.type === 'image/svg+xml') { resolve(file); return; }
+
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = () => {
+      URL.revokeObjectURL(url);
+      let w = img.width, h = img.height;
+      if (w > maxW) { h = Math.round(h * maxW / w); w = maxW; }
+
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, w, h);
+
+      // Convert PNG photos to JPEG for massive savings
+      const isPNG = file.type === 'image/png';
+      const outType = isPNG ? 'image/jpeg' : file.type;
+      const outExt = isPNG ? '.jpg' : '';
+
+      canvas.toBlob((blob) => {
+        if (!blob) { resolve(file); return; }
+        const name = file.name.replace(/\.(png|PNG)$/, outExt);
+        resolve(new File([blob], name, { type: outType, lastModified: Date.now() }));
+      }, outType, quality);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); resolve(file); };
+    img.src = url;
+  });
+}
+
+function formatKB(bytes) { return (bytes / 1024).toFixed(0) + 'KB'; }
+
+// ── Batch compress existing images (load → compress → re-upload) ──
+async function batchCompressFolder(folder) {
+  let imgs;
+  try { imgs = await loadImages(folder); }
+  catch(e) { toast('无法列出图片: ' + e.message, 'err'); return; }
+  if (!imgs.length) { toast('文件夹为空', 'err'); return; }
+
+  toast('🗜️ 开始压缩 ' + imgs.length + ' 张图片...', 'ok');
+  let totalBefore = 0, totalAfter = 0, done = 0;
+  for (const img of imgs) {
+    try {
+      const res = await fetch(img.path + '?t=' + Date.now());
+      if (!res.ok) continue;
+      const blob = await res.blob();
+      totalBefore += blob.size;
+      const file = new File([blob], img.name, { type: blob.type });
+      const compressed = await compressImage(file);
+      totalAfter += compressed.size;
+      await apiUpload(folder, compressed, img.name);
+      done++;
+    } catch(e) { /* skip failed */ }
+  }
+  const pct = totalBefore ? Math.round((1 - totalAfter / totalBefore) * 100) : 0;
+  toast(`✅ 压缩完成 ${done}/${imgs.length} 张，节省 ${pct}% (${formatKB(totalBefore)}→${formatKB(totalAfter)})`, 'ok');
+  renderPage();
+}
+
+// ── Utils ──
+function esc(s){if(!s)return'';const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function escAttr(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function toast(msg,type){
+  const t=document.createElement('div');
+  t.className=`toast toast-${type}`;
+  t.textContent=msg;
+  document.body.appendChild(t);
+  setTimeout(()=>t.remove(),2500);
+}
+</script>
+</body>
+</html>

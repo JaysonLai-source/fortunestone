@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Products | 90 Flexible Stone Wall Panel Textures – Fortune Stone</title>
+<meta name="description" content="Browse our complete range of 90 flexible stone wall panels across 6 texture series. Factory direct, certified quality, global shipping.">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script type="application/ld+json" id="productlist-schema">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"Flexible Stone Products",
+  "numberOfItems":0,
+  "itemListElement":[]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><img src="images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="factory.html">Factory</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1>Products</h1>
+    <p>90 Flexible Stone Wall Panels — 6 Texture Series</p>
+  </div>
+</section>
+
+<div class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Products</span></div>
+
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All Textures</button>
+      <button class="filter-tab" data-filter="travertine">Travertine (15)</button>
+      <button class="filter-tab" data-filter="wood">Wood (15)</button>
+      <button class="filter-tab" data-filter="litchi">Litchi (15)</button>
+      <button class="filter-tab" data-filter="limestone">Limestone (15)</button>
+      <button class="filter-tab" data-filter="slate">Slate (15)</button>
+      <button class="filter-tab" data-filter="linen">Linen Weaving (15)</button>
+    </div>
+
+    <!-- Hot Products Section -->
+    <div style="margin-bottom:48px" id="hot-section">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+        <span style="background:#F58220;color:#fff;padding:4px 12px;border-radius:12px;font-size:0.8rem;font-weight:600">HOT</span>
+        <h3 style="font-size:1.2rem">Popular Products</h3>
+      </div>
+      <div class="product-grid" id="hot-grid">
+        <div style="padding:20px;color:#9CA3AF">Loading...</div>
+      </div>
+    </div>
+
+    <!-- All Products -->
+    <h3 style="font-size:1.2rem;margin-bottom:20px">All 90 Products</h3>
+    <div class="product-grid" id="all-products">
+      <div style="padding:40px;color:#9CA3AF;text-align:center;grid-column:1/-1">Loading products...</div>
+    </div>
+  </div>
+</div>
+
+<section class="cta-bar">
+  <div class="container">
+    <h2>Need a Specific Texture or Custom Color?</h2>
+    <p>Our R&D team can develop custom textures and colors for bulk orders. Share your requirements and we'll create a matching sample.</p>
+    <a href="contact.html" class="btn btn-primary btn-lg">Request Custom Sample →</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="products.html">Products</a><a href="certificates.html">Certificates</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>📧 13927320985@163.com<br>📱 13927320985 / 15766615138</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">💬</div>
+<div class="float-wa-popup">
+  <h4>Chat with us on WhatsApp</h4>
+  <p>Get quick answers about products, pricing, and samples.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat →</a>
+</div>
+
+<script src="js/main.js?v=2"></script>
+<script>
+let allProducts = [];
+
+function renderProductCard(p) {
+  return `
+    <a href="product-detail.html?id=${p.id}" class="product-card" data-category="${p.category}">
+      <div class="product-img">
+        <img src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+        ${p.featured ? '<span class="hot-tag">HOT</span>' : ''}
+      </div>
+      <div class="product-info">
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="product-actions">
+          <span class="btn btn-outline-dark btn-sm">View Details →</span>
+        </div>
+      </div>
+    </a>`;
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  fetch('data/products.json')
+    .then(r => r.json())
+    .then(products => {
+      allProducts = products;
+
+      // Update ItemList schema
+      const schema = {
+        '@context':'https://schema.org',
+        '@type':'ItemList',
+        'name':'Flexible Stone Wall Panels',
+        'numberOfItems':products.length,
+        'itemListElement':products.map((p,i) => ({
+          '@type':'ListItem','position':i+1,
+          'item':{'@type':'Product','name':p.name,'description':p.description,'image':p.image,'category':p.categoryLabel}
+        }))
+      };
+      document.getElementById('productlist-schema').textContent = JSON.stringify(schema);
+
+      // Hot products
+      const hot = products.filter(p => p.featured);
+      document.getElementById('hot-grid').innerHTML = hot.map(renderProductCard).join('');
+      if (hot.length === 0) document.getElementById('hot-section').style.display = 'none';
+
+      // All products
+      document.getElementById('all-products').innerHTML = products.map(renderProductCard).join('');
+
+      // Filter tabs
+      document.querySelectorAll('.filter-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          const filter = tab.dataset.filter;
+          document.querySelectorAll('#all-products .product-card').forEach(card => {
+            card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
+          });
+          document.getElementById('hot-section').style.display = filter === 'all' ? '' : 'none';
+        });
+      });
+    })
+    .catch(() => {
+      document.getElementById('hot-grid').innerHTML = '<div style="padding:20px;color:#9CA3AF">Run with start-preview.bat to see products</div>';
+      document.getElementById('all-products').innerHTML = '<div style="padding:40px;color:#9CA3AF;text-align:center;grid-column:1/-1">Run with start-preview.bat to see all 90 products</div>';
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact Us | Get Flexible Stone Quote & Free Sample – Fortune Stone</title>
+<meta name="description" content="Contact Guangdong Fortune Stone New Materials Co., Ltd for factory-direct flexible stone pricing, free samples, and project consultation. WhatsApp, email, or use our inquiry form. Response within 24 hours.">
+<meta name="keywords" content="contact flexible stone manufacturer, get stone sample, flexible stone inquiry, factory direct quote, Fortune Stone contact">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><img src="images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li>
+        <li><a href="certificates.html">Certificates</a></li><li><a href="applications.html">Applications</a></li>
+        <li><a href="projects.html">Projects</a></li><li><a href="factory.html">Factory</a></li>
+        <li><a href="news.html">News</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container"><h1>Contact Us</h1><p>Factory-Direct Pricing · Free Sample Kit · Project Consultation — Response within 24 Hours</p></div>
+</section>
+
+<div class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Get In Touch</span>
+        <h2>Let's Discuss Your Project</h2>
+        <p>Whether you're an importer looking for a reliable supplier, a contractor specifying materials, or an architect exploring design options — our team is ready to help.</p>
+
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="contact-method-icon">📧</div>
+            <div>
+              <div class="label">Email</div>
+              <div class="value">13927320985@163.com</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">📱</div>
+            <div>
+              <div class="label">WhatsApp / Phone</div>
+              <div class="value">13927320985 / 15766615138</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">🏭</div>
+            <div>
+              <div class="label">Factory Address</div>
+              <div class="value">[Your Factory Address], China</div>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">🕐</div>
+            <div>
+              <div class="label">Working Hours</div>
+              <div class="value">Mon - Sat, 8:00 AM - 6:00 PM (GMT+8)</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:32px">
+          <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp btn-lg">💬 Chat on WhatsApp Now →</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-form">
+          <h3 style="margin-bottom:20px">Send Us an Inquiry</h3>
+          <form id="contact-form" onsubmit="return false">
+            <div class="form-group"><label>Your Name *</label><input type="text" name="name" required placeholder="Full name"></div>
+            <div class="form-group"><label>Company Name</label><input type="text" name="company" placeholder="Your company"></div>
+            <div class="form-group"><label>Email *</label><input type="email" name="email" required placeholder="your@company.com"></div>
+            <div class="form-group"><label>WhatsApp / Phone</label><input type="text" name="phone" placeholder="+ country code and number"></div>
+            <div class="form-group"><label>Country / Region</label><input type="text" name="country" placeholder="Where are you based?"></div>
+            <div class="form-group">
+              <label>I'm interested in</label>
+              <select name="interest" style="width:100%;padding:12px 16px;border:1px solid #E5E7EB;border-radius:6px;font-size:0.95rem;background:#F8F9FA;font-family:inherit">
+                <option>Product Inquiry & Pricing</option>
+                <option>Free Sample Kit Request</option>
+                <option>Project Consultation</option>
+                <option>OEM / Private Label</option>
+                <option>Factory Visit</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell us about your project — product interest, quantity, timeline..."></textarea></div>
+            <button type="submit" class="btn btn-primary" id="submit-btn" style="width:100%;justify-content:center" onclick="handleSubmit()">Send Inquiry →</button>
+          </form>
+          <div id="form-msg" style="text-align:center;margin-top:16px;display:none"></div>
+          <script>
+          async function handleSubmit() {
+            var form = document.getElementById('contact-form');
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+            var btn = document.getElementById('submit-btn');
+            var msg = document.getElementById('form-msg');
+            btn.disabled = true; btn.textContent = 'Sending...'; msg.style.display = 'none';
+            try {
+              var res = await fetch('https://formsubmit.co/ajax/13927320985@163.com', {method:'POST',body:new FormData(form)});
+              if (res.ok) {
+                form.reset(); msg.style.display = 'block'; msg.style.color = '#059669';
+                msg.innerHTML = 'Thank you! We will respond within 24 hours.';
+              } else throw new Error();
+            } catch(e) {
+              msg.style.display = 'block'; msg.style.color = '#DC2626';
+              msg.innerHTML = 'Submission failed. Please email us directly at <a href="mailto:13927320985@163.com">13927320985@163.com</a>';
+            }
+            btn.disabled = false; btn.textContent = 'Send Inquiry →';
+          }
+          </script>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="products.html">Products</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a><a href="factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="certificates.html">Certificates</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>📧 13927320985@163.com<br>📱 13927320985 / 15766615138</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">💬</div>
+<div class="float-wa-popup">
+  <h4>Chat with us on WhatsApp</h4>
+  <p>Get quick answers about products, pricing, and samples.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat →</a>
+</div>
+
+<script src="js/main.js?v=2"></script>
+</body>
+</html>

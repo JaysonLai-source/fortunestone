@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Product Detail – Fortune Stone</title>
+<link rel="stylesheet" href="css/style.css?v=3">
+<script type="application/ld+json" id="product-schema">
+{
+  "@context":"https://schema.org",
+  "@type":"Product",
+  "name":"",
+  "description":"",
+  "image":"",
+  "manufacturer":{"@type":"Organization","name":"Guangdong Fortune Stone New Materials Co., Ltd"}
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><img src="images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="factory.html">Factory</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="products.html">Products</a> / <span id="detail-name-breadcrumb">...</span></div>
+
+    <div class="product-detail" id="product-detail">
+      <div style="text-align:center;padding:80px 20px;color:#9CA3AF">Loading product details...</div>
+    </div>
+  </div>
+</div>
+
+<!-- Related Products -->
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">Related Products</h2>
+    <div class="product-grid" id="related-products">
+      <div style="padding:20px;color:#9CA3AF">Loading...</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-bar">
+  <div class="container">
+    <h2>Interested in This Product?</h2>
+    <p>Get factory-direct pricing, request samples, or ask for technical specifications.</p>
+    <a href="contact.html" class="btn btn-primary btn-lg">Inquire Now →</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="products.html">Products</a><a href="certificates.html">Certificates</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>📧 13927320985@163.com<br>📱 13927320985 / 15766615138</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">💬</div>
+<div class="float-wa-popup">
+  <h4>Chat with us on WhatsApp</h4>
+  <p>Get quick answers about products, pricing, and samples.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat →</a>
+</div>
+
+<script src="js/main.js?v=2"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const productId = params.get('id');
+
+function buildSpecsHTML(specs) {
+  return Object.entries(specs).map(([k,v]) => `
+    <div class="spec-row"><span class="spec-key">${k}</span><span class="spec-val">${v}</span></div>
+  `).join('');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  fetch('data/products.json')
+    .then(r => r.json())
+    .then(products => {
+      const product = products.find(p => p.id === productId);
+      if (!product) {
+        document.getElementById('product-detail').innerHTML = '<div style="text-align:center;padding:80px;color:#9CA3AF"><h2>Product not found</h2><p><a href="products.html">Back to products</a></p></div>';
+        return;
+      }
+
+      document.title = product.name + ' – Fortune Stone';
+      document.getElementById('detail-name-breadcrumb').textContent = product.name;
+
+      // Update JSON-LD schema
+      const schema = document.getElementById('product-schema');
+      schema.textContent = JSON.stringify({
+        '@context':'https://schema.org',
+        '@type':'Product',
+        'name':product.name,
+        'description':product.description,
+        'image':product.image,
+        'category':product.categoryLabel,
+        'manufacturer':{'@type':'Organization','name':'Guangdong Fortune Stone New Materials Co., Ltd'}
+      });
+
+      document.getElementById('product-detail').innerHTML = `
+        <div class="detail-grid">
+          <div class="detail-gallery">
+            <div class="detail-main-img">
+              <img src="${product.image}" alt="${product.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${product.image.split('/').pop()}</span>
+            </div>
+          </div>
+          <div class="detail-info">
+            ${product.featured ? '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">HOT PRODUCT</span>' : ''}
+            <h1 style="font-size:2rem;margin-bottom:8px">${product.name}</h1>
+            <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">${product.categoryLabel}</p>
+            <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">${product.description}</p>
+
+            <h3 style="margin-bottom:12px;font-size:1rem">Specifications</h3>
+            <div class="detail-specs">
+              ${buildSpecsHTML(product.specs)}
+            </div>
+
+            <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+              <a href="contact.html" class="btn btn-primary btn-lg">Get Quote</a>
+              <a href="products.html" class="btn btn-outline-dark btn-lg">← Back to Products</a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Related products (same category)
+      const related = products.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
+      document.getElementById('related-products').innerHTML = related.map(p => `
+        <a href="product-detail.html?id=${p.id}" class="product-card">
+          <div class="product-img">
+            <img src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+          </div>
+          <div class="product-info">
+            <h3>${p.name}</h3>
+            <p>${p.description}</p>
+            <div class="product-actions">
+              <span class="btn btn-outline-dark btn-sm">View Details →</span>
+            </div>
+          </div>
+        </a>
+      `).join('');
+    })
+    .catch(() => {
+      document.getElementById('product-detail').innerHTML = '<div style="text-align:center;padding:80px;color:#9CA3AF">Run with start-preview.bat to see product details</div>';
+    });
+});
+</script>
+</body>
+</html>
