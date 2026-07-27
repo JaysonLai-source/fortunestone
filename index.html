@@ -235,7 +235,7 @@
 <script src="js/main.js?v=2"></script>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('data/products.json?v=' + Date.now())
+  fetch('data/products.json')
     .then(r => r.json())
     .then(products => {
       const hot = products.filter(p => p.featured).slice(0, 6);
@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
       grid.innerHTML = hot.map(p => `
         <a href="product-detail.html?id=${p.id}" class="product-card">
           <div class="product-img">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+            <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
           </div>
           <div class="product-info">
             <h3>${p.name}</h3>

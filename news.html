@@ -89,7 +89,7 @@
 let newsData = [];
 
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('news/news-list.json?v=' + Date.now())
+  fetch('news/news-list.json')
     .then(r => r.json())
     .then(list => {
       newsData = list;

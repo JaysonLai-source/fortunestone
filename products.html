@@ -113,7 +113,7 @@ function renderProductCard(p) {
   return `
     <a href="product-detail.html?id=${p.id}" class="product-card" data-category="${p.category}">
       <div class="product-img">
-        <img src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+        <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
         ${p.featured ? '<span class="hot-tag">HOT</span>' : ''}
       </div>
       <div class="product-info">
@@ -127,7 +127,7 @@ function renderProductCard(p) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('data/products.json?v=' + Date.now())
+  fetch('data/products.json')
     .then(r => r.json())
     .then(products => {
       allProducts = products;

@@ -97,7 +97,7 @@ function buildSpecsHTML(specs) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('data/products.json?v=' + Date.now())
+  fetch('data/products.json')
     .then(r => r.json())
     .then(products => {
       const product = products.find(p => p.id === productId);
@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('related-products').innerHTML = related.map(p => `
         <a href="product-detail.html?id=${p.id}" class="product-card">
           <div class="product-img">
-            <img src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+            <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
           </div>
           <div class="product-info">
             <h3>${p.name}</h3>

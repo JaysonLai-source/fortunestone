@@ -87,7 +87,7 @@
 
 <script src="js/main.js?v=2"></script>
 <script>
-fetch('data/certs.json?' + Date.now()).then(r => r.json()).then(certs => {
+fetch('data/certs.json').then(r => r.json()).then(certs => {
   if (!certs.length) certs = [
     {"id":"cert-01","name":"ISO 9001:2015","image":"images/certs/微信图片_20260719143117_18_79.jpg","desc":"Quality Management System Certification"}
   ];
