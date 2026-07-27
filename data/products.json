@@ -1,1480 +1,10 @@
 [
   {
-    "id": "travertine-06",
-    "name": "Travertine Mocha",
+    "id": "product-11",
+    "name": "GR-6",
     "category": "travertine",
     "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Mocha tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Mocha",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-06.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-06-scene1.jpg",
-      "images/products/scenes/travertine-06-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-07",
-    "name": "Travertine Ash",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Ash tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ash",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-07.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-07-scene1.jpg",
-      "images/products/scenes/travertine-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-08",
-    "name": "Travertine Honey",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Honey tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Honey",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-08.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-08-scene1.jpg",
-      "images/products/scenes/travertine-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-09",
-    "name": "Travertine Cream",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Cream tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cream",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-09.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-09-scene1.jpg",
-      "images/products/scenes/travertine-09-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-10",
-    "name": "Travertine Bronze",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Bronze tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Bronze",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-10.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-10-scene1.jpg",
-      "images/products/scenes/travertine-10-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-11",
-    "name": "Travertine White",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm White tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "White",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-11.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-11-scene1.jpg",
-      "images/products/scenes/travertine-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-12",
-    "name": "Travertine Grey",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Grey tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Grey",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-12.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-12-scene1.jpg",
-      "images/products/scenes/travertine-12-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-13",
-    "name": "Travertine Taupe",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Taupe tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Taupe",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-13.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-13-scene1.jpg",
-      "images/products/scenes/travertine-13-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-14",
-    "name": "Travertine Rose",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Rose tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Rose",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-14.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-14-scene1.jpg",
-      "images/products/scenes/travertine-14-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-15",
-    "name": "Travertine Charcoal",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Charcoal tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Charcoal",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-15.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-15-scene1.jpg",
-      "images/products/scenes/travertine-15-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-01",
-    "name": "Wood Oak",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Oak wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Oak",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-01.jpg",
-    "scenes": [
-      "images/products/scenes/wood-01-scene1.jpg",
-      "images/products/scenes/wood-01-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-02",
-    "name": "Wood Walnut",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Walnut wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Walnut",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-02.jpg",
-    "scenes": [
-      "images/products/scenes/wood-02-scene1.jpg",
-      "images/products/scenes/wood-02-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-03",
-    "name": "Wood Teak",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Teak wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Teak",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-03.jpg",
-    "scenes": [
-      "images/products/scenes/wood-03-scene1.jpg",
-      "images/products/scenes/wood-03-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-04",
-    "name": "Wood Maple",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Maple wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Maple",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-04.jpg",
-    "scenes": [
-      "images/products/scenes/wood-04-scene1.jpg",
-      "images/products/scenes/wood-04-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-05",
-    "name": "Wood Cherry",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Cherry wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cherry",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-05.jpg",
-    "scenes": [
-      "images/products/scenes/wood-05-scene1.jpg",
-      "images/products/scenes/wood-05-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-06",
-    "name": "Wood Ash",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Ash wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ash",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-06.jpg",
-    "scenes": [
-      "images/products/scenes/wood-06-scene1.jpg",
-      "images/products/scenes/wood-06-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-07",
-    "name": "Wood Pine",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Pine wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Pine",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-07.jpg",
-    "scenes": [
-      "images/products/scenes/wood-07-scene1.jpg",
-      "images/products/scenes/wood-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-08",
-    "name": "Wood Mahogany",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Mahogany wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Mahogany",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-08.jpg",
-    "scenes": [
-      "images/products/scenes/wood-08-scene1.jpg",
-      "images/products/scenes/wood-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-09",
-    "name": "Wood Birch",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Birch wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Birch",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-09.jpg",
-    "scenes": [
-      "images/products/scenes/wood-09-scene1.jpg",
-      "images/products/scenes/wood-09-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-10",
-    "name": "Wood Cedar",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Cedar wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cedar",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-10.jpg",
-    "scenes": [
-      "images/products/scenes/wood-10-scene1.jpg",
-      "images/products/scenes/wood-10-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-11",
-    "name": "Wood Rosewood",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Rosewood wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Rosewood",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-11.jpg",
-    "scenes": [
-      "images/products/scenes/wood-11-scene1.jpg",
-      "images/products/scenes/wood-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-12",
-    "name": "Wood Ebony",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Ebony wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ebony",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-12.jpg",
-    "scenes": [
-      "images/products/scenes/wood-12-scene1.jpg",
-      "images/products/scenes/wood-12-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-13",
-    "name": "Wood Acacia",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Acacia wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Acacia",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-13.jpg",
-    "scenes": [
-      "images/products/scenes/wood-13-scene1.jpg",
-      "images/products/scenes/wood-13-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-14",
-    "name": "Wood Elm",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Elm wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Elm",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-14.jpg",
-    "scenes": [
-      "images/products/scenes/wood-14-scene1.jpg",
-      "images/products/scenes/wood-14-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "wood-15",
-    "name": "Wood Spruce",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
-    "description": "Authentic Spruce wood grain with stone durability. Waterproof and termite-proof — perfect for warm, natural interior designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Spruce",
-      "finish": "Matte"
-    },
-    "image": "images/products/wood-15.jpg",
-    "scenes": [
-      "images/products/scenes/wood-15-scene1.jpg",
-      "images/products/scenes/wood-15-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-01",
-    "name": "Litchi White",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle White litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "White",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-01.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-01-scene1.jpg",
-      "images/products/scenes/litchi-01-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-02",
-    "name": "Litchi Grey",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Grey litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Grey",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-02.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-02-scene1.jpg",
-      "images/products/scenes/litchi-02-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-03",
-    "name": "Litchi Beige",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Beige litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Beige",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-03.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-03-scene1.jpg",
-      "images/products/scenes/litchi-03-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-04",
-    "name": "Litchi Ivory",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Ivory litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ivory",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-04.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-04-scene1.jpg",
-      "images/products/scenes/litchi-04-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-05",
-    "name": "Litchi Cream",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Cream litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cream",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-05.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-05-scene1.jpg",
-      "images/products/scenes/litchi-05-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-06",
-    "name": "Litchi Pearl",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Pearl litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Pearl",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-06.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-06-scene1.jpg",
-      "images/products/scenes/litchi-06-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-07",
-    "name": "Litchi Sand",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Sand litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Sand",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-07.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-07-scene1.jpg",
-      "images/products/scenes/litchi-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-08",
-    "name": "Litchi Ash",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Ash litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ash",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-08.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-08-scene1.jpg",
-      "images/products/scenes/litchi-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-09",
-    "name": "Litchi Dove",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Dove litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Dove",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-09.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-09-scene1.jpg",
-      "images/products/scenes/litchi-09-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-10",
-    "name": "Litchi Mist",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Mist litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Mist",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-10.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-10-scene1.jpg",
-      "images/products/scenes/litchi-10-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-11",
-    "name": "Litchi Cloud",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Cloud litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cloud",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-11.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-11-scene1.jpg",
-      "images/products/scenes/litchi-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-12",
-    "name": "Litchi Silver",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Silver litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Silver",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-12.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-12-scene1.jpg",
-      "images/products/scenes/litchi-12-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-13",
-    "name": "Litchi Stone",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Stone litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Stone",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-13.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-13-scene1.jpg",
-      "images/products/scenes/litchi-13-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-14",
-    "name": "Litchi Latte",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Latte litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Latte",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-14.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-14-scene1.jpg",
-      "images/products/scenes/litchi-14-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "litchi-15",
-    "name": "Litchi Fog",
-    "category": "litchi",
-    "categoryLabel": "Litchi Texture",
-    "description": "Subtle Fog litchi-peel surface with refined modern look. Popular for office spaces, restaurants, and contemporary interiors.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Fog",
-      "finish": "Matte"
-    },
-    "image": "images/products/litchi-15.jpg",
-    "scenes": [
-      "images/products/scenes/litchi-15-scene1.jpg",
-      "images/products/scenes/litchi-15-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-01",
-    "name": "Limestone Cream",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Cream limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Cream",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-01.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-01-scene1.jpg",
-      "images/products/scenes/limestone-01-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-02",
-    "name": "Limestone Grey",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Grey limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Grey",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-02.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-02-scene1.jpg",
-      "images/products/scenes/limestone-02-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-03",
-    "name": "Limestone White",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth White limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "White",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-03.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-03-scene1.jpg",
-      "images/products/scenes/limestone-03-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-04",
-    "name": "Limestone Beige",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Beige limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Beige",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-04.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-04-scene1.jpg",
-      "images/products/scenes/limestone-04-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-05",
-    "name": "Limestone Sand",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Sand limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Sand",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-05.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-05-scene1.jpg",
-      "images/products/scenes/limestone-05-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-06",
-    "name": "Limestone Ivory",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Ivory limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ivory",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-06.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-06-scene1.jpg",
-      "images/products/scenes/limestone-06-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-07",
-    "name": "Limestone Pearl",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Pearl limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Pearl",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-07.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-07-scene1.jpg",
-      "images/products/scenes/limestone-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-08",
-    "name": "Limestone Buff",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Buff limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Buff",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-08.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-08-scene1.jpg",
-      "images/products/scenes/limestone-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-09",
-    "name": "Limestone Taupe",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Taupe limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Taupe",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-09.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-09-scene1.jpg",
-      "images/products/scenes/limestone-09-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-10",
-    "name": "Limestone Ash",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Ash limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ash",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-10.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-10-scene1.jpg",
-      "images/products/scenes/limestone-10-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-11",
-    "name": "Limestone Bone",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Bone limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Bone",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-11.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-11-scene1.jpg",
-      "images/products/scenes/limestone-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-12",
-    "name": "Limestone Chalk",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Chalk limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Chalk",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-12.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-12-scene1.jpg",
-      "images/products/scenes/limestone-12-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-13",
-    "name": "Limestone Fawn",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Fawn limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Fawn",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-13.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-13-scene1.jpg",
-      "images/products/scenes/limestone-13-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-14",
-    "name": "Limestone Mist",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Mist limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Mist",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-14.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-14-scene1.jpg",
-      "images/products/scenes/limestone-14-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "limestone-15",
-    "name": "Limestone Dove",
-    "category": "limestone",
-    "categoryLabel": "Limestone Texture",
-    "description": "Smooth Dove limestone aesthetic with natural variation. Suited for minimalist and Scandinavian-style architectural projects.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Dove",
-      "finish": "Matte"
-    },
-    "image": "images/products/limestone-15.jpg",
-    "scenes": [
-      "images/products/scenes/limestone-15-scene1.jpg",
-      "images/products/scenes/limestone-15-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-01",
-    "name": "Slate Dark",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Dark slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Dark",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-01.jpg",
-    "scenes": [
-      "images/products/scenes/slate-01-scene1.jpg",
-      "images/products/scenes/slate-01-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-02",
-    "name": "Slate Rust",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Rust slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Rust",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-02.jpg",
-    "scenes": [
-      "images/products/scenes/slate-02-scene1.jpg",
-      "images/products/scenes/slate-02-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-03",
-    "name": "Slate Grey",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Grey slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Grey",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-03.jpg",
-    "scenes": [
-      "images/products/scenes/slate-03-scene1.jpg",
-      "images/products/scenes/slate-03-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-04",
-    "name": "Slate Black",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Black slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Black",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-04.jpg",
-    "scenes": [
-      "images/products/scenes/slate-04-scene1.jpg",
-      "images/products/scenes/slate-04-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-05",
-    "name": "Slate Graphite",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Graphite slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Graphite",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-05.jpg",
-    "scenes": [
-      "images/products/scenes/slate-05-scene1.jpg",
-      "images/products/scenes/slate-05-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-06",
-    "name": "Slate Charcoal",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Charcoal slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Charcoal",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-06.jpg",
-    "scenes": [
-      "images/products/scenes/slate-06-scene1.jpg",
-      "images/products/scenes/slate-06-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-07",
-    "name": "Slate Iron",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Iron slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Iron",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-07.jpg",
-    "scenes": [
-      "images/products/scenes/slate-07-scene1.jpg",
-      "images/products/scenes/slate-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-08",
-    "name": "Slate Pewter",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Pewter slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Pewter",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-08.jpg",
-    "scenes": [
-      "images/products/scenes/slate-08-scene1.jpg",
-      "images/products/scenes/slate-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-09",
-    "name": "Slate Steel",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Steel slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Steel",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-09.jpg",
-    "scenes": [
-      "images/products/scenes/slate-09-scene1.jpg",
-      "images/products/scenes/slate-09-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-10",
-    "name": "Slate Smoke",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Smoke slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Smoke",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-10.jpg",
-    "scenes": [
-      "images/products/scenes/slate-10-scene1.jpg",
-      "images/products/scenes/slate-10-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-11",
-    "name": "Slate Onyx",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Onyx slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Onyx",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-11.jpg",
-    "scenes": [
-      "images/products/scenes/slate-11-scene1.jpg",
-      "images/products/scenes/slate-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-12",
-    "name": "Slate Flint",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Flint slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Flint",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-12.jpg",
-    "scenes": [
-      "images/products/scenes/slate-12-scene1.jpg",
-      "images/products/scenes/slate-12-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-13",
-    "name": "Slate Shadow",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Shadow slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Shadow",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-13.jpg",
-    "scenes": [
-      "images/products/scenes/slate-13-scene1.jpg",
-      "images/products/scenes/slate-13-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-14",
-    "name": "Slate Blue",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Blue slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Blue",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-14.jpg",
-    "scenes": [
-      "images/products/scenes/slate-14-scene1.jpg",
-      "images/products/scenes/slate-14-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "slate-15",
-    "name": "Slate Moss",
-    "category": "slate",
-    "categoryLabel": "Slate Texture",
-    "description": "Rugged Moss slate surface with organic layering. Excellent for exterior facades, feature walls, and industrial-style designs.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Moss",
-      "finish": "Matte"
-    },
-    "image": "images/products/slate-15.jpg",
-    "scenes": [
-      "images/products/scenes/slate-15-scene1.jpg",
-      "images/products/scenes/slate-15-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "linen-01",
-    "name": "Linen Weaving Natural",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Natural woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
@@ -1483,304 +13,1879 @@
       "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-01.jpg",
+    "image": "images/products/6荔枝面/微信图片_20260724163242_165_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-01-scene1.jpg",
-      "images/products/scenes/linen-01-scene2.jpg"
+      "images/products/scenes/product-11-scene1.jpg",
+      "images/products/scenes/product-11-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-02",
-    "name": "Linen Weaving Cream",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Cream woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-26",
+    "name": "GR-8",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Cream",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-02.jpg",
+    "image": "images/products/8荔枝面芝麻灰/微信图片_20260724115257_161_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-02-scene1.jpg",
-      "images/products/scenes/linen-02-scene2.jpg"
+      "images/products/scenes/product-26-scene1.jpg",
+      "images/products/scenes/product-26-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-03",
-    "name": "Linen Weaving Grey",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Grey woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-27",
+    "name": "GR-9",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Grey",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-03.jpg",
+    "image": "images/products/9板岩白色/微信图片_20260724172445_180_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-03-scene1.jpg",
-      "images/products/scenes/linen-03-scene2.jpg"
+      "images/products/scenes/product-27-scene1.jpg",
+      "images/products/scenes/product-27-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-04",
-    "name": "Linen Weaving Beige",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Beige woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-01",
+    "name": "GR-10",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Beige",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-04.jpg",
+    "image": "images/products/10英安岩白色/微信图片_20260724170818_178_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-04-scene1.jpg",
-      "images/products/scenes/linen-04-scene2.jpg"
+      "images/products/scenes/product-01-scene1.jpg",
+      "images/products/scenes/product-01-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-05",
-    "name": "Linen Weaving White",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive White woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-02",
+    "name": "GR-13",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "White",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-05.jpg",
+    "image": "images/products/13荔枝面白色/微信图片_20260724165450_173_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-05-scene1.jpg",
-      "images/products/scenes/linen-05-scene2.jpg"
+      "images/products/scenes/product-02-scene1.jpg",
+      "images/products/scenes/product-02-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-06",
-    "name": "Linen Weaving Honey",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Honey woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-03",
+    "name": "GR-14",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Honey",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-06.jpg",
+    "image": "images/products/14莱姆石金箔/微信图片_20260725080520_186_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-06-scene1.jpg",
-      "images/products/scenes/linen-06-scene2.jpg"
+      "images/products/scenes/product-03-scene1.jpg",
+      "images/products/scenes/product-03-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-07",
-    "name": "Linen Weaving Sand",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Sand woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-04",
+    "name": "GR-31",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Sand",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-07.jpg",
+    "image": "images/products/31侘寂白洞石/微信图片_20260724110807_156_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-07-scene1.jpg",
-      "images/products/scenes/linen-07-scene2.jpg"
+      "images/products/scenes/product-04-scene1.jpg",
+      "images/products/scenes/product-04-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-08",
-    "name": "Linen Weaving Ivory",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Ivory woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-05",
+    "name": "GR-32",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Ivory",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-08.jpg",
+    "image": "images/products/32云白罗马洞石/微信图片_20260724102020_149_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-08-scene1.jpg",
-      "images/products/scenes/linen-08-scene2.jpg"
+      "images/products/scenes/product-05-scene1.jpg",
+      "images/products/scenes/product-05-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-09",
-    "name": "Linen Weaving Latte",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Latte woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-06",
+    "name": "GR-61",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Latte",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-09.jpg",
+    "image": "images/products/61砂岩水泥灰/微信图片_20260725102431_211_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-09-scene1.jpg",
-      "images/products/scenes/linen-09-scene2.jpg"
+      "images/products/scenes/product-06-scene1.jpg",
+      "images/products/scenes/product-06-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-10",
-    "name": "Linen Weaving Flax",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Flax woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-07",
+    "name": "GR-63",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Flax",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-10.jpg",
+    "image": "images/products/63火山岩水泥灰/微信图片_20260725110030_225_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-10-scene1.jpg",
-      "images/products/scenes/linen-10-scene2.jpg"
+      "images/products/scenes/product-07-scene1.jpg",
+      "images/products/scenes/product-07-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-11",
-    "name": "Linen Weaving Oat",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Oat woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-29",
+    "name": "GR-65",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Oat",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-11.jpg",
+    "image": "images/products/65脉络石白色/微信图片_20260727105008_235_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-11-scene1.jpg",
-      "images/products/scenes/linen-11-scene2.jpg"
+      "images/products/scenes/product-29-scene1.jpg",
+      "images/products/scenes/product-29-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-12",
-    "name": "Linen Weaving Hemp",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Hemp woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-08",
+    "name": "GR-66",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Hemp",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-12.jpg",
+    "image": "images/products/66阡陌石白色/微信图片_20260725113039_228_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-12-scene1.jpg",
-      "images/products/scenes/linen-12-scene2.jpg"
+      "images/products/scenes/product-08-scene1.jpg",
+      "images/products/scenes/product-08-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-13",
-    "name": "Linen Weaving Cotton",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Cotton woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-28",
+    "name": "GR-67",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Cotton",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-13.jpg",
+    "image": "images/products/67堆砌石拼接白色/微信图片_20260727110818_239_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-13-scene1.jpg",
-      "images/products/scenes/linen-13-scene2.jpg"
+      "images/products/scenes/product-28-scene1.jpg",
+      "images/products/scenes/product-28-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-14",
-    "name": "Linen Weaving Jute",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Jute woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-09",
+    "name": "GR-68",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Jute",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-14.jpg",
+    "image": "images/products/68洞石马赛克白色/微信图片_20260722091905_78_69.jpg",
     "scenes": [
-      "images/products/scenes/linen-14-scene1.jpg",
-      "images/products/scenes/linen-14-scene2.jpg"
+      "images/products/scenes/product-09-scene1.jpg",
+      "images/products/scenes/product-09-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "linen-15",
-    "name": "Linen Weaving Silk",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
-    "description": "Distinctive Silk woven textile pattern in stone. A unique choice for high-end retail, boutique hospitality, and feature walls.",
+    "id": "product-10",
+    "name": "GR-69",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Silk",
+      "color": "Natural",
       "finish": "Matte"
     },
-    "image": "images/products/linen-15.jpg",
+    "image": "images/products/69布纹石浅米黄色/1300a50fb21b4babce2f150806fabce4.jpg",
     "scenes": [
-      "images/products/scenes/linen-15-scene1.jpg",
-      "images/products/scenes/linen-15-scene2.jpg"
+      "images/products/scenes/product-10-scene1.jpg",
+      "images/products/scenes/product-10-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-30",
+    "name": "GR-70",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/70粗纹线石黄金麻/微信图片_20260727112723_248_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-30-scene1.jpg",
+      "images/products/scenes/product-30-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-12",
+    "name": "GR-71",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/71星月石鎏金/9111e35e26e66b18a0029a48f59db963.jpg",
+    "scenes": [
+      "images/products/scenes/product-12-scene1.jpg",
+      "images/products/scenes/product-12-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-13",
+    "name": "GR-74",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/74鞭炮纹砖红色/微信图片_20260722153935_84_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-13-scene1.jpg",
+      "images/products/scenes/product-13-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-14",
+    "name": "GR-75",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/75发泡铝银白色/微信图片_20260723095245_93_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-14-scene1.jpg",
+      "images/products/scenes/product-14-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-15",
+    "name": "GR-76",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/76细麻编浅米黄/微信图片_20260721171609_73_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-15-scene1.jpg",
+      "images/products/scenes/product-15-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-16",
+    "name": "GR-77",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/77条石拼接浅灰色/微信图片_20260725091813_193_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-16-scene1.jpg",
+      "images/products/scenes/product-16-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-17",
+    "name": "GR-78",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/78砂岩拼接浅灰色/微信图片_20260725100336_200_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-17-scene1.jpg",
+      "images/products/scenes/product-17-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-18",
+    "name": "GR-80",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/80页岩白色/微信图片_20260723095245_93_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-18-scene1.jpg",
+      "images/products/scenes/product-18-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-19",
+    "name": "GR-81、GR-82、GR-83",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/818283粗麻编白色，浅米黄，浅灰色/微信图片_20260723105501_107_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-19-scene1.jpg",
+      "images/products/scenes/product-19-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-20",
+    "name": "GR-85",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/85水泥浇筑板/微信图片_20260721140814_69_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-20-scene1.jpg",
+      "images/products/scenes/product-20-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-21",
+    "name": "GR-86",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/86洞石拼接白色/afda8839d0c2897de0728fc894c6d330.jpg",
+    "scenes": [
+      "images/products/scenes/product-21-scene1.jpg",
+      "images/products/scenes/product-21-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-22",
+    "name": "GR-87",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/87粗夯土板砖红色/微信图片_20260724100005_143_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-22-scene1.jpg",
+      "images/products/scenes/product-22-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-23",
+    "name": "GR-88",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/88炭烧木黑色/微信图片_20260724092756_135_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-23-scene1.jpg",
+      "images/products/scenes/product-23-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-24",
+    "name": "GR-89",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/89毛面花岗岩白色/微信图片_20260724094350_138_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-24-scene1.jpg",
+      "images/products/scenes/product-24-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-25",
+    "name": "GR-90",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/90松木纹/微信图片_20260723113229_111_69.jpg",
+    "scenes": [
+      "images/products/scenes/product-25-scene1.jpg",
+      "images/products/scenes/product-25-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-31",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-31.jpg",
+    "scenes": [
+      "images/products/scenes/product-31-scene1.jpg",
+      "images/products/scenes/product-31-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-32",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-32.jpg",
+    "scenes": [
+      "images/products/scenes/product-32-scene1.jpg",
+      "images/products/scenes/product-32-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-33",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-33.jpg",
+    "scenes": [
+      "images/products/scenes/product-33-scene1.jpg",
+      "images/products/scenes/product-33-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-34",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-34.jpg",
+    "scenes": [
+      "images/products/scenes/product-34-scene1.jpg",
+      "images/products/scenes/product-34-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-35",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-35.jpg",
+    "scenes": [
+      "images/products/scenes/product-35-scene1.jpg",
+      "images/products/scenes/product-35-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-36",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-36.jpg",
+    "scenes": [
+      "images/products/scenes/product-36-scene1.jpg",
+      "images/products/scenes/product-36-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-37",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-37.jpg",
+    "scenes": [
+      "images/products/scenes/product-37-scene1.jpg",
+      "images/products/scenes/product-37-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-38",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-38.jpg",
+    "scenes": [
+      "images/products/scenes/product-38-scene1.jpg",
+      "images/products/scenes/product-38-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-39",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-39.jpg",
+    "scenes": [
+      "images/products/scenes/product-39-scene1.jpg",
+      "images/products/scenes/product-39-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-40",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-40.jpg",
+    "scenes": [
+      "images/products/scenes/product-40-scene1.jpg",
+      "images/products/scenes/product-40-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-41",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-41.jpg",
+    "scenes": [
+      "images/products/scenes/product-41-scene1.jpg",
+      "images/products/scenes/product-41-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-42",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-42.jpg",
+    "scenes": [
+      "images/products/scenes/product-42-scene1.jpg",
+      "images/products/scenes/product-42-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-43",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-43.jpg",
+    "scenes": [
+      "images/products/scenes/product-43-scene1.jpg",
+      "images/products/scenes/product-43-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-44",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-44.jpg",
+    "scenes": [
+      "images/products/scenes/product-44-scene1.jpg",
+      "images/products/scenes/product-44-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-45",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-45.jpg",
+    "scenes": [
+      "images/products/scenes/product-45-scene1.jpg",
+      "images/products/scenes/product-45-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-46",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-46.jpg",
+    "scenes": [
+      "images/products/scenes/product-46-scene1.jpg",
+      "images/products/scenes/product-46-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-47",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-47.jpg",
+    "scenes": [
+      "images/products/scenes/product-47-scene1.jpg",
+      "images/products/scenes/product-47-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-48",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-48.jpg",
+    "scenes": [
+      "images/products/scenes/product-48-scene1.jpg",
+      "images/products/scenes/product-48-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-49",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-49.jpg",
+    "scenes": [
+      "images/products/scenes/product-49-scene1.jpg",
+      "images/products/scenes/product-49-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-50",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-50.jpg",
+    "scenes": [
+      "images/products/scenes/product-50-scene1.jpg",
+      "images/products/scenes/product-50-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-51",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-51.jpg",
+    "scenes": [
+      "images/products/scenes/product-51-scene1.jpg",
+      "images/products/scenes/product-51-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-52",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-52.jpg",
+    "scenes": [
+      "images/products/scenes/product-52-scene1.jpg",
+      "images/products/scenes/product-52-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-53",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-53.jpg",
+    "scenes": [
+      "images/products/scenes/product-53-scene1.jpg",
+      "images/products/scenes/product-53-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-54",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-54.jpg",
+    "scenes": [
+      "images/products/scenes/product-54-scene1.jpg",
+      "images/products/scenes/product-54-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-55",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-55.jpg",
+    "scenes": [
+      "images/products/scenes/product-55-scene1.jpg",
+      "images/products/scenes/product-55-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-56",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-56.jpg",
+    "scenes": [
+      "images/products/scenes/product-56-scene1.jpg",
+      "images/products/scenes/product-56-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-57",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-57.jpg",
+    "scenes": [
+      "images/products/scenes/product-57-scene1.jpg",
+      "images/products/scenes/product-57-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-58",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-58.jpg",
+    "scenes": [
+      "images/products/scenes/product-58-scene1.jpg",
+      "images/products/scenes/product-58-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-59",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-59.jpg",
+    "scenes": [
+      "images/products/scenes/product-59-scene1.jpg",
+      "images/products/scenes/product-59-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-60",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-60.jpg",
+    "scenes": [
+      "images/products/scenes/product-60-scene1.jpg",
+      "images/products/scenes/product-60-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-61",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-61.jpg",
+    "scenes": [
+      "images/products/scenes/product-61-scene1.jpg",
+      "images/products/scenes/product-61-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-62",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-62.jpg",
+    "scenes": [
+      "images/products/scenes/product-62-scene1.jpg",
+      "images/products/scenes/product-62-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-63",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-63.jpg",
+    "scenes": [
+      "images/products/scenes/product-63-scene1.jpg",
+      "images/products/scenes/product-63-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-64",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-64.jpg",
+    "scenes": [
+      "images/products/scenes/product-64-scene1.jpg",
+      "images/products/scenes/product-64-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-65",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-65.jpg",
+    "scenes": [
+      "images/products/scenes/product-65-scene1.jpg",
+      "images/products/scenes/product-65-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-66",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-66.jpg",
+    "scenes": [
+      "images/products/scenes/product-66-scene1.jpg",
+      "images/products/scenes/product-66-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-67",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-67.jpg",
+    "scenes": [
+      "images/products/scenes/product-67-scene1.jpg",
+      "images/products/scenes/product-67-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-68",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-68.jpg",
+    "scenes": [
+      "images/products/scenes/product-68-scene1.jpg",
+      "images/products/scenes/product-68-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-69",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-69.jpg",
+    "scenes": [
+      "images/products/scenes/product-69-scene1.jpg",
+      "images/products/scenes/product-69-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-70",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-70.jpg",
+    "scenes": [
+      "images/products/scenes/product-70-scene1.jpg",
+      "images/products/scenes/product-70-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-71",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-71.jpg",
+    "scenes": [
+      "images/products/scenes/product-71-scene1.jpg",
+      "images/products/scenes/product-71-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-72",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-72.jpg",
+    "scenes": [
+      "images/products/scenes/product-72-scene1.jpg",
+      "images/products/scenes/product-72-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-73",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-73.jpg",
+    "scenes": [
+      "images/products/scenes/product-73-scene1.jpg",
+      "images/products/scenes/product-73-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-74",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-74.jpg",
+    "scenes": [
+      "images/products/scenes/product-74-scene1.jpg",
+      "images/products/scenes/product-74-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-75",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-75.jpg",
+    "scenes": [
+      "images/products/scenes/product-75-scene1.jpg",
+      "images/products/scenes/product-75-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-76",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-76.jpg",
+    "scenes": [
+      "images/products/scenes/product-76-scene1.jpg",
+      "images/products/scenes/product-76-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-77",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-77.jpg",
+    "scenes": [
+      "images/products/scenes/product-77-scene1.jpg",
+      "images/products/scenes/product-77-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-78",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-78.jpg",
+    "scenes": [
+      "images/products/scenes/product-78-scene1.jpg",
+      "images/products/scenes/product-78-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-79",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-79.jpg",
+    "scenes": [
+      "images/products/scenes/product-79-scene1.jpg",
+      "images/products/scenes/product-79-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-80",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-80.jpg",
+    "scenes": [
+      "images/products/scenes/product-80-scene1.jpg",
+      "images/products/scenes/product-80-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-81",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-81.jpg",
+    "scenes": [
+      "images/products/scenes/product-81-scene1.jpg",
+      "images/products/scenes/product-81-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-82",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-82.jpg",
+    "scenes": [
+      "images/products/scenes/product-82-scene1.jpg",
+      "images/products/scenes/product-82-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-83",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-83.jpg",
+    "scenes": [
+      "images/products/scenes/product-83-scene1.jpg",
+      "images/products/scenes/product-83-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-84",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-84.jpg",
+    "scenes": [
+      "images/products/scenes/product-84-scene1.jpg",
+      "images/products/scenes/product-84-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-85",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-85.jpg",
+    "scenes": [
+      "images/products/scenes/product-85-scene1.jpg",
+      "images/products/scenes/product-85-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-86",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-86.jpg",
+    "scenes": [
+      "images/products/scenes/product-86-scene1.jpg",
+      "images/products/scenes/product-86-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-87",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-87.jpg",
+    "scenes": [
+      "images/products/scenes/product-87-scene1.jpg",
+      "images/products/scenes/product-87-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-88",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-88.jpg",
+    "scenes": [
+      "images/products/scenes/product-88-scene1.jpg",
+      "images/products/scenes/product-88-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-89",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-89.jpg",
+    "scenes": [
+      "images/products/scenes/product-89-scene1.jpg",
+      "images/products/scenes/product-89-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-90",
+    "name": "New Product",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
+    "description": "Product description here.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "Natural",
+      "finish": "Matte"
+    },
+    "image": "images/products/product-90.jpg",
+    "scenes": [
+      "images/products/scenes/product-90-scene1.jpg",
+      "images/products/scenes/product-90-scene2.jpg"
     ],
     "featured": false
   }

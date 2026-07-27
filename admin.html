@@ -181,8 +181,84 @@ async function loadAll() {
 }
 
 async function loadImages(folder) {
-  try { return await api('GET',`/api/images?folder=${encodeURIComponent(folder)}`); }
+  try {
+    const r = await api('GET',`/api/images?folder=${encodeURIComponent(folder)}`);
+    // Support both old array format and new {files,dirs} format
+    return Array.isArray(r) ? r : (r.files || []);
+  }
   catch(e) { return []; }
+}
+
+async function loadImagesFull(folder) {
+  try {
+    const r = await api('GET',`/api/images?folder=${encodeURIComponent(folder)}`);
+    return Array.isArray(r) ? {files: r, dirs: []} : r;
+  }
+  catch(e) { return {files: [], dirs: []}; }
+}
+
+// ── Folder-aware Picker Body (shared by all image pickers) ──
+let _pickerCurrentFolder = '';
+let _pickerRefreshFn = null;
+
+function pickerBodyHTML(files, dirs, selectedPath) {
+  const folder = _pickerCurrentFolder;
+  const parentFolder = folder.includes('/') ? folder.substring(0, folder.lastIndexOf('/')) : null;
+  let html = '';
+
+  // Folder bar
+  html += `<div style="font-size:0.75rem;color:var(--muted);margin-bottom:8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+    <span>📁</span>`;
+  const parts = folder.split('/');
+  for (let i = 0; i < parts.length; i++) {
+    const sub = parts.slice(0, i + 1).join('/');
+    html += `<span style="color:var(--blue);cursor:pointer" onclick="navigatePickerTo('${escAttr(sub)}')">${esc(parts[i])}</span>`;
+    if (i < parts.length - 1) html += '<span style="color:var(--muted)">/</span>';
+  }
+  html += `</div>`;
+
+  // Subdirectory navigation
+  if (parentFolder || dirs.length > 0) {
+    html += '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">';
+    if (parentFolder) {
+      html += `<button class="btn btn-outline btn-xs" onclick="navigatePickerTo('${escAttr(parentFolder)}')">📁 .. 上级目录</button>`;
+    }
+    for (const d of dirs) {
+      html += `<button class="btn btn-outline btn-xs" onclick="navigatePickerTo('${escAttr(d.path)}')">📁 ${esc(d.name)}</button>`;
+    }
+    html += '</div>';
+  }
+
+  // Image grid
+  html += '<div class="picker-grid" id="picker-grid">';
+  if (files.length === 0 && dirs.length === 0) {
+    html += `<div class="picker-empty">此文件夹暂无图片<br><small>请先上传图片到 ${esc(folder)}/</small></div>`;
+  }
+  for (const img of files) {
+    html += `
+      <div class="picker-item ${img.path===selectedPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')">
+        <img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${esc(img.name)}</span>'">
+      </div>`;
+  }
+  html += '</div>';
+  return html;
+}
+
+function navigatePickerTo(newFolder) {
+  if (!_pickerRefreshFn) return;
+  _pickerCurrentFolder = newFolder;
+  _pickerRefreshFn(newFolder);
+}
+
+function refreshPickerBody(files, dirs) {
+  const overlay = document.getElementById('picker-modal-overlay');
+  if (!overlay) return;
+  const body = overlay.querySelector('.picker-body');
+  if (body) body.innerHTML = pickerBodyHTML(files, dirs, window._pickerSelected);
+}
+
+function loadImagesWithRefresh(folder) {
+  loadImagesFull(folder).then(r => refreshPickerBody(r.files, r.dirs));
 }
 
 // ── Tabs ──
@@ -229,6 +305,7 @@ async function renderProducts() {
       <button class="btn btn-accent btn-sm" onclick="addProduct()">+ 添加产品</button>
       <button class="btn btn-accent btn-sm" onclick="uploadProductImage()">📤 上传产品图片</button>
       <button class="btn btn-green btn-sm" onclick="saveProducts()">💾 保存产品数据</button>
+      <button class="btn btn-danger btn-sm" onclick="deleteAllProducts()">🗑️ 一键删除全部</button>
     </div>
     <div class="card-grid" id="prod-grid">`;
 
@@ -237,6 +314,10 @@ async function renderProducts() {
   const ps = (document.getElementById('ps')?.value||'').toLowerCase();
   if (pf!=='all') list = list.filter(p=>p.category===pf);
   if (ps) list = list.filter(p=>p.name.toLowerCase().includes(ps)||p.description.toLowerCase().includes(ps));
+  // Sort by name (natural sort: "GR-6" before "GR-10")
+  list = [...list].sort(naturalCompare);
+  // Also keep the raw products sorted
+  products.sort(naturalCompare);
 
   html += list.map(p => {
     const imgName = p.image.split('/').pop();
@@ -246,6 +327,7 @@ async function renderProducts() {
       <div class="card-top">
         <div class="card-img" onclick="showImagePicker('${p.id}','image','${escAttr(imgPath)}')" title="点击选择产品图片">
           ${p.featured?'<span class="hot-tag">HOT</span>':''}
+          <img src="${imgPath}" alt="" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover;position:relative;z-index:1">
           <span class="no-img">📷<br>${imgName}</span>
         </div>
         <div class="card-body">
@@ -275,33 +357,30 @@ let _pickerCallback = null;
 function showImagePicker(prodId, field, currentPath) {
   const p = products.find(x=>x.id===prodId);
   if (!p) return;
-  const folder = currentPath.substring(0, currentPath.lastIndexOf('/'));
+  const folder = currentPath.includes('/') ? currentPath.substring(0, currentPath.lastIndexOf('/')) : 'images/products';
+  window._pickerSelected = currentPath;
+  _pickerCurrentFolder = folder;
+  _pickerRefreshFn = loadImagesWithRefresh;
 
-  loadImages(folder).then(imgs => {
+  loadImagesFull(folder).then(r => {
     const overlay = document.createElement('div');
     overlay.className = 'modal-overlay';
+    overlay.id = 'picker-modal-overlay';
     overlay.innerHTML = `
-      <div class="modal" style="max-width:600px">
+      <div class="modal" style="max-width:660px">
         <h2>🖼️ 选择图片 — ${esc(p.name)}</h2>
-        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath}</p>
-        <div class="picker-grid" id="picker-grid">
-          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片<br><small>请先上传图片到 ${folder}/</small></div>` : ''}
-          ${imgs.map(img => `
-            <div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')">
-              <img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'">
-            </div>`).join('')}
-        </div>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${esc(currentPath)}</p>
+        <div class="picker-body">${pickerBodyHTML(r.files, r.dirs, currentPath)}</div>
         <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
-          <button class="btn btn-outline btn-sm" onclick="uploadAndRefresh('${folder}','${prodId}','${field}')">📤 上传新图片到此文件夹</button>
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefresh('${escAttr(folder)}','${prodId}','${field}')">📤 上传到当前文件夹</button>
           <div style="display:flex;gap:8px">
-            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-outline btn-sm" onclick="document.getElementById('picker-modal-overlay').remove()">取消</button>
             <button class="btn btn-accent btn-sm" onclick="confirmPick('${prodId}','${field}')">✅ 确认选择</button>
           </div>
         </div>
       </div>`;
     document.body.appendChild(overlay);
     overlay.addEventListener('click', e => { if (e.target===overlay) overlay.remove(); });
-    window._pickerSelected = currentPath;
   });
 }
 
@@ -319,7 +398,7 @@ function confirmPick(prodId, field) {
     p.scenes = [`images/products/scenes/${p.id}-scene1.jpg`, `images/products/scenes/${p.id}-scene2.jpg`];
   }
   saveProducts().then(() => {
-    document.querySelector('.modal-overlay')?.remove();
+    document.getElementById('picker-modal-overlay')?.remove();
     renderPage();
     toast('✅ 图片已更新','ok');
   });
@@ -327,8 +406,8 @@ function confirmPick(prodId, field) {
 
 async function uploadAndRefresh(folder, prodId, field) {
   await uploadToFolder(folder);
-  // Re-open picker with fresh images
-  document.querySelector('.modal-overlay')?.remove();
+  // Re-open picker at current folder with fresh images
+  document.getElementById('picker-modal-overlay')?.remove();
   const p = products.find(x=>x.id===prodId);
   if (p) showImagePicker(prodId, field, p[field]);
 }
@@ -447,8 +526,18 @@ function deleteProduct(id) {
 }
 
 async function saveProducts() {
+  products.sort(naturalCompare);
   await api('PUT','/api/data?file=data/products.json',products);
   toast('💾 产品数据已保存','ok');
+}
+
+async function deleteAllProducts() {
+  if (!confirm(`确定删除全部 ${products.length} 个产品？此操作不可恢复！`)) return;
+  if (!confirm('再次确认：删除全部产品数据？')) return;
+  products = [];
+  await saveProducts();
+  renderPage();
+  toast('🗑️ 已删除全部产品','ok');
 }
 
 // ══════════ CERTS ══════════
@@ -457,6 +546,7 @@ async function renderCerts() {
     <div class="toolbar">
       <button class="btn btn-accent btn-sm" onclick="addCert()">+ 添加证书</button>
       <button class="btn btn-green btn-sm" onclick="saveCerts()">💾 保存</button>
+      <button class="btn btn-danger btn-sm" onclick="deleteAllCerts()">🗑️ 一键删除全部</button>
     </div>
     <div class="card-grid">`;
 
@@ -465,6 +555,7 @@ async function renderCerts() {
     <div class="card">
       <div class="card-top">
         <div class="card-img" onclick="showCertImagePicker('${c.id}','${escAttr(c.image)}')" title="点击选择证书图片">
+          <img src="${escAttr(c.image)}" alt="" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover;position:relative;z-index:1">
           <span class="no-img">📜<br>${c.image.split('/').pop()}</span>
         </div>
         <div class="card-body">
@@ -485,28 +576,28 @@ async function renderCerts() {
 }
 
 function showCertImagePicker(certId, currentPath) {
-  const folder = 'images/certs';
-  loadImages(folder).then(imgs => {
-    const overlay = document.createElement('div'); overlay.className='modal-overlay';
+  const folder = currentPath.includes('/') ? currentPath.substring(0, currentPath.lastIndexOf('/')) : 'images/certs';
+  window._pickerSelected = currentPath;
+  _pickerCurrentFolder = folder;
+  _pickerRefreshFn = loadImagesWithRefresh;
+
+  loadImagesFull(folder).then(r => {
+    const overlay = document.createElement('div'); overlay.className='modal-overlay'; overlay.id='picker-modal-overlay';
     overlay.innerHTML = `
-      <div class="modal" style="max-width:600px">
+      <div class="modal" style="max-width:660px">
         <h2>🖼️ 选择证书图片</h2>
-        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath}</p>
-        <div class="picker-grid">
-          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片</div>` : ''}
-          ${imgs.map(img => `<div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')"><img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'"></div>`).join('')}
-        </div>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${esc(currentPath)}</p>
+        <div class="picker-body">${pickerBodyHTML(r.files, r.dirs, currentPath)}</div>
         <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
-          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshCert('${folder}','${certId}')">📤 上传新图片</button>
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshCert('${escAttr(folder)}','${certId}')">📤 上传到当前文件夹</button>
           <div style="display:flex;gap:8px">
-            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-outline btn-sm" onclick="document.getElementById('picker-modal-overlay').remove()">取消</button>
             <button class="btn btn-accent btn-sm" onclick="confirmCertPick('${certId}')">✅ 确认选择</button>
           </div>
         </div>
       </div>`;
     document.body.appendChild(overlay);
     overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
-    window._pickerSelected = currentPath;
   });
 }
 
@@ -514,12 +605,12 @@ function confirmCertPick(certId) {
   const c = certs.find(x=>x.id===certId);
   if (!c||!window._pickerSelected) return;
   c.image = window._pickerSelected;
-  saveCerts().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();toast('✅ 已更新','ok');});
+  saveCerts().then(()=>{document.getElementById('picker-modal-overlay')?.remove();renderPage();toast('✅ 已更新','ok');});
 }
 
 async function uploadAndRefreshCert(folder, certId) {
   await uploadToFolder(folder);
-  document.querySelector('.modal-overlay')?.remove();
+  document.getElementById('picker-modal-overlay')?.remove();
   const c = certs.find(x=>x.id===certId);
   if (c) showCertImagePicker(certId, c.image);
 }
@@ -564,6 +655,15 @@ async function saveCerts() {
   toast('💾 证书数据已保存','ok');
 }
 
+async function deleteAllCerts() {
+  if (!confirm(`确定删除全部 ${certs.length} 个证书？此操作不可恢复！`)) return;
+  if (!confirm('再次确认：删除全部证书数据？')) return;
+  certs = [];
+  await saveCerts();
+  renderPage();
+  toast('🗑️ 已删除全部证书','ok');
+}
+
 // ══════════ NEWS ══════════
 async function renderNews() {
   let html = `
@@ -571,6 +671,7 @@ async function renderNews() {
       <button class="btn btn-accent btn-sm" onclick="addNews()">+ 添加新闻</button>
       <button class="btn btn-accent btn-sm" onclick="uploadNewsImage()">📤 上传新闻封面图</button>
       <button class="btn btn-green btn-sm" onclick="saveNews()">💾 保存</button>
+      <button class="btn btn-danger btn-sm" onclick="deleteAllNews()">🗑️ 一键删除全部</button>
     </div>
     <div class="card-grid">`;
 
@@ -649,27 +750,27 @@ function saveNewsEdit(id) {
 
 function showNewsImagePicker(newsId, currentPath) {
   const folder = currentPath ? currentPath.substring(0, currentPath.lastIndexOf('/')) : 'images/news';
-  loadImages(folder).then(imgs => {
-    const overlay = document.createElement('div'); overlay.className='modal-overlay';
+  window._pickerSelected = currentPath || '';
+  _pickerCurrentFolder = folder;
+  _pickerRefreshFn = loadImagesWithRefresh;
+
+  loadImagesFull(folder).then(r => {
+    const overlay = document.createElement('div'); overlay.className='modal-overlay'; overlay.id='picker-modal-overlay';
     overlay.innerHTML = `
-      <div class="modal" style="max-width:600px">
+      <div class="modal" style="max-width:660px">
         <h2>🖼️ 选择新闻封面图</h2>
-        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${currentPath||'无'}</p>
-        <div class="picker-grid">
-          ${imgs.length===0 ? `<div class="picker-empty">此文件夹暂无图片<br><small>请先上传图片到 ${folder}/</small></div>` : ''}
-          ${imgs.map(img => `<div class="picker-item ${img.path===currentPath?'selected':''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')"><img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'"></div>`).join('')}
-        </div>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前: ${esc(currentPath||'无')}</p>
+        <div class="picker-body">${pickerBodyHTML(r.files, r.dirs, currentPath||'')}</div>
         <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
-          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshNewsImg('${folder}','${newsId}','${escAttr(currentPath||'')}')">📤 上传新图片到此文件夹</button>
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshNewsImg('${escAttr(folder)}','${newsId}','${escAttr(currentPath||'')}')">📤 上传到当前文件夹</button>
           <div style="display:flex;gap:8px">
-            <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
+            <button class="btn btn-outline btn-sm" onclick="document.getElementById('picker-modal-overlay').remove()">取消</button>
             <button class="btn btn-accent btn-sm" onclick="confirmNewsImagePick('${newsId}')">✅ 确认选择</button>
           </div>
         </div>
       </div>`;
     document.body.appendChild(overlay);
     overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
-    window._pickerSelected = currentPath;
   });
 }
 
@@ -677,12 +778,12 @@ function confirmNewsImagePick(newsId) {
   const n = newsList.find(x=>x.id===newsId);
   if (!n||!window._pickerSelected) return;
   n.image = window._pickerSelected;
-  saveNews().then(()=>{document.querySelector('.modal-overlay')?.remove();renderPage();toast('✅ 封面图已更新','ok');});
+  saveNews().then(()=>{document.getElementById('picker-modal-overlay')?.remove();renderPage();toast('✅ 封面图已更新','ok');});
 }
 
 async function uploadAndRefreshNewsImg(folder, newsId, currentPath) {
   await uploadToFolder(folder);
-  document.querySelector('.modal-overlay')?.remove();
+  document.getElementById('picker-modal-overlay')?.remove();
   const n = newsList.find(x=>x.id===newsId);
   if (n) showNewsImagePicker(newsId, n.image||currentPath);
 }
@@ -726,12 +827,35 @@ async function saveNews() {
   toast('💾 新闻数据已保存','ok');
 }
 
+async function deleteAllNews() {
+  if (!confirm(`确定删除全部 ${newsList.length} 条新闻？此操作不可恢复！`)) return;
+  if (!confirm('再次确认：删除全部新闻数据？')) return;
+  newsList = [];
+  await saveNews();
+  renderPage();
+  toast('🗑️ 已删除全部新闻','ok');
+}
+
 
 
 // ══════════ SITE IMAGES ══════════
 let siteImageFolders = {
   factory: {folder:'images/factory', label:'工厂图片', count:6, prefix:'factory-', ext:'.jpg'},
-  apps: {folder:'images/apps', label:'应用场景图片', count:3, names:['app-residential','app-commercial','app-exterior'], ext:'.jpg'},
+  apps: {folder:'images/apps', label:'应用场景图片', count:9, names:[
+    'app-residential-1','app-residential-2','app-residential-3',
+    'app-commercial-1','app-commercial-2','app-commercial-3',
+    'app-exterior-1','app-exterior-2','app-exterior-3'
+  ], ext:'.jpg', displayNames:{
+    'app-residential-1':'首页·住宅封面 + 住宅·客厅',
+    'app-residential-2':'住宅·主卧',
+    'app-residential-3':'住宅·浴室',
+    'app-commercial-1':'首页·商业封面 + 商业·酒店大堂',
+    'app-commercial-2':'商业·餐厅',
+    'app-commercial-3':'商业·办公室',
+    'app-exterior-1':'首页·室外封面 + 室外·建筑立面',
+    'app-exterior-2':'室外·别墅外观',
+    'app-exterior-3':'室外·备用'
+  }},
   projects: {folder:'images/projects', label:'项目案例图片', count:6, prefix:'project-', ext:'.jpg'},
   hero: {folder:'images/bg', label:'首页大图背景', count:1, names:['hero-bg'], ext:'.jpg'},
   company: {folder:'images/factory', label:'首页公司展示图', count:1, names:['factory-01'], ext:'.jpg', displayName:'公司/工厂展示图'}
@@ -744,7 +868,7 @@ async function renderSiteImages() {
     {key:'hero', title:'首页 Hero 大图背景', hint:'位置: 首页顶部全屏背景图 — 建议尺寸 1920×1080', single:'hero-bg.jpg'},
     {key:'company', title:'首页公司展示图', hint:'位置: 首页 Who We Are 区域 — 建议尺寸 800×600', single:'factory-01.jpg'},
     {key:'factory', title:'工厂图片 (6张)', hint:'位置: 工厂页面 (factory.html)', grid:true},
-    {key:'apps', title:'应用场景图片 (3张)', hint:'位置: 首页应用区域 + 应用场景页面', grid:true},
+    {key:'apps', title:'应用场景图片 (9张)', hint:'位置: 首页3张封面 + 应用场景页9张详情', grid:true},
     {key:'projects', title:'项目案例图片 (6张)', hint:'位置: 首页项目区域 + 项目案例页面', grid:true}
   ];
 
@@ -790,7 +914,7 @@ async function renderSiteImages() {
                  style="width:100%;height:100%;object-fit:cover">
             <span class="no-img" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%">📷<br>${img.name}</span>
           </div>
-          <div style="font-size:0.68rem;color:var(--muted);margin-top:4px">${img.name}</div>
+          <div style="font-size:0.68rem;color:var(--muted);margin-top:4px">${cfg.displayNames?.[img.name] || img.name}</div>
         </div>`;
     }
 
@@ -806,31 +930,28 @@ async function renderSiteImages() {
 
 async function openSiteImagePicker(targetPath, displayName, folder) {
   _sitePickerTarget = { path: targetPath, name: displayName, folder };
-  const imgs = await loadImages(folder);
-
-  const overlay = document.createElement('div'); overlay.className = 'modal-overlay';
-  overlay.innerHTML = `
-    <div class="modal" style="max-width:600px">
-      <h2>🖼️ 选择图片替换 ${esc(displayName)}</h2>
-      <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前目标: ${esc(targetPath)}</p>
-      <div class="picker-grid">
-        ${imgs.length === 0 ? '<div class="picker-empty">此文件夹暂无图片<br><small>请先上传</small></div>' : ''}
-        ${imgs.map(img => `
-          <div class="picker-item ${img.path === targetPath ? 'selected' : ''}" data-path="${escAttr(img.path)}" onclick="selectPickerItem(this,'${escAttr(img.path)}')">
-            <img src="${img.path}" alt="${img.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=empty>${img.name}</span>'">
-          </div>`).join('')}
-      </div>
-      <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
-        <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshSitePicker('${folder}')">📤 上传新图片到此文件夹</button>
-        <div style="display:flex;gap:8px">
-          <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">取消</button>
-          <button class="btn btn-accent btn-sm" onclick="confirmSiteImagePick()">✅ 确认替换</button>
-        </div>
-      </div>
-    </div>`;
-  document.body.appendChild(overlay);
-  overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
   window._pickerSelected = targetPath;
+  _pickerCurrentFolder = folder;
+  _pickerRefreshFn = loadImagesWithRefresh;
+
+  loadImagesFull(folder).then(r => {
+    const overlay = document.createElement('div'); overlay.className = 'modal-overlay'; overlay.id = 'picker-modal-overlay';
+    overlay.innerHTML = `
+      <div class="modal" style="max-width:660px">
+        <h2>🖼️ 选择图片替换 ${esc(displayName)}</h2>
+        <p style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">当前目标: ${esc(targetPath)}</p>
+        <div class="picker-body">${pickerBodyHTML(r.files, r.dirs, targetPath)}</div>
+        <div style="display:flex;gap:8px;justify-content:space-between;margin-top:12px">
+          <button class="btn btn-outline btn-sm" onclick="uploadAndRefreshSitePicker('${escAttr(folder)}')">📤 上传到当前文件夹</button>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-outline btn-sm" onclick="document.getElementById('picker-modal-overlay').remove()">取消</button>
+            <button class="btn btn-accent btn-sm" onclick="confirmSiteImagePick()">✅ 确认替换</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(overlay);
+    overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
+  });
 }
 
 async function confirmSiteImagePick() {
@@ -839,20 +960,19 @@ async function confirmSiteImagePick() {
   const sourcePath = window._pickerSelected;
 
   if (sourcePath === targetPath) {
-    document.querySelector('.modal-overlay')?.remove();
+    document.getElementById('picker-modal-overlay')?.remove();
     toast('⚠ 选择的是同一个文件','err');
     return;
   }
 
   try {
-    // Fetch the selected image as blob, then re-upload with target filename
     const res = await fetch(sourcePath);
     if (!res.ok) throw new Error('无法读取所选图片');
     const blob = await res.blob();
     let file = new File([blob], targetName, { type: blob.type || 'image/jpeg' });
     file = await compressImage(file);
     await apiUpload(folder, file, targetName);
-    document.querySelector('.modal-overlay')?.remove();
+    document.getElementById('picker-modal-overlay')?.remove();
     renderPage();
     toast('✅ ' + targetName + ' 已替换! 刷新网站页面查看','ok');
   } catch(e) {
@@ -862,7 +982,7 @@ async function confirmSiteImagePick() {
 
 async function uploadAndRefreshSitePicker(folder) {
   await uploadToFolder(folder);
-  document.querySelector('.modal-overlay')?.remove();
+  document.getElementById('picker-modal-overlay')?.remove();
   if (_sitePickerTarget) {
     openSiteImagePicker(_sitePickerTarget.path, _sitePickerTarget.name, _sitePickerTarget.folder);
   }
@@ -943,6 +1063,29 @@ async function batchCompressFolder(folder) {
 }
 
 // ── Utils ──
+function naturalCompare(a, b) {
+  // Extract name from object if passed as product object
+  const sa = (typeof a === 'string' ? a : (a.name || '')).toString();
+  const sb = (typeof b === 'string' ? b : (b.name || '')).toString();
+  // Split into chunks of digits and non-digits
+  const re = /(\d+)|(\D+)/g;
+  const aa = sa.match(re) || [];
+  const bb = sb.match(re) || [];
+  for (let i = 0; i < Math.max(aa.length, bb.length); i++) {
+    const ca = aa[i] || '';
+    const cb = bb[i] || '';
+    // If both are numbers, compare numerically
+    const na = parseInt(ca, 10), nb = parseInt(cb, 10);
+    if (!isNaN(na) && !isNaN(nb)) {
+      if (na !== nb) return na - nb;
+    } else {
+      const cmp = ca.localeCompare(cb, 'zh');
+      if (cmp !== 0) return cmp;
+    }
+  }
+  return 0;
+}
+
 function esc(s){if(!s)return'';const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
 function escAttr(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function toast(msg,type){

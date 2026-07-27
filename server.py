@@ -111,10 +111,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             try:
                 target = self.safe_path(folder)
                 if not target.is_dir():
-                    return self.json(200, [])
+                    return self.json(200, {'files': [], 'dirs': []})
                 files = []
+                dirs = []
                 for f in sorted(target.iterdir()):
-                    if f.is_file() and f.suffix.lower() in ('.jpg', '.jpeg', '.png', '.gif', '.webp', '.svg'):
+                    if f.is_dir():
+                        # Skip hidden dirs
+                        if not f.name.startswith('.'):
+                            dirs.append({
+                                'name': f.name,
+                                'path': f'{folder}/{f.name}'
+                            })
+                    elif f.is_file() and f.suffix.lower() in ('.jpg', '.jpeg', '.png', '.gif', '.webp', '.svg', '.avif'):
                         size = f.stat().st_size
                         files.append({
                             'name': f.name,
@@ -122,7 +130,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                             'size': size,
                             'sizeKb': round(size / 1024, 1)
                         })
-                return self.json(200, files)
+                return self.json(200, {'files': files, 'dirs': dirs})
             except ValueError as e:
                 return self.json(403, {'error': str(e)})
 
@@ -196,7 +204,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
                 # Sanitize filename — use override name if provided
                 safe_name = (save_as or filename).replace('\\', '/').split('/')[-1]
-                safe_name = "".join(c for c in safe_name if c.isalnum() or c in '._- ()')
+                # Keep alphanumeric, Chinese chars, common symbols
+                safe_name = "".join(c for c in safe_name if c.isalnum() or '一' <= c <= '鿿' or c in '._- ()')
                 if not safe_name:
                     return self.json(400, {'error': 'Invalid filename'})
 
