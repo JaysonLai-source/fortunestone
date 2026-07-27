@@ -1,0 +1,30 @@
+@echo off
+chcp 65001 >nul
+title Fortune Stone - Deploy to Cloudflare
+cd /d "%~dp0"
+
+echo.
+echo ╔══════════════════════════════════════════════╗
+echo ║   Fortune Stone - Deploy to Cloudflare       ║
+echo ╚══════════════════════════════════════════════╝
+echo.
+
+echo [1/3] Checking git status...
+git status --short
+
+echo.
+echo [2/3] Committing changes...
+set /p MSG="Enter commit message (or press Enter for default): "
+if "%MSG%"=="" set MSG=Update content
+git add -A
+git commit -m "%MSG%"
+
+echo.
+echo [3/3] Deploying to Cloudflare Pages...
+npx wrangler pages deploy
+
+echo.
+echo Deploy complete!
+echo Website: https://www.fortuneflexiblestone.com
+echo.
+pause

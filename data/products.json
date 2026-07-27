@@ -1,110 +1,5 @@
 [
   {
-    "id": "travertine-01",
-    "name": "Travertine Classic",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Classic tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Classic",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-01.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-01-scene1.jpg",
-      "images/products/scenes/travertine-01-scene2.jpg"
-    ],
-    "featured": true
-  },
-  {
-    "id": "travertine-02",
-    "name": "Travertine Silver",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Silver tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Silver",
-      "finish": "Matte"
-    },
-    "image": "images/products/hero-bg.jpg",
-    "scenes": [
-      "images/products/hero-bg-scene1.jpg",
-      "images/products/hero-bg-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-03",
-    "name": "Travertine Gold",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Gold tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Gold",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-03.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-03-scene1.jpg",
-      "images/products/scenes/travertine-03-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-04",
-    "name": "Travertine Ivory",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Ivory tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Ivory",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-04.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-04-scene1.jpg",
-      "images/products/scenes/travertine-04-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "travertine-05",
-    "name": "Travertine Pearl",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Natural travertine pore structure with warm Pearl tones. Ideal for hotel lobbies, villa interiors, and luxury commercial spaces.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Pearl",
-      "finish": "Matte"
-    },
-    "image": "images/products/travertine-05.jpg",
-    "scenes": [
-      "images/products/scenes/travertine-05-scene1.jpg",
-      "images/products/scenes/travertine-05-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
     "id": "travertine-06",
     "name": "Travertine Mocha",
     "category": "travertine",
@@ -690,7 +585,7 @@
       "images/products/scenes/litchi-03-scene1.jpg",
       "images/products/scenes/litchi-03-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "litchi-04",
@@ -1278,7 +1173,7 @@
       "images/products/scenes/slate-01-scene1.jpg",
       "images/products/scenes/slate-01-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "slate-02",
@@ -1299,7 +1194,7 @@
       "images/products/scenes/slate-02-scene1.jpg",
       "images/products/scenes/slate-02-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "slate-03",
@@ -1320,7 +1215,7 @@
       "images/products/scenes/slate-03-scene1.jpg",
       "images/products/scenes/slate-03-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "slate-04",
@@ -1593,7 +1488,7 @@
       "images/products/scenes/linen-01-scene1.jpg",
       "images/products/scenes/linen-01-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "linen-02",
@@ -1614,7 +1509,7 @@
       "images/products/scenes/linen-02-scene1.jpg",
       "images/products/scenes/linen-02-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "linen-03",
@@ -1635,7 +1530,7 @@
       "images/products/scenes/linen-03-scene1.jpg",
       "images/products/scenes/linen-03-scene2.jpg"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "id": "linen-04",

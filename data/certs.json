@@ -12,12 +12,6 @@
     "desc": "European Conformity for Construction Products"
   },
   {
-    "id": "cert-03",
-    "name": "SGS Test Report",
-    "image": "images/certs/cert-03.jpg",
-    "desc": "Third-party testing for durability, fire resistance, and weather performance"
-  },
-  {
     "id": "cert-04",
     "name": "Fire Rating A2",
     "image": "images/certs/微信图片_20260719143056_13_79.jpg",
@@ -28,11 +22,5 @@
     "name": "Environmental Product Declaration",
     "image": "images/certs/微信图片_20260719143108_16_79.jpg",
     "desc": "EPD — Green building material compliance"
-  },
-  {
-    "id": "cert-06",
-    "name": "Patent Certificate",
-    "image": "images/certs/微信图片_20260719143100_14_79.jpg",
-    "desc": "MCM flexible stone formula and production process patent"
   }
 ]

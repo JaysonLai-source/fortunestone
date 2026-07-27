@@ -1,0 +1,21 @@
+# HTML pages — always check for updates
+/*.html
+  Cache-Control: no-cache
+
+# Data files (JSON) — always check for updates
+/data/*
+  Cache-Control: no-cache
+
+# CSS and JS — cache for 1 hour, but revalidate
+/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Images — cache longer (7 days), immutable content
+/images/*
+  Cache-Control: public, max-age=604800
+
+# Root catch-all
+/*
+  Cache-Control: no-cache

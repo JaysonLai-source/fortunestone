@@ -23,6 +23,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header('Access-Control-Allow-Origin', '*')
         self.send_header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS')
         self.send_header('Access-Control-Allow-Headers', '*')
+        # Only set no-cache on data files and pages, allow image caching locally
+        path = self.path.split('?')[0]
+        if not any(path.lower().endswith(ext) for ext in ('.jpg','.jpeg','.png','.gif','.webp','.svg','.ico','.woff2','.woff')):
+            self.send_header('Cache-Control', 'no-cache, no-store, must-revalidate')
+            self.send_header('Pragma', 'no-cache')
+            self.send_header('Expires', '0')
+        else:
+            self.send_header('Cache-Control', 'public, max-age=3600')
         super().end_headers()
 
     def do_OPTIONS(self):
@@ -35,6 +43,23 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.handle_api_get(p)
         else:
             super().do_GET()
+
+    def send_error(self, code, message=None, explain=None):
+        """Serve custom 404.html for 404 errors."""
+        if code == 404:
+            f404 = ROOT / '404.html'
+            if f404.is_file():
+                try:
+                    content = f404.read_bytes()
+                    self.send_response(404)
+                    self.send_header('Content-Type', 'text/html; charset=utf-8')
+                    self.send_header('Content-Length', len(content))
+                    self.end_headers()
+                    self.wfile.write(content)
+                    return
+                except OSError:
+                    pass
+        super().send_error(code, message, explain)
 
     def do_POST(self):
         p = urllib.parse.urlparse(self.path)

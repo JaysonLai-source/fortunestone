@@ -316,9 +316,7 @@ function confirmPick(prodId, field) {
   if (!p||!window._pickerSelected) return;
   p[field] = window._pickerSelected;
   if (field==='image') {
-    // auto-update scenes paths to same folder convention
-    const base = p.image.replace(/\.(jpg|jpeg|png)$/i,'');
-    p.scenes = [base+'-scene1.jpg', base+'-scene2.jpg'];
+    p.scenes = [`images/products/scenes/${p.id}-scene1.jpg`, `images/products/scenes/${p.id}-scene2.jpg`];
   }
   saveProducts().then(() => {
     document.querySelector('.modal-overlay')?.remove();
@@ -527,7 +525,9 @@ async function uploadAndRefreshCert(folder, certId) {
 }
 
 function addCert() {
-  const id = 'cert-'+String(certs.length+1).padStart(2,'0');
+  let maxN = 0;
+  certs.forEach(c => { const m = c.id.match(/\d+/); if (m) maxN = Math.max(maxN, parseInt(m[0])); });
+  const id = 'cert-'+String(maxN + 1).padStart(2,'0');
   certs.push({id,name:'新证书',image:'images/certs/'+id+'.jpg',desc:'证书描述'});
   saveCerts().then(()=>renderPage());
 }
