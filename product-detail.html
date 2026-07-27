@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Product Detail – Fortune Stone</title>
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="dns-prefetch" href="//formsubmit.co">
+<link rel="dns-prefetch" href="//wa.me">
+<link rel="canonical" href="https://www.fortuneflexiblestone.com/product-detail.html">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script type="application/ld+json" id="product-schema">
 {
   "@context":"https://schema.org",
@@ -85,22 +88,90 @@
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat →</a>
 </div>
 
-<script src="js/main.js?v=2"></script>
+<!-- Image Lightbox -->
+<div class="lightbox" id="img-lightbox">
+  <button class="lightbox-close">&times;</button>
+  <span class="lightbox-counter" id="lb-counter"></span>
+  <button class="lightbox-prev" id="lb-prev">&#10094;</button>
+  <button class="lightbox-next" id="lb-next">&#10095;</button>
+  <img class="lightbox-img" id="lb-img" src="" alt="">
+  <div class="lightbox-caption" id="lb-caption"></div>
+</div>
+
+<script src="js/main.js?v=3" defer></script>
 <script>
+(function(){
 const params = new URLSearchParams(window.location.search);
 const productId = params.get('id');
 
 function buildSpecsHTML(specs) {
-  return Object.entries(specs).map(([k,v]) => `
-    <div class="spec-row"><span class="spec-key">${k}</span><span class="spec-val">${v}</span></div>
-  `).join('');
+  return Object.entries(specs).map(function(kv){
+    return '<div class="spec-row"><span class="spec-key">'+kv[0]+'</span><span class="spec-val">'+kv[1]+'</span></div>';
+  }).join('');
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+// ── Lightbox logic ──────────────────────────────────
+var lbImages = [];
+var lbIndex = 0;
+var lb = document.getElementById('img-lightbox');
+var lbImg = document.getElementById('lb-img');
+var lbCaption = document.getElementById('lb-caption');
+var lbCounter = document.getElementById('lb-counter');
+
+function openLightbox(images, idx) {
+  lbImages = images;
+  lbIndex = idx;
+  showImage();
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function showImage() {
+  var img = lbImages[lbIndex];
+  lbImg.src = img.src;
+  lbCaption.textContent = img.caption || '';
+  lbCounter.textContent = (lbIndex+1) + ' / ' + lbImages.length;
+  if (lbImages.length <= 1) {
+    document.getElementById('lb-prev').style.display = 'none';
+    document.getElementById('lb-next').style.display = 'none';
+  } else {
+    document.getElementById('lb-prev').style.display = '';
+    document.getElementById('lb-next').style.display = '';
+  }
+}
+
+function closeLightbox() {
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('lb-prev').addEventListener('click', function(e){
+  e.stopPropagation();
+  lbIndex = (lbIndex - 1 + lbImages.length) % lbImages.length;
+  showImage();
+});
+document.getElementById('lb-next').addEventListener('click', function(e){
+  e.stopPropagation();
+  lbIndex = (lbIndex + 1) % lbImages.length;
+  showImage();
+});
+document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+lb.addEventListener('click', function(e){
+  if (e.target === lb) closeLightbox();
+});
+document.addEventListener('keydown', function(e){
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') { lbIndex = (lbIndex - 1 + lbImages.length) % lbImages.length; showImage(); }
+  if (e.key === 'ArrowRight') { lbIndex = (lbIndex + 1) % lbImages.length; showImage(); }
+});
+
+// ── Product rendering ────────────────────────────────
+document.addEventListener('DOMContentLoaded', function() {
   fetch('data/products.json')
-    .then(r => r.json())
-    .then(products => {
-      const product = products.find(p => p.id === productId);
+    .then(function(r){ return r.json(); })
+    .then(function(products) {
+      var product = products.find(function(p){ return p.id === productId; });
       if (!product) {
         document.getElementById('product-detail').innerHTML = '<div style="text-align:center;padding:80px;color:#9CA3AF"><h2>Product not found</h2><p><a href="products.html">Back to products</a></p></div>';
         return;
@@ -110,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('detail-name-breadcrumb').textContent = product.name;
 
       // Update JSON-LD schema
-      const schema = document.getElementById('product-schema');
+      var schema = document.getElementById('product-schema');
       schema.textContent = JSON.stringify({
         '@context':'https://schema.org',
         '@type':'Product',
@@ -121,53 +192,55 @@ document.addEventListener('DOMContentLoaded', () => {
         'manufacturer':{'@type':'Organization','name':'Guangdong Fortune Stone New Materials Co., Ltd'}
       });
 
-      document.getElementById('product-detail').innerHTML = `
-        <div class="detail-grid">
-          <div class="detail-gallery">
-            <div class="detail-main-img">
-              <img src="${product.image}" alt="${product.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${product.image.split('/').pop()}</span>
-            </div>
-          </div>
-          <div class="detail-info">
-            ${product.featured ? '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">HOT PRODUCT</span>' : ''}
-            <h1 style="font-size:2rem;margin-bottom:8px">${product.name}</h1>
-            <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">${product.categoryLabel}</p>
-            <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">${product.description}</p>
+      // Image — main image only
+      var allImages = [{src: product.image, caption: product.name}];
 
-            <h3 style="margin-bottom:12px;font-size:1rem">Specifications</h3>
-            <div class="detail-specs">
-              ${buildSpecsHTML(product.specs)}
-            </div>
+      document.getElementById('product-detail').innerHTML =
+        '<div class="detail-grid">'+
+          '<div class="detail-gallery">'+
+            '<div class="detail-main-img" id="detail-main-img" title="Click to enlarge">'+
+              '<img src="'+product.image.replace(/'/g,"\\'")+'" alt="'+product.name.replace(/'/g,"\\'")+'" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">'+product.image.split('/').pop()+'</span>'+
+            '</div>'+
+          '</div>'+
+          '<div class="detail-info">'+
+            (product.featured ? '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">HOT PRODUCT</span>' : '')+
+            '<h1 style="font-size:2rem;margin-bottom:8px">'+product.name+'</h1>'+
+            '<p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">'+product.categoryLabel+'</p>'+
+            '<p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">'+product.description+'</p>'+
+            '<h3 style="margin-bottom:12px;font-size:1rem">Specifications</h3>'+
+            '<div class="detail-specs">'+buildSpecsHTML(product.specs)+'</div>'+
+            '<div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">'+
+              '<a href="contact.html" class="btn btn-primary btn-lg">Get Quote</a>'+
+              '<a href="products.html" class="btn btn-outline-dark btn-lg">&larr; Back to Products</a>'+
+            '</div>'+
+          '</div>'+
+        '</div>';
 
-            <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
-              <a href="contact.html" class="btn btn-primary btn-lg">Get Quote</a>
-              <a href="products.html" class="btn btn-outline-dark btn-lg">← Back to Products</a>
-            </div>
-          </div>
-        </div>
-      `;
+      // Click main image → open lightbox
+      document.getElementById('detail-main-img').addEventListener('click', function(){
+        openLightbox(allImages, 0);
+      });
 
-      // Related products (same category)
-      const related = products.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
-      document.getElementById('related-products').innerHTML = related.map(p => `
-        <a href="product-detail.html?id=${p.id}" class="product-card">
-          <div class="product-img">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
-          </div>
-          <div class="product-info">
-            <h3>${p.name}</h3>
-            <p>${p.description}</p>
-            <div class="product-actions">
-              <span class="btn btn-outline-dark btn-sm">View Details →</span>
-            </div>
-          </div>
-        </a>
-      `).join('');
+      // Related products
+      var related = products.filter(function(p){ return p.category === product.category && p.id !== product.id; }).slice(0, 4);
+      document.getElementById('related-products').innerHTML = related.map(function(p){
+        return '<a href="product-detail.html?id='+p.id+'" class="product-card">'+
+          '<div class="product-img">'+
+            '<img src="'+p.image.replace(/'/g,"\\'")+'" alt="'+p.name.replace(/'/g,"\\'")+'" loading="lazy" decoding="async" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">'+p.image.split('/').pop()+'</span>'+
+          '</div>'+
+          '<div class="product-info">'+
+            '<h3>'+p.name+'</h3>'+
+            '<p>'+p.description+'</p>'+
+            '<div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details &rarr;</span></div>'+
+          '</div>'+
+        '</a>';
+      }).join('');
     })
-    .catch(() => {
+    .catch(function(){
       document.getElementById('product-detail').innerHTML = '<div style="text-align:center;padding:80px;color:#9CA3AF">Run with start-preview.bat to see product details</div>';
     });
 });
+})();
 </script>
 </body>
 </html>
