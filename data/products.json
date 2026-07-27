@@ -1,1892 +1,1892 @@
 [
   {
-    "id": "product-11",
-    "name": "GR-6",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Natural",
-      "finish": "Matte"
-    },
-    "image": "images/products/6荔枝面/微信图片_20260724163242_165_69.jpg",
-    "scenes": [
-      "images/products/scenes/product-11-scene1.jpg",
-      "images/products/scenes/product-11-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "product-26",
-    "name": "GR-8",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Natural",
-      "finish": "Matte"
-    },
-    "image": "images/products/8荔枝面芝麻灰/微信图片_20260724115257_161_69.jpg",
-    "scenes": [
-      "images/products/scenes/product-26-scene1.jpg",
-      "images/products/scenes/product-26-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "product-27",
-    "name": "GR-9",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Natural",
-      "finish": "Matte"
-    },
-    "image": "images/products/9板岩白色/微信图片_20260724172445_180_69.jpg",
-    "scenes": [
-      "images/products/scenes/product-27-scene1.jpg",
-      "images/products/scenes/product-27-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
     "id": "product-01",
-    "name": "GR-10",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-01",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-01 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/10英安岩白色/微信图片_20260724170818_178_69.jpg",
+    "image": "images/products/GR01.jpg",
     "scenes": [
-      "images/products/scenes/product-01-scene1.jpg",
-      "images/products/scenes/product-01-scene2.jpg"
+      "images/products/scenes/gr-01-scene1.jpg",
+      "images/products/scenes/gr-01-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-02",
-    "name": "GR-13",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-02",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-02 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/13荔枝面白色/微信图片_20260724165450_173_69.jpg",
+    "image": "images/products/GR02.jpg",
     "scenes": [
-      "images/products/scenes/product-02-scene1.jpg",
-      "images/products/scenes/product-02-scene2.jpg"
+      "images/products/scenes/gr-02-scene1.jpg",
+      "images/products/scenes/gr-02-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-03",
-    "name": "GR-14",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-03",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-03 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/14莱姆石金箔/微信图片_20260725080520_186_69.jpg",
+    "image": "images/products/GR03.jpg",
     "scenes": [
-      "images/products/scenes/product-03-scene1.jpg",
-      "images/products/scenes/product-03-scene2.jpg"
+      "images/products/scenes/gr-03-scene1.jpg",
+      "images/products/scenes/gr-03-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-04",
-    "name": "GR-31",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-04",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-04 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/31侘寂白洞石/微信图片_20260724110807_156_69.jpg",
+    "image": "images/products/GR04.jpg",
     "scenes": [
-      "images/products/scenes/product-04-scene1.jpg",
-      "images/products/scenes/product-04-scene2.jpg"
+      "images/products/scenes/gr-04-scene1.jpg",
+      "images/products/scenes/gr-04-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-05",
-    "name": "GR-32",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-05",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-05 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/32云白罗马洞石/微信图片_20260724102020_149_69.jpg",
+    "image": "images/products/GR05.jpg",
     "scenes": [
-      "images/products/scenes/product-05-scene1.jpg",
-      "images/products/scenes/product-05-scene2.jpg"
+      "images/products/scenes/gr-05-scene1.jpg",
+      "images/products/scenes/gr-05-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-06",
-    "name": "GR-61",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-06",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-06 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/61砂岩水泥灰/微信图片_20260725102431_211_69.jpg",
+    "image": "images/products/GR06.jpg",
     "scenes": [
-      "images/products/scenes/product-06-scene1.jpg",
-      "images/products/scenes/product-06-scene2.jpg"
+      "images/products/scenes/gr-06-scene1.jpg",
+      "images/products/scenes/gr-06-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-07",
-    "name": "GR-63",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-07",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-07 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/63火山岩水泥灰/微信图片_20260725110030_225_69.jpg",
+    "image": "images/products/GR07.jpg",
     "scenes": [
-      "images/products/scenes/product-07-scene1.jpg",
-      "images/products/scenes/product-07-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "product-29",
-    "name": "GR-65",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Natural",
-      "finish": "Matte"
-    },
-    "image": "images/products/65脉络石白色/微信图片_20260727105008_235_69.jpg",
-    "scenes": [
-      "images/products/scenes/product-29-scene1.jpg",
-      "images/products/scenes/product-29-scene2.jpg"
+      "images/products/scenes/gr-07-scene1.jpg",
+      "images/products/scenes/gr-07-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-08",
-    "name": "GR-66",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-08",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-08 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/66阡陌石白色/微信图片_20260725113039_228_69.jpg",
+    "image": "images/products/GR08.jpg",
     "scenes": [
-      "images/products/scenes/product-08-scene1.jpg",
-      "images/products/scenes/product-08-scene2.jpg"
-    ],
-    "featured": false
-  },
-  {
-    "id": "product-28",
-    "name": "GR-67",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
-    "specs": {
-      "size": "1200×600mm",
-      "thickness": "2-4mm",
-      "weight": "3-5 kg/m²",
-      "fireRating": "A2",
-      "color": "Natural",
-      "finish": "Matte"
-    },
-    "image": "images/products/67堆砌石拼接白色/微信图片_20260727110818_239_69.jpg",
-    "scenes": [
-      "images/products/scenes/product-28-scene1.jpg",
-      "images/products/scenes/product-28-scene2.jpg"
+      "images/products/scenes/gr-08-scene1.jpg",
+      "images/products/scenes/gr-08-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-09",
-    "name": "GR-68",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-09",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-09 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/68洞石马赛克白色/微信图片_20260722091905_78_69.jpg",
+    "image": "images/products/GR09.jpg",
     "scenes": [
-      "images/products/scenes/product-09-scene1.jpg",
-      "images/products/scenes/product-09-scene2.jpg"
+      "images/products/scenes/gr-09-scene1.jpg",
+      "images/products/scenes/gr-09-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-10",
-    "name": "GR-69",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-10",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-10 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/69布纹石浅米黄色/1300a50fb21b4babce2f150806fabce4.jpg",
+    "image": "images/products/GR10.jpg",
     "scenes": [
-      "images/products/scenes/product-10-scene1.jpg",
-      "images/products/scenes/product-10-scene2.jpg"
+      "images/products/scenes/gr-10-scene1.jpg",
+      "images/products/scenes/gr-10-scene2.jpg"
     ],
     "featured": false
   },
   {
-    "id": "product-30",
-    "name": "GR-70",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "id": "product-11",
+    "name": "GR-11",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-11 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/70粗纹线石黄金麻/微信图片_20260727112723_248_69.jpg",
+    "image": "images/products/GR11.jpg",
     "scenes": [
-      "images/products/scenes/product-30-scene1.jpg",
-      "images/products/scenes/product-30-scene2.jpg"
+      "images/products/scenes/gr-11-scene1.jpg",
+      "images/products/scenes/gr-11-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-12",
-    "name": "GR-71",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-12",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-12 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/71星月石鎏金/9111e35e26e66b18a0029a48f59db963.jpg",
+    "image": "images/products/GR12.jpg",
     "scenes": [
-      "images/products/scenes/product-12-scene1.jpg",
-      "images/products/scenes/product-12-scene2.jpg"
+      "images/products/scenes/gr-12-scene1.jpg",
+      "images/products/scenes/gr-12-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-13",
-    "name": "GR-74",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-13",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-13 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/74鞭炮纹砖红色/微信图片_20260722153935_84_69.jpg",
+    "image": "images/products/GR13.jpg",
     "scenes": [
-      "images/products/scenes/product-13-scene1.jpg",
-      "images/products/scenes/product-13-scene2.jpg"
+      "images/products/scenes/gr-13-scene1.jpg",
+      "images/products/scenes/gr-13-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-14",
-    "name": "GR-75",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-14",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-14 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/75发泡铝银白色/微信图片_20260723095245_93_69.jpg",
+    "image": "images/products/GR14.jpg",
     "scenes": [
-      "images/products/scenes/product-14-scene1.jpg",
-      "images/products/scenes/product-14-scene2.jpg"
+      "images/products/scenes/gr-14-scene1.jpg",
+      "images/products/scenes/gr-14-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-15",
-    "name": "GR-76",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-15",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-15 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/76细麻编浅米黄/微信图片_20260721171609_73_69.jpg",
+    "image": "images/products/GR15.jpg",
     "scenes": [
-      "images/products/scenes/product-15-scene1.jpg",
-      "images/products/scenes/product-15-scene2.jpg"
+      "images/products/scenes/gr-15-scene1.jpg",
+      "images/products/scenes/gr-15-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-16",
-    "name": "GR-77",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-16",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-16 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/77条石拼接浅灰色/微信图片_20260725091813_193_69.jpg",
+    "image": "images/products/GR16.jpg",
     "scenes": [
-      "images/products/scenes/product-16-scene1.jpg",
-      "images/products/scenes/product-16-scene2.jpg"
+      "images/products/scenes/gr-16-scene1.jpg",
+      "images/products/scenes/gr-16-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-17",
-    "name": "GR-78",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-17",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-17 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/78砂岩拼接浅灰色/微信图片_20260725100336_200_69.jpg",
+    "image": "images/products/GR17.jpg",
     "scenes": [
-      "images/products/scenes/product-17-scene1.jpg",
-      "images/products/scenes/product-17-scene2.jpg"
+      "images/products/scenes/gr-17-scene1.jpg",
+      "images/products/scenes/gr-17-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-18",
-    "name": "GR-80",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-18",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-18 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/80页岩白色/微信图片_20260723095245_93_69.jpg",
+    "image": "images/products/GR18.jpg",
     "scenes": [
-      "images/products/scenes/product-18-scene1.jpg",
-      "images/products/scenes/product-18-scene2.jpg"
+      "images/products/scenes/gr-18-scene1.jpg",
+      "images/products/scenes/gr-18-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-19",
-    "name": "GR-81、GR-82、GR-83",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-19",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-19 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/818283粗麻编白色，浅米黄，浅灰色/微信图片_20260723105501_107_69.jpg",
+    "image": "images/products/GR19.jpg",
     "scenes": [
-      "images/products/scenes/product-19-scene1.jpg",
-      "images/products/scenes/product-19-scene2.jpg"
+      "images/products/scenes/gr-19-scene1.jpg",
+      "images/products/scenes/gr-19-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-20",
-    "name": "GR-85",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-20",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-20 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/85水泥浇筑板/微信图片_20260721140814_69_69.jpg",
+    "image": "images/products/GR20.jpg",
     "scenes": [
-      "images/products/scenes/product-20-scene1.jpg",
-      "images/products/scenes/product-20-scene2.jpg"
+      "images/products/scenes/gr-20-scene1.jpg",
+      "images/products/scenes/gr-20-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-21",
-    "name": "GR-86",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-21",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-21 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/86洞石拼接白色/afda8839d0c2897de0728fc894c6d330.jpg",
+    "image": "images/products/GR21.jpg",
     "scenes": [
-      "images/products/scenes/product-21-scene1.jpg",
-      "images/products/scenes/product-21-scene2.jpg"
+      "images/products/scenes/gr-21-scene1.jpg",
+      "images/products/scenes/gr-21-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-22",
-    "name": "GR-87",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-22",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-22 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/87粗夯土板砖红色/微信图片_20260724100005_143_69.jpg",
+    "image": "images/products/GR22.jpg",
     "scenes": [
-      "images/products/scenes/product-22-scene1.jpg",
-      "images/products/scenes/product-22-scene2.jpg"
+      "images/products/scenes/gr-22-scene1.jpg",
+      "images/products/scenes/gr-22-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-23",
-    "name": "GR-88",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-23",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-23 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/88炭烧木黑色/微信图片_20260724092756_135_69.jpg",
+    "image": "images/products/GR23.jpg",
     "scenes": [
-      "images/products/scenes/product-23-scene1.jpg",
-      "images/products/scenes/product-23-scene2.jpg"
+      "images/products/scenes/gr-23-scene1.jpg",
+      "images/products/scenes/gr-23-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-24",
-    "name": "GR-89",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-24",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-24 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/89毛面花岗岩白色/微信图片_20260724094350_138_69.jpg",
+    "image": "images/products/GR24.jpg",
     "scenes": [
-      "images/products/scenes/product-24-scene1.jpg",
-      "images/products/scenes/product-24-scene2.jpg"
+      "images/products/scenes/gr-24-scene1.jpg",
+      "images/products/scenes/gr-24-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-25",
-    "name": "GR-90",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-25",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-25 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/90松木纹/微信图片_20260723113229_111_69.jpg",
+    "image": "images/products/GR25.jpg",
     "scenes": [
-      "images/products/scenes/product-25-scene1.jpg",
-      "images/products/scenes/product-25-scene2.jpg"
+      "images/products/scenes/gr-25-scene1.jpg",
+      "images/products/scenes/gr-25-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-26",
+    "name": "GR-26",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-26 flexible stone wall panel. Lightweight, durable, easy to install.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "As shown",
+      "finish": "Matte"
+    },
+    "image": "images/products/GR26.jpg",
+    "scenes": [
+      "images/products/scenes/gr-26-scene1.jpg",
+      "images/products/scenes/gr-26-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-27",
+    "name": "GR-27",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-27 flexible stone wall panel. Lightweight, durable, easy to install.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "As shown",
+      "finish": "Matte"
+    },
+    "image": "images/products/GR27.jpg",
+    "scenes": [
+      "images/products/scenes/gr-27-scene1.jpg",
+      "images/products/scenes/gr-27-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-28",
+    "name": "GR-28",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-28 flexible stone wall panel. Lightweight, durable, easy to install.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "As shown",
+      "finish": "Matte"
+    },
+    "image": "images/products/GR28.jpg",
+    "scenes": [
+      "images/products/scenes/gr-28-scene1.jpg",
+      "images/products/scenes/gr-28-scene2.jpg"
+    ],
+    "featured": true
+  },
+  {
+    "id": "product-29",
+    "name": "GR-29",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-29 flexible stone wall panel. Lightweight, durable, easy to install.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "As shown",
+      "finish": "Matte"
+    },
+    "image": "images/products/GR29.jpg",
+    "scenes": [
+      "images/products/scenes/gr-29-scene1.jpg",
+      "images/products/scenes/gr-29-scene2.jpg"
+    ],
+    "featured": false
+  },
+  {
+    "id": "product-30",
+    "name": "GR-30",
+    "category": "star",
+    "categoryLabel": "Bestseller Series",
+    "description": "Bestseller Series — GR-30 flexible stone wall panel. Lightweight, durable, easy to install.",
+    "specs": {
+      "size": "1200×600mm",
+      "thickness": "2-4mm",
+      "weight": "3-5 kg/m²",
+      "fireRating": "A2",
+      "color": "As shown",
+      "finish": "Matte"
+    },
+    "image": "images/products/GR30.jpg",
+    "scenes": [
+      "images/products/scenes/gr-30-scene1.jpg",
+      "images/products/scenes/gr-30-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-31",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-31",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-31 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-31.jpg",
+    "image": "images/products/GR31.jpg",
     "scenes": [
-      "images/products/scenes/product-31-scene1.jpg",
-      "images/products/scenes/product-31-scene2.jpg"
+      "images/products/scenes/gr-31-scene1.jpg",
+      "images/products/scenes/gr-31-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-32",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-32",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-32 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-32.jpg",
+    "image": "images/products/GR32.jpg",
     "scenes": [
-      "images/products/scenes/product-32-scene1.jpg",
-      "images/products/scenes/product-32-scene2.jpg"
+      "images/products/scenes/gr-32-scene1.jpg",
+      "images/products/scenes/gr-32-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-33",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-33",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-33 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-33.jpg",
+    "image": "images/products/GR33.jpg",
     "scenes": [
-      "images/products/scenes/product-33-scene1.jpg",
-      "images/products/scenes/product-33-scene2.jpg"
+      "images/products/scenes/gr-33-scene1.jpg",
+      "images/products/scenes/gr-33-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-34",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-34",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-34 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-34.jpg",
+    "image": "images/products/GR34.jpg",
     "scenes": [
-      "images/products/scenes/product-34-scene1.jpg",
-      "images/products/scenes/product-34-scene2.jpg"
+      "images/products/scenes/gr-34-scene1.jpg",
+      "images/products/scenes/gr-34-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-35",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-35",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-35 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-35.jpg",
+    "image": "images/products/GR35.jpg",
     "scenes": [
-      "images/products/scenes/product-35-scene1.jpg",
-      "images/products/scenes/product-35-scene2.jpg"
+      "images/products/scenes/gr-35-scene1.jpg",
+      "images/products/scenes/gr-35-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-36",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-36",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-36 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-36.jpg",
+    "image": "images/products/GR36.jpg",
     "scenes": [
-      "images/products/scenes/product-36-scene1.jpg",
-      "images/products/scenes/product-36-scene2.jpg"
+      "images/products/scenes/gr-36-scene1.jpg",
+      "images/products/scenes/gr-36-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-37",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-37",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-37 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-37.jpg",
+    "image": "images/products/GR37.jpg",
     "scenes": [
-      "images/products/scenes/product-37-scene1.jpg",
-      "images/products/scenes/product-37-scene2.jpg"
+      "images/products/scenes/gr-37-scene1.jpg",
+      "images/products/scenes/gr-37-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-38",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-38",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-38 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-38.jpg",
+    "image": "images/products/GR38.jpg",
     "scenes": [
-      "images/products/scenes/product-38-scene1.jpg",
-      "images/products/scenes/product-38-scene2.jpg"
+      "images/products/scenes/gr-38-scene1.jpg",
+      "images/products/scenes/gr-38-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-39",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-39",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-39 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-39.jpg",
+    "image": "images/products/GR39.jpg",
     "scenes": [
-      "images/products/scenes/product-39-scene1.jpg",
-      "images/products/scenes/product-39-scene2.jpg"
+      "images/products/scenes/gr-39-scene1.jpg",
+      "images/products/scenes/gr-39-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-40",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-40",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-40 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-40.jpg",
+    "image": "images/products/GR40.jpg",
     "scenes": [
-      "images/products/scenes/product-40-scene1.jpg",
-      "images/products/scenes/product-40-scene2.jpg"
+      "images/products/scenes/gr-40-scene1.jpg",
+      "images/products/scenes/gr-40-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-41",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-41",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-41 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-41.jpg",
+    "image": "images/products/GR41.jpg",
     "scenes": [
-      "images/products/scenes/product-41-scene1.jpg",
-      "images/products/scenes/product-41-scene2.jpg"
+      "images/products/scenes/gr-41-scene1.jpg",
+      "images/products/scenes/gr-41-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-42",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-42",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-42 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-42.jpg",
+    "image": "images/products/GR42.jpg",
     "scenes": [
-      "images/products/scenes/product-42-scene1.jpg",
-      "images/products/scenes/product-42-scene2.jpg"
+      "images/products/scenes/gr-42-scene1.jpg",
+      "images/products/scenes/gr-42-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-43",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-43",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-43 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-43.jpg",
+    "image": "images/products/GR43.jpg",
     "scenes": [
-      "images/products/scenes/product-43-scene1.jpg",
-      "images/products/scenes/product-43-scene2.jpg"
+      "images/products/scenes/gr-43-scene1.jpg",
+      "images/products/scenes/gr-43-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-44",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-44",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-44 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-44.jpg",
+    "image": "images/products/GR44.jpg",
     "scenes": [
-      "images/products/scenes/product-44-scene1.jpg",
-      "images/products/scenes/product-44-scene2.jpg"
+      "images/products/scenes/gr-44-scene1.jpg",
+      "images/products/scenes/gr-44-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-45",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-45",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-45 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-45.jpg",
+    "image": "images/products/GR45.jpg",
     "scenes": [
-      "images/products/scenes/product-45-scene1.jpg",
-      "images/products/scenes/product-45-scene2.jpg"
+      "images/products/scenes/gr-45-scene1.jpg",
+      "images/products/scenes/gr-45-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-46",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-46",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-46 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-46.jpg",
+    "image": "images/products/GR46.jpg",
     "scenes": [
-      "images/products/scenes/product-46-scene1.jpg",
-      "images/products/scenes/product-46-scene2.jpg"
+      "images/products/scenes/gr-46-scene1.jpg",
+      "images/products/scenes/gr-46-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-47",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-47",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-47 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-47.jpg",
+    "image": "images/products/GR47.jpg",
     "scenes": [
-      "images/products/scenes/product-47-scene1.jpg",
-      "images/products/scenes/product-47-scene2.jpg"
+      "images/products/scenes/gr-47-scene1.jpg",
+      "images/products/scenes/gr-47-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-48",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-48",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-48 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-48.jpg",
+    "image": "images/products/GR48.jpg",
     "scenes": [
-      "images/products/scenes/product-48-scene1.jpg",
-      "images/products/scenes/product-48-scene2.jpg"
+      "images/products/scenes/gr-48-scene1.jpg",
+      "images/products/scenes/gr-48-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-49",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-49",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-49 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-49.jpg",
+    "image": "images/products/GR49.jpg",
     "scenes": [
-      "images/products/scenes/product-49-scene1.jpg",
-      "images/products/scenes/product-49-scene2.jpg"
+      "images/products/scenes/gr-49-scene1.jpg",
+      "images/products/scenes/gr-49-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-50",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-50",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-50 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-50.jpg",
+    "image": "images/products/GR50.jpg",
     "scenes": [
-      "images/products/scenes/product-50-scene1.jpg",
-      "images/products/scenes/product-50-scene2.jpg"
+      "images/products/scenes/gr-50-scene1.jpg",
+      "images/products/scenes/gr-50-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-51",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-51",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-51 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-51.jpg",
+    "image": "images/products/GR51.jpg",
     "scenes": [
-      "images/products/scenes/product-51-scene1.jpg",
-      "images/products/scenes/product-51-scene2.jpg"
+      "images/products/scenes/gr-51-scene1.jpg",
+      "images/products/scenes/gr-51-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-52",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-52",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-52 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-52.jpg",
+    "image": "images/products/GR52.jpg",
     "scenes": [
-      "images/products/scenes/product-52-scene1.jpg",
-      "images/products/scenes/product-52-scene2.jpg"
+      "images/products/scenes/gr-52-scene1.jpg",
+      "images/products/scenes/gr-52-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-53",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-53",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-53 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-53.jpg",
+    "image": "images/products/GR53.jpg",
     "scenes": [
-      "images/products/scenes/product-53-scene1.jpg",
-      "images/products/scenes/product-53-scene2.jpg"
+      "images/products/scenes/gr-53-scene1.jpg",
+      "images/products/scenes/gr-53-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-54",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-54",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-54 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-54.jpg",
+    "image": "images/products/GR54.jpg",
     "scenes": [
-      "images/products/scenes/product-54-scene1.jpg",
-      "images/products/scenes/product-54-scene2.jpg"
+      "images/products/scenes/gr-54-scene1.jpg",
+      "images/products/scenes/gr-54-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-55",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-55",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-55 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-55.jpg",
+    "image": "images/products/GR55.jpg",
     "scenes": [
-      "images/products/scenes/product-55-scene1.jpg",
-      "images/products/scenes/product-55-scene2.jpg"
+      "images/products/scenes/gr-55-scene1.jpg",
+      "images/products/scenes/gr-55-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-56",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-56",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-56 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-56.jpg",
+    "image": "images/products/GR56.jpg",
     "scenes": [
-      "images/products/scenes/product-56-scene1.jpg",
-      "images/products/scenes/product-56-scene2.jpg"
+      "images/products/scenes/gr-56-scene1.jpg",
+      "images/products/scenes/gr-56-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-57",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-57",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-57 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-57.jpg",
+    "image": "images/products/GR57.jpg",
     "scenes": [
-      "images/products/scenes/product-57-scene1.jpg",
-      "images/products/scenes/product-57-scene2.jpg"
+      "images/products/scenes/gr-57-scene1.jpg",
+      "images/products/scenes/gr-57-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-58",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-58",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-58 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-58.jpg",
+    "image": "images/products/GR58.jpg",
     "scenes": [
-      "images/products/scenes/product-58-scene1.jpg",
-      "images/products/scenes/product-58-scene2.jpg"
+      "images/products/scenes/gr-58-scene1.jpg",
+      "images/products/scenes/gr-58-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-59",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-59",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-59 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-59.jpg",
+    "image": "images/products/GR59.jpg",
     "scenes": [
-      "images/products/scenes/product-59-scene1.jpg",
-      "images/products/scenes/product-59-scene2.jpg"
+      "images/products/scenes/gr-59-scene1.jpg",
+      "images/products/scenes/gr-59-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-60",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-60",
+    "category": "gallery",
+    "categoryLabel": "Travertine Gallery Series",
+    "description": "Travertine Gallery Series — GR-60 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-60.jpg",
+    "image": "images/products/GR60.jpg",
     "scenes": [
-      "images/products/scenes/product-60-scene1.jpg",
-      "images/products/scenes/product-60-scene2.jpg"
+      "images/products/scenes/gr-60-scene1.jpg",
+      "images/products/scenes/gr-60-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-61",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-61",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-61 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-61.jpg",
+    "image": "images/products/GR61.jpg",
     "scenes": [
-      "images/products/scenes/product-61-scene1.jpg",
-      "images/products/scenes/product-61-scene2.jpg"
+      "images/products/scenes/gr-61-scene1.jpg",
+      "images/products/scenes/gr-61-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-62",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-62",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-62 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-62.jpg",
+    "image": "images/products/GR62.jpg",
     "scenes": [
-      "images/products/scenes/product-62-scene1.jpg",
-      "images/products/scenes/product-62-scene2.jpg"
+      "images/products/scenes/gr-62-scene1.jpg",
+      "images/products/scenes/gr-62-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-63",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-63",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-63 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-63.jpg",
+    "image": "images/products/GR63.jpg",
     "scenes": [
-      "images/products/scenes/product-63-scene1.jpg",
-      "images/products/scenes/product-63-scene2.jpg"
+      "images/products/scenes/gr-63-scene1.jpg",
+      "images/products/scenes/gr-63-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-64",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-64",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-64 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-64.jpg",
+    "image": "images/products/GR64.jpg",
     "scenes": [
-      "images/products/scenes/product-64-scene1.jpg",
-      "images/products/scenes/product-64-scene2.jpg"
+      "images/products/scenes/gr-64-scene1.jpg",
+      "images/products/scenes/gr-64-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-65",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-65",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-65 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-65.jpg",
+    "image": "images/products/GR65.jpg",
     "scenes": [
-      "images/products/scenes/product-65-scene1.jpg",
-      "images/products/scenes/product-65-scene2.jpg"
+      "images/products/scenes/gr-65-scene1.jpg",
+      "images/products/scenes/gr-65-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-66",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-66",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-66 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-66.jpg",
+    "image": "images/products/GR66.jpg",
     "scenes": [
-      "images/products/scenes/product-66-scene1.jpg",
-      "images/products/scenes/product-66-scene2.jpg"
+      "images/products/scenes/gr-66-scene1.jpg",
+      "images/products/scenes/gr-66-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-67",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-67",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-67 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-67.jpg",
+    "image": "images/products/GR67.jpg",
     "scenes": [
-      "images/products/scenes/product-67-scene1.jpg",
-      "images/products/scenes/product-67-scene2.jpg"
+      "images/products/scenes/gr-67-scene1.jpg",
+      "images/products/scenes/gr-67-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-68",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-68",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-68 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-68.jpg",
+    "image": "images/products/GR68.jpg",
     "scenes": [
-      "images/products/scenes/product-68-scene1.jpg",
-      "images/products/scenes/product-68-scene2.jpg"
+      "images/products/scenes/gr-68-scene1.jpg",
+      "images/products/scenes/gr-68-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-69",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-69",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-69 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-69.jpg",
+    "image": "images/products/GR69.jpg",
     "scenes": [
-      "images/products/scenes/product-69-scene1.jpg",
-      "images/products/scenes/product-69-scene2.jpg"
+      "images/products/scenes/gr-69-scene1.jpg",
+      "images/products/scenes/gr-69-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-70",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-70",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-70 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-70.jpg",
+    "image": "images/products/GR70.jpg",
     "scenes": [
-      "images/products/scenes/product-70-scene1.jpg",
-      "images/products/scenes/product-70-scene2.jpg"
+      "images/products/scenes/gr-70-scene1.jpg",
+      "images/products/scenes/gr-70-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-71",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-71",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-71 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-71.jpg",
+    "image": "images/products/GR71.jpg",
     "scenes": [
-      "images/products/scenes/product-71-scene1.jpg",
-      "images/products/scenes/product-71-scene2.jpg"
+      "images/products/scenes/gr-71-scene1.jpg",
+      "images/products/scenes/gr-71-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-72",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-72",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-72 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-72.jpg",
+    "image": "images/products/GR72.jpg",
     "scenes": [
-      "images/products/scenes/product-72-scene1.jpg",
-      "images/products/scenes/product-72-scene2.jpg"
+      "images/products/scenes/gr-72-scene1.jpg",
+      "images/products/scenes/gr-72-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-73",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-73",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-73 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-73.jpg",
+    "image": "images/products/GR73.jpg",
     "scenes": [
-      "images/products/scenes/product-73-scene1.jpg",
-      "images/products/scenes/product-73-scene2.jpg"
+      "images/products/scenes/gr-73-scene1.jpg",
+      "images/products/scenes/gr-73-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-74",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-74",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-74 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-74.jpg",
+    "image": "images/products/GR74.jpg",
     "scenes": [
-      "images/products/scenes/product-74-scene1.jpg",
-      "images/products/scenes/product-74-scene2.jpg"
+      "images/products/scenes/gr-74-scene1.jpg",
+      "images/products/scenes/gr-74-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "id": "product-75",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-75",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-75 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-75.jpg",
+    "image": "images/products/GR75.jpg",
     "scenes": [
-      "images/products/scenes/product-75-scene1.jpg",
-      "images/products/scenes/product-75-scene2.jpg"
+      "images/products/scenes/gr-75-scene1.jpg",
+      "images/products/scenes/gr-75-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-76",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-76",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-76 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-76.jpg",
+    "image": "images/products/GR76.jpg",
     "scenes": [
-      "images/products/scenes/product-76-scene1.jpg",
-      "images/products/scenes/product-76-scene2.jpg"
+      "images/products/scenes/gr-76-scene1.jpg",
+      "images/products/scenes/gr-76-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-77",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-77",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-77 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-77.jpg",
+    "image": "images/products/GR77.jpg",
     "scenes": [
-      "images/products/scenes/product-77-scene1.jpg",
-      "images/products/scenes/product-77-scene2.jpg"
+      "images/products/scenes/gr-77-scene1.jpg",
+      "images/products/scenes/gr-77-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-78",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-78",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-78 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-78.jpg",
+    "image": "images/products/GR78.jpg",
     "scenes": [
-      "images/products/scenes/product-78-scene1.jpg",
-      "images/products/scenes/product-78-scene2.jpg"
+      "images/products/scenes/gr-78-scene1.jpg",
+      "images/products/scenes/gr-78-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-79",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-79",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-79 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-79.jpg",
+    "image": "images/products/GR79.jpg",
     "scenes": [
-      "images/products/scenes/product-79-scene1.jpg",
-      "images/products/scenes/product-79-scene2.jpg"
+      "images/products/scenes/gr-79-scene1.jpg",
+      "images/products/scenes/gr-79-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-80",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-80",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-80 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-80.jpg",
+    "image": "images/products/GR80.jpg",
     "scenes": [
-      "images/products/scenes/product-80-scene1.jpg",
-      "images/products/scenes/product-80-scene2.jpg"
+      "images/products/scenes/gr-80-scene1.jpg",
+      "images/products/scenes/gr-80-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-81",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-81",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-81 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-81.jpg",
+    "image": "images/products/GR81.jpg",
     "scenes": [
-      "images/products/scenes/product-81-scene1.jpg",
-      "images/products/scenes/product-81-scene2.jpg"
+      "images/products/scenes/gr-81-scene1.jpg",
+      "images/products/scenes/gr-81-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-82",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-82",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-82 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-82.jpg",
+    "image": "images/products/GR82.jpg",
     "scenes": [
-      "images/products/scenes/product-82-scene1.jpg",
-      "images/products/scenes/product-82-scene2.jpg"
+      "images/products/scenes/gr-82-scene1.jpg",
+      "images/products/scenes/gr-82-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-83",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-83",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-83 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-83.jpg",
+    "image": "images/products/GR83.jpg",
     "scenes": [
-      "images/products/scenes/product-83-scene1.jpg",
-      "images/products/scenes/product-83-scene2.jpg"
+      "images/products/scenes/gr-83-scene1.jpg",
+      "images/products/scenes/gr-83-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-84",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-84",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-84 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-84.jpg",
+    "image": "images/products/GR84.jpg",
     "scenes": [
-      "images/products/scenes/product-84-scene1.jpg",
-      "images/products/scenes/product-84-scene2.jpg"
+      "images/products/scenes/gr-84-scene1.jpg",
+      "images/products/scenes/gr-84-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-85",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-85",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-85 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-85.jpg",
+    "image": "images/products/GR85.jpg",
     "scenes": [
-      "images/products/scenes/product-85-scene1.jpg",
-      "images/products/scenes/product-85-scene2.jpg"
+      "images/products/scenes/gr-85-scene1.jpg",
+      "images/products/scenes/gr-85-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-86",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-86",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-86 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-86.jpg",
+    "image": "images/products/GR86.jpg",
     "scenes": [
-      "images/products/scenes/product-86-scene1.jpg",
-      "images/products/scenes/product-86-scene2.jpg"
+      "images/products/scenes/gr-86-scene1.jpg",
+      "images/products/scenes/gr-86-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-87",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-87",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-87 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-87.jpg",
+    "image": "images/products/GR87.jpg",
     "scenes": [
-      "images/products/scenes/product-87-scene1.jpg",
-      "images/products/scenes/product-87-scene2.jpg"
+      "images/products/scenes/gr-87-scene1.jpg",
+      "images/products/scenes/gr-87-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-88",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-88",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-88 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-88.jpg",
+    "image": "images/products/GR88.jpg",
     "scenes": [
-      "images/products/scenes/product-88-scene1.jpg",
-      "images/products/scenes/product-88-scene2.jpg"
+      "images/products/scenes/gr-88-scene1.jpg",
+      "images/products/scenes/gr-88-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-89",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-89",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-89 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-89.jpg",
+    "image": "images/products/GR89.jpg",
     "scenes": [
-      "images/products/scenes/product-89-scene1.jpg",
-      "images/products/scenes/product-89-scene2.jpg"
+      "images/products/scenes/gr-89-scene1.jpg",
+      "images/products/scenes/gr-89-scene2.jpg"
     ],
     "featured": false
   },
   {
     "id": "product-90",
-    "name": "New Product",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
-    "description": "Product description here.",
+    "name": "GR-90",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
+    "description": "Texture Collection Series — GR-90 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
       "thickness": "2-4mm",
       "weight": "3-5 kg/m²",
       "fireRating": "A2",
-      "color": "Natural",
+      "color": "As shown",
       "finish": "Matte"
     },
-    "image": "images/products/product-90.jpg",
+    "image": "images/products/GR90.jpg",
     "scenes": [
-      "images/products/scenes/product-90-scene1.jpg",
-      "images/products/scenes/product-90-scene2.jpg"
+      "images/products/scenes/gr-90-scene1.jpg",
+      "images/products/scenes/gr-90-scene2.jpg"
     ],
-    "featured": false
+    "featured": true
   }
 ]
