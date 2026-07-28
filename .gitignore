@@ -9,3 +9,6 @@ Thumbs.db
 !.dev.vars.example
 .env*
 !.env.example
+
+# Admin panel — local only, not deployed
+admin.html

@@ -14,10 +14,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR01.jpg",
-    "scenes": [
-      "images/products/scenes/gr-01-scene1.jpg",
-      "images/products/scenes/gr-01-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -35,10 +31,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR02.jpg",
-    "scenes": [
-      "images/products/scenes/gr-02-scene1.jpg",
-      "images/products/scenes/gr-02-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -56,10 +48,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR03.jpg",
-    "scenes": [
-      "images/products/scenes/gr-03-scene1.jpg",
-      "images/products/scenes/gr-03-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -77,10 +65,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR04.jpg",
-    "scenes": [
-      "images/products/scenes/gr-04-scene1.jpg",
-      "images/products/scenes/gr-04-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -98,10 +82,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR05.jpg",
-    "scenes": [
-      "images/products/scenes/gr-05-scene1.jpg",
-      "images/products/scenes/gr-05-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -119,10 +99,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR06.jpg",
-    "scenes": [
-      "images/products/scenes/gr-06-scene1.jpg",
-      "images/products/scenes/gr-06-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -140,10 +116,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR07.jpg",
-    "scenes": [
-      "images/products/scenes/gr-07-scene1.jpg",
-      "images/products/scenes/gr-07-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -161,10 +133,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR08.jpg",
-    "scenes": [
-      "images/products/scenes/gr-08-scene1.jpg",
-      "images/products/scenes/gr-08-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -182,10 +150,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR09.jpg",
-    "scenes": [
-      "images/products/scenes/gr-09-scene1.jpg",
-      "images/products/scenes/gr-09-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -203,10 +167,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR10.jpg",
-    "scenes": [
-      "images/products/scenes/gr-10-scene1.jpg",
-      "images/products/scenes/gr-10-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -224,10 +184,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR11.jpg",
-    "scenes": [
-      "images/products/scenes/gr-11-scene1.jpg",
-      "images/products/scenes/gr-11-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -245,10 +201,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR12.jpg",
-    "scenes": [
-      "images/products/scenes/gr-12-scene1.jpg",
-      "images/products/scenes/gr-12-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -266,10 +218,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR13.jpg",
-    "scenes": [
-      "images/products/scenes/gr-13-scene1.jpg",
-      "images/products/scenes/gr-13-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -287,10 +235,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR14.jpg",
-    "scenes": [
-      "images/products/scenes/gr-14-scene1.jpg",
-      "images/products/scenes/gr-14-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -308,10 +252,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR15.jpg",
-    "scenes": [
-      "images/products/scenes/gr-15-scene1.jpg",
-      "images/products/scenes/gr-15-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -329,10 +269,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR16.jpg",
-    "scenes": [
-      "images/products/scenes/gr-16-scene1.jpg",
-      "images/products/scenes/gr-16-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -350,10 +286,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR17.jpg",
-    "scenes": [
-      "images/products/scenes/gr-17-scene1.jpg",
-      "images/products/scenes/gr-17-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -371,10 +303,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR18.jpg",
-    "scenes": [
-      "images/products/scenes/gr-18-scene1.jpg",
-      "images/products/scenes/gr-18-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -392,10 +320,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR19.jpg",
-    "scenes": [
-      "images/products/scenes/gr-19-scene1.jpg",
-      "images/products/scenes/gr-19-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -413,10 +337,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR20.jpg",
-    "scenes": [
-      "images/products/scenes/gr-20-scene1.jpg",
-      "images/products/scenes/gr-20-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -434,10 +354,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR21.jpg",
-    "scenes": [
-      "images/products/scenes/gr-21-scene1.jpg",
-      "images/products/scenes/gr-21-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -455,10 +371,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR22.jpg",
-    "scenes": [
-      "images/products/scenes/gr-22-scene1.jpg",
-      "images/products/scenes/gr-22-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -476,10 +388,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR23.jpg",
-    "scenes": [
-      "images/products/scenes/gr-23-scene1.jpg",
-      "images/products/scenes/gr-23-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -497,10 +405,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR24.jpg",
-    "scenes": [
-      "images/products/scenes/gr-24-scene1.jpg",
-      "images/products/scenes/gr-24-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -518,10 +422,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR25.jpg",
-    "scenes": [
-      "images/products/scenes/gr-25-scene1.jpg",
-      "images/products/scenes/gr-25-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -539,10 +439,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR26.jpg",
-    "scenes": [
-      "images/products/scenes/gr-26-scene1.jpg",
-      "images/products/scenes/gr-26-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -560,10 +456,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR27.jpg",
-    "scenes": [
-      "images/products/scenes/gr-27-scene1.jpg",
-      "images/products/scenes/gr-27-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -581,10 +473,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR28.jpg",
-    "scenes": [
-      "images/products/scenes/gr-28-scene1.jpg",
-      "images/products/scenes/gr-28-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -602,10 +490,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR29.jpg",
-    "scenes": [
-      "images/products/scenes/gr-29-scene1.jpg",
-      "images/products/scenes/gr-29-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -623,10 +507,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR30.jpg",
-    "scenes": [
-      "images/products/scenes/gr-30-scene1.jpg",
-      "images/products/scenes/gr-30-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -644,10 +524,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR31.jpg",
-    "scenes": [
-      "images/products/scenes/gr-31-scene1.jpg",
-      "images/products/scenes/gr-31-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -665,10 +541,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR32.jpg",
-    "scenes": [
-      "images/products/scenes/gr-32-scene1.jpg",
-      "images/products/scenes/gr-32-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -686,10 +558,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR33.jpg",
-    "scenes": [
-      "images/products/scenes/gr-33-scene1.jpg",
-      "images/products/scenes/gr-33-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -707,10 +575,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR34.jpg",
-    "scenes": [
-      "images/products/scenes/gr-34-scene1.jpg",
-      "images/products/scenes/gr-34-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -728,10 +592,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR35.jpg",
-    "scenes": [
-      "images/products/scenes/gr-35-scene1.jpg",
-      "images/products/scenes/gr-35-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -749,10 +609,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR36.jpg",
-    "scenes": [
-      "images/products/scenes/gr-36-scene1.jpg",
-      "images/products/scenes/gr-36-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -770,10 +626,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR37.jpg",
-    "scenes": [
-      "images/products/scenes/gr-37-scene1.jpg",
-      "images/products/scenes/gr-37-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -791,10 +643,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR38.jpg",
-    "scenes": [
-      "images/products/scenes/gr-38-scene1.jpg",
-      "images/products/scenes/gr-38-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -812,10 +660,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR39.jpg",
-    "scenes": [
-      "images/products/scenes/gr-39-scene1.jpg",
-      "images/products/scenes/gr-39-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -833,10 +677,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR40.jpg",
-    "scenes": [
-      "images/products/scenes/gr-40-scene1.jpg",
-      "images/products/scenes/gr-40-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -854,10 +694,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR41.jpg",
-    "scenes": [
-      "images/products/scenes/gr-41-scene1.jpg",
-      "images/products/scenes/gr-41-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -875,10 +711,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR42.jpg",
-    "scenes": [
-      "images/products/scenes/gr-42-scene1.jpg",
-      "images/products/scenes/gr-42-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -896,10 +728,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR43.jpg",
-    "scenes": [
-      "images/products/scenes/gr-43-scene1.jpg",
-      "images/products/scenes/gr-43-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -917,10 +745,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR44.jpg",
-    "scenes": [
-      "images/products/scenes/gr-44-scene1.jpg",
-      "images/products/scenes/gr-44-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -938,10 +762,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR45.jpg",
-    "scenes": [
-      "images/products/scenes/gr-45-scene1.jpg",
-      "images/products/scenes/gr-45-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -959,10 +779,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR46.jpg",
-    "scenes": [
-      "images/products/scenes/gr-46-scene1.jpg",
-      "images/products/scenes/gr-46-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -980,10 +796,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR47.jpg",
-    "scenes": [
-      "images/products/scenes/gr-47-scene1.jpg",
-      "images/products/scenes/gr-47-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1001,10 +813,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR48.jpg",
-    "scenes": [
-      "images/products/scenes/gr-48-scene1.jpg",
-      "images/products/scenes/gr-48-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1022,10 +830,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR49.jpg",
-    "scenes": [
-      "images/products/scenes/gr-49-scene1.jpg",
-      "images/products/scenes/gr-49-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1043,10 +847,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR50.jpg",
-    "scenes": [
-      "images/products/scenes/gr-50-scene1.jpg",
-      "images/products/scenes/gr-50-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1064,10 +864,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR51.jpg",
-    "scenes": [
-      "images/products/scenes/gr-51-scene1.jpg",
-      "images/products/scenes/gr-51-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1085,10 +881,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR52.jpg",
-    "scenes": [
-      "images/products/scenes/gr-52-scene1.jpg",
-      "images/products/scenes/gr-52-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1106,10 +898,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR53.jpg",
-    "scenes": [
-      "images/products/scenes/gr-53-scene1.jpg",
-      "images/products/scenes/gr-53-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1127,10 +915,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR54.jpg",
-    "scenes": [
-      "images/products/scenes/gr-54-scene1.jpg",
-      "images/products/scenes/gr-54-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1148,10 +932,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR55.jpg",
-    "scenes": [
-      "images/products/scenes/gr-55-scene1.jpg",
-      "images/products/scenes/gr-55-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1169,10 +949,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR56.jpg",
-    "scenes": [
-      "images/products/scenes/gr-56-scene1.jpg",
-      "images/products/scenes/gr-56-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1190,10 +966,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR57.jpg",
-    "scenes": [
-      "images/products/scenes/gr-57-scene1.jpg",
-      "images/products/scenes/gr-57-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1211,10 +983,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR58.jpg",
-    "scenes": [
-      "images/products/scenes/gr-58-scene1.jpg",
-      "images/products/scenes/gr-58-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1232,10 +1000,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR59.jpg",
-    "scenes": [
-      "images/products/scenes/gr-59-scene1.jpg",
-      "images/products/scenes/gr-59-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -1253,10 +1017,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR60.jpg",
-    "scenes": [
-      "images/products/scenes/gr-60-scene1.jpg",
-      "images/products/scenes/gr-60-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1274,10 +1034,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR61.jpg",
-    "scenes": [
-      "images/products/scenes/gr-61-scene1.jpg",
-      "images/products/scenes/gr-61-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1295,10 +1051,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR62.jpg",
-    "scenes": [
-      "images/products/scenes/gr-62-scene1.jpg",
-      "images/products/scenes/gr-62-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1316,10 +1068,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR63.jpg",
-    "scenes": [
-      "images/products/scenes/gr-63-scene1.jpg",
-      "images/products/scenes/gr-63-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1337,10 +1085,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR64.jpg",
-    "scenes": [
-      "images/products/scenes/gr-64-scene1.jpg",
-      "images/products/scenes/gr-64-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1358,10 +1102,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR65.jpg",
-    "scenes": [
-      "images/products/scenes/gr-65-scene1.jpg",
-      "images/products/scenes/gr-65-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1379,10 +1119,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR66.jpg",
-    "scenes": [
-      "images/products/scenes/gr-66-scene1.jpg",
-      "images/products/scenes/gr-66-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1400,10 +1136,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR67.jpg",
-    "scenes": [
-      "images/products/scenes/gr-67-scene1.jpg",
-      "images/products/scenes/gr-67-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1421,10 +1153,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR68.jpg",
-    "scenes": [
-      "images/products/scenes/gr-68-scene1.jpg",
-      "images/products/scenes/gr-68-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1442,10 +1170,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR69.jpg",
-    "scenes": [
-      "images/products/scenes/gr-69-scene1.jpg",
-      "images/products/scenes/gr-69-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1463,10 +1187,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR70.jpg",
-    "scenes": [
-      "images/products/scenes/gr-70-scene1.jpg",
-      "images/products/scenes/gr-70-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1484,10 +1204,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR71.jpg",
-    "scenes": [
-      "images/products/scenes/gr-71-scene1.jpg",
-      "images/products/scenes/gr-71-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -1505,10 +1221,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR72.jpg",
-    "scenes": [
-      "images/products/scenes/gr-72-scene1.jpg",
-      "images/products/scenes/gr-72-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1526,10 +1238,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR73.jpg",
-    "scenes": [
-      "images/products/scenes/gr-73-scene1.jpg",
-      "images/products/scenes/gr-73-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1547,10 +1255,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR74.jpg",
-    "scenes": [
-      "images/products/scenes/gr-74-scene1.jpg",
-      "images/products/scenes/gr-74-scene2.jpg"
-    ],
     "featured": true
   },
   {
@@ -1568,10 +1272,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR75.jpg",
-    "scenes": [
-      "images/products/scenes/gr-75-scene1.jpg",
-      "images/products/scenes/gr-75-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1589,10 +1289,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR76.jpg",
-    "scenes": [
-      "images/products/scenes/gr-76-scene1.jpg",
-      "images/products/scenes/gr-76-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1610,10 +1306,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR77.jpg",
-    "scenes": [
-      "images/products/scenes/gr-77-scene1.jpg",
-      "images/products/scenes/gr-77-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1631,10 +1323,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR78.jpg",
-    "scenes": [
-      "images/products/scenes/gr-78-scene1.jpg",
-      "images/products/scenes/gr-78-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1652,10 +1340,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR79.jpg",
-    "scenes": [
-      "images/products/scenes/gr-79-scene1.jpg",
-      "images/products/scenes/gr-79-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1673,10 +1357,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR80.jpg",
-    "scenes": [
-      "images/products/scenes/gr-80-scene1.jpg",
-      "images/products/scenes/gr-80-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1694,10 +1374,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR81.jpg",
-    "scenes": [
-      "images/products/scenes/gr-81-scene1.jpg",
-      "images/products/scenes/gr-81-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1715,10 +1391,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR82.jpg",
-    "scenes": [
-      "images/products/scenes/gr-82-scene1.jpg",
-      "images/products/scenes/gr-82-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1736,10 +1408,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR83.jpg",
-    "scenes": [
-      "images/products/scenes/gr-83-scene1.jpg",
-      "images/products/scenes/gr-83-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1757,10 +1425,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR84.jpg",
-    "scenes": [
-      "images/products/scenes/gr-84-scene1.jpg",
-      "images/products/scenes/gr-84-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1778,10 +1442,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR85.jpg",
-    "scenes": [
-      "images/products/scenes/gr-85-scene1.jpg",
-      "images/products/scenes/gr-85-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1799,10 +1459,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR86.jpg",
-    "scenes": [
-      "images/products/scenes/gr-86-scene1.jpg",
-      "images/products/scenes/gr-86-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1820,10 +1476,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR87.jpg",
-    "scenes": [
-      "images/products/scenes/gr-87-scene1.jpg",
-      "images/products/scenes/gr-87-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1841,10 +1493,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR88.jpg",
-    "scenes": [
-      "images/products/scenes/gr-88-scene1.jpg",
-      "images/products/scenes/gr-88-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1862,10 +1510,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR89.jpg",
-    "scenes": [
-      "images/products/scenes/gr-89-scene1.jpg",
-      "images/products/scenes/gr-89-scene2.jpg"
-    ],
     "featured": false
   },
   {
@@ -1883,10 +1527,6 @@
       "finish": "Matte"
     },
     "image": "images/products/GR90.jpg",
-    "scenes": [
-      "images/products/scenes/gr-90-scene1.jpg",
-      "images/products/scenes/gr-90-scene2.jpg"
-    ],
     "featured": true
   }
 ]

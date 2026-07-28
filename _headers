@@ -16,6 +16,10 @@
 /images/*
   Cache-Control: public, max-age=604800
 
-# Root catch-all
+# Security headers
 /*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   Cache-Control: no-cache

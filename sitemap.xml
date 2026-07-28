@@ -9,5 +9,5 @@
   <url><loc>https://www.fortuneflexiblestone.com/news.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.fortuneflexiblestone.com/faq.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.fortuneflexiblestone.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.fortuneflexiblestone.com/llms.txt</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.fortuneflexiblestone.com/llms.txt</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 </urlset>
