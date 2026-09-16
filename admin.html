@@ -135,7 +135,7 @@ h3{font-size:1rem;font-weight:600}
    ════════════════════════════════════════════ */
 
 const API = '';
-let products=[], certs=[], newsList=[];
+let products=[], certs=[], newsList=[], textures=[];
 
 // ── Init ──
 (async function init(){
@@ -191,7 +191,24 @@ async function loadAll() {
       api('GET','/api/data?file=news/news-list.json')
     ]);
   } catch(e) { toast('加载数据失败: '+e.message,'err'); }
+  try {
+    textures = await api('GET','/api/data?file=data/textures.json');
+  } catch(e) {
+    textures = [
+      {key:'travertine',name:'洞石纹',label:'Travertine Texture'},
+      {key:'wood',name:'木纹',label:'Wood Texture'},
+      {key:'litchi',name:'荔枝纹',label:'Litchi Texture'},
+      {key:'limestone',name:'石灰石纹',label:'Limestone Texture'},
+      {key:'slate',name:'板岩纹',label:'Slate Texture'},
+      {key:'linen',name:'亚麻编织纹',label:'Linen Weaving Texture'}
+    ];
+  }
 }
+
+// ── 纹理系列辅助函数 ──
+function catKeys(){ return textures.map(t=>t.key); }
+function catNameMap(){ return Object.fromEntries(textures.map(t=>[t.key, t.name])); }
+function catLabelMap(){ return Object.fromEntries(textures.map(t=>[t.key, t.label])); }
 
 async function loadImages(folder) {
   try {
@@ -300,7 +317,7 @@ let productImages = [];
 
 async function renderProducts() {
   productImages = await loadImages('images/products');
-  const catNames = {travertine:'洞石纹',wood:'木纹',litchi:'荔枝纹',limestone:'石灰石纹',slate:'板岩纹',linen:'亚麻编织纹'};
+  const catNames = catNameMap();
   const featured = products.filter(p=>p.featured).length;
 
   let html = `
@@ -308,7 +325,7 @@ async function renderProducts() {
       <div class="stat"><div class="num">${products.length}</div><div class="lbl">产品总数</div></div>
       <div class="stat"><div class="num">${featured}</div><div class="lbl">热门产品</div></div>
       <div class="stat"><div class="num">${productImages.length}</div><div class="lbl">可用图片</div></div>
-      <div class="stat"><div class="num">6</div><div class="lbl">纹理系列</div></div>
+      <div class="stat"><div class="num">${textures.length}</div><div class="lbl">纹理系列</div></div>
     </div>
     <div class="toolbar">
       <select id="pf" onchange="renderProducts()">
@@ -316,6 +333,7 @@ async function renderProducts() {
       </select>
       <input type="text" id="ps" placeholder="搜索产品..." oninput="filterProducts()" style="width:180px">
       <button class="btn btn-accent btn-sm" onclick="addProduct()">+ 添加产品</button>
+      <button class="btn btn-outline btn-sm" onclick="manageTextures()">🏷️ 管理纹理</button>
       <button class="btn btn-accent btn-sm" onclick="uploadProductImage()">📤 上传产品图片</button>
       <button class="btn btn-green btn-sm" onclick="saveProducts()">💾 保存产品数据</button>
       <button class="btn btn-danger btn-sm" onclick="deleteAllProducts()">🗑️ 一键删除全部</button>
@@ -465,7 +483,7 @@ function editProductModal(id) {
       <h2>✏️ 编辑产品</h2>
       <div class="form-row">
         <div class="fg"><label>产品名称</label><input id="en" value="${esc(p.name)}"></div>
-        <div class="fg"><label>纹理分类</label><select id="ec">${['travertine','wood','litchi','limestone','slate','linen'].map(c=>`<option value="${c}" ${p.category===c?'selected':''}>${c}</option>`).join('')}</select></div>
+        <div class="fg"><label>纹理分类</label><select id="ec">${textures.map(t=>`<option value="${t.key}" ${p.category===t.key?'selected':''}>${t.name}</option>`).join('')}</select></div>
       </div>
       <div class="fg"><label>描述</label><textarea id="ed">${esc(p.description)}</textarea></div>
       <div class="form-row">
@@ -500,7 +518,7 @@ function saveProductEdit(id) {
   p.specs.color = document.getElementById('eco')?.value||p.specs.color;
   p.specs.finish = document.getElementById('efi')?.value||p.specs.finish;
   p.featured = document.getElementById('eh')?.value==='1';
-  const catLabels = {travertine:'Travertine Texture',wood:'Wood Texture',litchi:'Litchi Texture',limestone:'Limestone Texture',slate:'Slate Texture',linen:'Linen Weaving Texture'};
+  const catLabels = catLabelMap();
   p.categoryLabel = catLabels[p.category]||p.categoryLabel;
   saveProducts().then(()=>{
     document.querySelector('.modal-overlay')?.remove();
@@ -514,13 +532,13 @@ function toggleHot(id) {
 }
 
 function addProduct() {
-  const cats = ['travertine','wood','litchi','limestone','slate','linen'];
-  const catLabels = {travertine:'Travertine Texture',wood:'Wood Texture',litchi:'Litchi Texture',limestone:'Limestone Texture',slate:'Slate Texture',linen:'Linen Weaving Texture'};
+  const cats = catKeys();
+  const catLabels = catLabelMap();
   // Auto-generate ID
   let maxN = 0;
   products.forEach(p => { const m = p.id.match(/\d+/); if (m) maxN = Math.max(maxN, parseInt(m[0])); });
   const id = 'product-' + String(maxN + 1).padStart(2, '0');
-  const cat = cats[0];
+  const cat = cats[0] || 'texture';
   products.push({
     id, name: 'New Product', category: cat, categoryLabel: catLabels[cat],
     description: 'Product description here.',
@@ -530,6 +548,77 @@ function addProduct() {
     featured: false
   });
   saveProducts().then(() => renderPage());
+}
+
+// ══════════ TEXTURES 管理 ══════════
+function manageTextures() {
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal" style="max-width:640px">
+      <h2>🏷️ 管理纹理系列</h2>
+      <div id="texture-list">${textureListHTML()}</div>
+      <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:16px">
+        <h3 style="font-size:0.95rem;margin-bottom:10px">➕ 添加新纹理</h3>
+        <div class="form-row">
+          <div class="fg"><label>英文标识 key</label><input id="nt-key" placeholder="如 marble"></div>
+          <div class="fg"><label>中文名</label><input id="nt-name" placeholder="如 大理石纹"></div>
+          <div class="fg"><label>英文名</label><input id="nt-label" placeholder="如 Marble Texture"></div>
+        </div>
+        <button class="btn btn-green btn-sm" onclick="addTexture()">+ 添加</button>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+        <button class="btn btn-outline btn-sm" onclick="this.closest('.modal-overlay').remove()">关闭</button>
+        <button class="btn btn-accent btn-sm" onclick="saveTextures()">💾 保存纹理</button>
+      </div>
+    </div>`;
+  document.body.appendChild(overlay);
+  overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
+}
+
+function textureListHTML() {
+  if (textures.length === 0) return '<p style="color:var(--muted);font-size:0.85rem">暂无纹理系列</p>';
+  return textures.map(t => {
+    const count = products.filter(p => p.category === t.key).length;
+    return `
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#16181d;border:1px solid var(--border);border-radius:8px;margin-bottom:8px">
+        <div>
+          <div style="font-weight:600;font-size:0.88rem">${esc(t.name)} <span style="color:var(--muted);font-weight:400">(${esc(t.key)})</span></div>
+          <div style="font-size:0.75rem;color:var(--muted)">${esc(t.label)} · ${count} 个产品</div>
+        </div>
+        <button class="btn btn-danger btn-xs" onclick="deleteTexture('${escAttr(t.key)}')">🗑️ 删除</button>
+      </div>`;
+  }).join('');
+}
+
+function addTexture() {
+  const key = (document.getElementById('nt-key')?.value || '').trim().toLowerCase().replace(/\s+/g, '-');
+  const name = (document.getElementById('nt-name')?.value || '').trim();
+  const label = (document.getElementById('nt-label')?.value || '').trim();
+  if (!key || !name || !label) { toast('请填写完整：key、中文名、英文名', 'err'); return; }
+  if (!/^[a-z0-9-]+$/.test(key)) { toast('key 只能含小写字母、数字、连字符', 'err'); return; }
+  if (textures.some(t => t.key === key)) { toast('该 key 已存在', 'err'); return; }
+  textures.push({ key, name, label });
+  document.getElementById('texture-list').innerHTML = textureListHTML();
+  document.getElementById('nt-key').value = '';
+  document.getElementById('nt-name').value = '';
+  document.getElementById('nt-label').value = '';
+  toast('✅ 已添加，点击「保存纹理」生效', 'ok');
+}
+
+function deleteTexture(key) {
+  const count = products.filter(p => p.category === key).length;
+  if (count > 0) { toast(`该纹理下有 ${count} 个产品，请先改掉这些产品的纹理分类再删除`, 'err'); return; }
+  textures = textures.filter(t => t.key !== key);
+  document.getElementById('texture-list').innerHTML = textureListHTML();
+  toast('已移除，点击「保存纹理」生效', 'ok');
+}
+
+async function saveTextures() {
+  await api('PUT', '/api/data?file=data/textures.json', textures);
+  document.querySelector('.modal-overlay')?.remove();
+  renderPage();
+  toast('🏷️ 纹理已保存', 'ok');
 }
 
 function deleteProduct(id) {
