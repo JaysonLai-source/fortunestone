@@ -27,4 +27,7 @@ echo.
 echo Deploy complete!
 echo Website: https://www.fortuneflexiblestone.com
 echo.
-pause
+echo Done. Window will stay open - close it with the X button when finished.
+:keepalive
+ping 127.0.0.1 -n 60 >nul
+goto keepalive
