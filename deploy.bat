@@ -21,7 +21,7 @@ git commit -m "%MSG%"
 
 echo.
 echo [3/3] Deploying to Cloudflare Pages...
-npx wrangler pages deploy
+G:\nodejs\npx.cmd --yes wrangler pages deploy --project-name dulizhan
 
 echo.
 echo Deploy complete!
