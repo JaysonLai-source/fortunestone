@@ -2,8 +2,8 @@
   {
     "id": "product-01",
     "name": "GR-01",
-    "category": "travertine",
-    "categoryLabel": "Travertine Texture",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-01 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -19,8 +19,8 @@
   {
     "id": "product-02",
     "name": "GR-02",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-02 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -36,8 +36,8 @@
   {
     "id": "product-03",
     "name": "GR-03",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-03 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -53,8 +53,8 @@
   {
     "id": "product-04",
     "name": "GR-04",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-04 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -70,8 +70,8 @@
   {
     "id": "product-05",
     "name": "GR-05",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "litchi",
+    "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-05 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -87,8 +87,8 @@
   {
     "id": "product-06",
     "name": "GR-06",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "litchi",
+    "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-06 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -104,8 +104,8 @@
   {
     "id": "product-07",
     "name": "GR-07",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "litchi",
+    "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-07 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -121,8 +121,8 @@
   {
     "id": "product-08",
     "name": "GR-08",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "litchi",
+    "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-08 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -138,8 +138,8 @@
   {
     "id": "product-09",
     "name": "GR-09",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-09 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -155,8 +155,8 @@
   {
     "id": "product-10",
     "name": "GR-10",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-10 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -172,8 +172,8 @@
   {
     "id": "product-11",
     "name": "GR-11",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-11 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -189,8 +189,8 @@
   {
     "id": "product-12",
     "name": "GR-12",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
     "description": "Bestseller Series — GR-12 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -206,8 +206,8 @@
   {
     "id": "product-13",
     "name": "GR-13",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "litchi",
+    "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-13 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -223,8 +223,8 @@
   {
     "id": "product-14",
     "name": "GR-14",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "limestone",
+    "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-14 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -240,8 +240,8 @@
   {
     "id": "product-15",
     "name": "GR-15",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "travertine",
+    "categoryLabel": "Travertine Texture",
     "description": "Bestseller Series — GR-15 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -308,8 +308,8 @@
   {
     "id": "product-19",
     "name": "GR-19",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-19 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -325,8 +325,8 @@
   {
     "id": "product-20",
     "name": "GR-20",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-20 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -342,8 +342,8 @@
   {
     "id": "product-21",
     "name": "GR-21",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-21 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -359,8 +359,8 @@
   {
     "id": "product-22",
     "name": "GR-22",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "slate",
+    "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-22 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -376,8 +376,8 @@
   {
     "id": "product-23",
     "name": "GR-23",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "wood",
+    "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-23 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -393,8 +393,8 @@
   {
     "id": "product-24",
     "name": "GR-24",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "wood",
+    "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-24 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -410,8 +410,8 @@
   {
     "id": "product-25",
     "name": "GR-25",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "wood",
+    "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-25 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -427,8 +427,8 @@
   {
     "id": "product-26",
     "name": "GR-26",
-    "category": "star",
-    "categoryLabel": "Bestseller Series",
+    "category": "wood",
+    "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-26 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
