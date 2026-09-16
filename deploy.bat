@@ -22,7 +22,7 @@ git commit -m "%MSG%"
 
 echo.
 echo [3/3] Deploying to Cloudflare Pages...
-call "G:\nodejs\node.exe" "G:\nodejs\node_modules\npm\bin\npx-cli.js" --yes wrangler pages deploy --project-name dulizhan
+call "G:\nodejs\node.exe" "C:\Users\JAYSON\AppData\Roaming\npm\node_modules\wrangler\bin\wrangler.js" pages deploy --project-name dulizhan
 
 echo.
 echo Deploy complete!
