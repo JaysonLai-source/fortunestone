@@ -2,6 +2,7 @@
 chcp 65001 >nul
 title Fortune Stone - Deploy to Cloudflare
 cd /d "%~dp0"
+set PATH=G:\nodejs;%PATH%
 
 echo.
 echo ╔══════════════════════════════════════════════╗
@@ -21,7 +22,7 @@ git commit -m "%MSG%"
 
 echo.
 echo [3/3] Deploying to Cloudflare Pages...
-G:\nodejs\npx.cmd --yes wrangler pages deploy --project-name dulizhan
+call npx --yes wrangler pages deploy --project-name dulizhan
 
 echo.
 echo Deploy complete!
