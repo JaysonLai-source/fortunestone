@@ -22,11 +22,14 @@
   "@graph":[
     {
       "@type":"Organization",
+      "@id":"https://www.fortuneflexiblestone.com/#organization",
       "name":"Guangdong Fortune Stone New Materials Co., Ltd",
+      "alternateName":"Fortune Stone",
       "url":"https://www.fortuneflexiblestone.com",
-      "logo":"https://www.fortuneflexiblestone.com/images/logo-icon.png",
+      "logo":{"@type":"ImageObject","url":"https://www.fortuneflexiblestone.com/images/logo-icon.png","width":403,"height":561},
+      "image":"https://www.fortuneflexiblestone.com/images/logo-icon.png",
       "email":"jaysonlai@fortuneflexiblestone.com",
-      "telephone":["+8613927320985"],
+      "telephone":"+8613927320985",
       "description":"Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
       "address":{"@type":"PostalAddress","streetAddress":"Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County","addressLocality":"Huizhou City","addressRegion":"Guangdong Province","postalCode":"516100","addressCountry":"CN"},
       "sameAs":[
@@ -34,6 +37,10 @@
         "https://wa.me/8613927320985"
       ],
       "foundingDate":"2019",
+      "numberOfEmployees":{"@type":"QuantitativeValue","minValue":200},
+      "floorSize":{"@type":"QuantitativeValue","value":20000,"unitCode":"MTK"},
+      "contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"jaysonlai@fortuneflexiblestone.com","telephone":"+8613927320985","availableLanguage":["en","zh"],"areaServed":"Worldwide"}],
+      "brand":{"@type":"Brand","name":"Fortune Stone"},
       "areaServed":[
         {"@type":"Continent","name":"Asia"},
         {"@type":"Continent","name":"Europe"},
@@ -48,6 +55,8 @@
       "@type":"WebSite",
       "name":"Fortune Stone",
       "url":"https://www.fortuneflexiblestone.com",
+      "inLanguage":"en",
+      "publisher":{"@id":"https://www.fortuneflexiblestone.com/#organization"},
       "potentialAction":{
         "@type":"SearchAction",
         "target":"https://www.fortuneflexiblestone.com/products.html?search={search_term_string}",
@@ -281,7 +290,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const hot = products.filter(p => p.featured).slice(0, 6);
       const grid = document.getElementById('hot-products');
       grid.innerHTML = hot.map(p => `
-        <a href="product-detail.html?id=${p.id}" class="product-card">
+        <a href="product/${p.name.toLowerCase()}.html" class="product-card">
           <div class="product-img">
             <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
           </div>

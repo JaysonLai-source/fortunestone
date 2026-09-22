@@ -150,7 +150,7 @@ let allProducts = [];
 
 function renderProductCard(p) {
   return `
-    <a href="product-detail.html?id=${p.id}" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
+    <a href="product/${p.name.toLowerCase()}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
       <div class="product-img">
         <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
         ${p.featured ? '<span class="hot-tag">HOT</span>' : ''}
@@ -176,10 +176,13 @@ document.addEventListener('DOMContentLoaded', () => {
         '@context':'https://schema.org',
         '@type':'ItemList',
         'name':'Flexible Stone Wall Panels',
+        'url':'https://www.fortuneflexiblestone.com/products.html',
         'numberOfItems':products.length,
         'itemListElement':products.map((p,i) => ({
-          '@type':'ListItem','position':i+1,
-          'item':{'@type':'Product','name':p.name,'description':p.description,'image':p.image,'category':p.categoryLabel}
+          '@type':'ListItem',
+          'position':i+1,
+          'url':'https://www.fortuneflexiblestone.com/product/' + p.name.toLowerCase() + '.html',
+          'item':{'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + p.name.toLowerCase() + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel}
         }))
       };
       document.getElementById('productlist-schema').textContent = JSON.stringify(schema);

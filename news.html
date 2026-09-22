@@ -28,19 +28,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.fortuneflexiblestone.com/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fortuneflexiblestone.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "News",
+          "item": "https://www.fortuneflexiblestone.com/news.html"
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "News",
-      "item": "https://www.fortuneflexiblestone.com/news.html"
+      "@type": "CollectionPage",
+      "name": "News & Insights",
+      "url": "https://www.fortuneflexiblestone.com/news.html",
+      "description": "Industry knowledge, installation guides, and building material trends about flexible stone wall panels.",
+      "inLanguage": "en",
+      "about": {"@id": "https://www.fortuneflexiblestone.com/#organization"}
     }
   ]
 }

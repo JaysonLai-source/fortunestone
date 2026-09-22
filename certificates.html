@@ -28,19 +28,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.fortuneflexiblestone.com/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fortuneflexiblestone.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Certificates",
+          "item": "https://www.fortuneflexiblestone.com/certificates.html"
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
+      "@type": "CollectionPage",
       "name": "Certificates",
-      "item": "https://www.fortuneflexiblestone.com/certificates.html"
+      "url": "https://www.fortuneflexiblestone.com/certificates.html",
+      "description": "Quality certifications and compliance documents for Fortune Stone flexible stone products, including ISO 9001, CE Marking, and SGS test reports.",
+      "inLanguage": "en",
+      "about": {"@id": "https://www.fortuneflexiblestone.com/#organization"}
     }
   ]
 }

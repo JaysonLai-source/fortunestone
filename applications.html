@@ -29,19 +29,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.fortuneflexiblestone.com/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fortuneflexiblestone.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Applications",
+          "item": "https://www.fortuneflexiblestone.com/applications.html"
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
+      "@type": "CollectionPage",
       "name": "Applications",
-      "item": "https://www.fortuneflexiblestone.com/applications.html"
+      "url": "https://www.fortuneflexiblestone.com/applications.html",
+      "description": "Flexible stone wall panels used across residential, commercial, and exterior applications including villa interiors, hotel lobbies, office spaces, and building facades.",
+      "inLanguage": "en",
+      "about": {"@id": "https://www.fortuneflexiblestone.com/#organization"}
     }
   ]
 }

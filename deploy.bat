@@ -10,18 +10,27 @@ echo ║   Fortune Stone - Deploy to Cloudflare       ║
 echo ╚══════════════════════════════════════════════╝
 echo.
 
-echo [1/3] Checking git status...
+echo [1/4] Regenerating product pages...
+py generate_products.py
+if %errorlevel% neq 0 (
+    echo [ERROR] Product page generation failed. Check that Python is installed.
+    pause
+    exit /b 1
+)
+
+echo.
+echo [2/4] Checking git status...
 git status --short
 
 echo.
-echo [2/3] Committing changes...
+echo [3/4] Committing changes...
 set /p MSG="Enter commit message (or press Enter for default): "
 if "%MSG%"=="" set MSG=Update content
 git add -A
 git commit -m "%MSG%"
 
 echo.
-echo [3/3] Deploying to Cloudflare Pages...
+echo [4/4] Deploying to Cloudflare Pages...
 call "G:\nodejs\node.exe" "C:\Users\JAYSON\AppData\Roaming\npm\node_modules\wrangler\bin\wrangler.js" pages deploy --project-name dulizhan
 
 echo.
