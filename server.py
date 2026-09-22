@@ -12,6 +12,9 @@ import urllib.parse
 import email.parser
 from pathlib import Path
 from io import BytesIO
+import mimetypes
+
+mimetypes.add_type('image/webp', '.webp')
 
 ROOT = Path(__file__).parent.resolve()
 
