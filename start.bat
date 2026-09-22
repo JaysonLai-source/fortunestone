@@ -15,7 +15,7 @@ echo   Starting server...
 echo.
 
 REM Check Python
-python --version >nul 2>&1
+py --version >nul 2>&1
 if %errorlevel% neq 0 (
     echo [ERROR] Python not found! Please install Python 3 first.
     echo          Download from: https://www.python.org/downloads/
@@ -31,7 +31,7 @@ echo   Press Ctrl+C to stop the server.
 echo   Closing this window will also stop the server.
 echo.
 
-python server.py
+py server.py
 
 echo.
 echo Server stopped.
