@@ -1,26 +1,63 @@
 User-agent: *
 Allow: /
 
-# ── AI Crawlers (GEO) ──────────────────────────────
+# ── Search Engines ────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+# ── AI / LLM Crawlers (GEO) ──────────────────────
 User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: PerplexityBot
+User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: anthropic-ai
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-Web
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
-User-agent: OAI-SearchBot
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: Bytespider
 Allow: /
 
 User-agent: CCBot
@@ -29,10 +66,10 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: MistralAI
 Allow: /
 
-User-agent: Perplexity-User
+User-agent: Timpibot
 Allow: /
 
 User-agent: Applebot-Extended
