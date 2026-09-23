@@ -1,7 +1,7 @@
 [
   {
     "id": "product-01",
-    "name": "GR-01",
+    "name": "Limestone MC01 GR01",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-01 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -18,7 +18,7 @@
   },
   {
     "id": "product-02",
-    "name": "GR-02",
+    "name": "Limestone MC02 GR02",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-02 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -35,7 +35,7 @@
   },
   {
     "id": "product-03",
-    "name": "GR-03",
+    "name": "Limestone MC03 GR03",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-03 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -52,7 +52,7 @@
   },
   {
     "id": "product-04",
-    "name": "GR-04",
+    "name": "Limestone MC04 GR04",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-04 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -69,7 +69,7 @@
   },
   {
     "id": "product-05",
-    "name": "GR-05",
+    "name": "Litchi FZ-02GZMB GR05",
     "category": "litchi",
     "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-05 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -86,7 +86,7 @@
   },
   {
     "id": "product-06",
-    "name": "GR-06",
+    "name": "Litchi FZ-02 GR06",
     "category": "litchi",
     "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-06 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -103,7 +103,7 @@
   },
   {
     "id": "product-07",
-    "name": "GR-07",
+    "name": "Litchi TR-112 GR07",
     "category": "litchi",
     "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-07 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -120,7 +120,7 @@
   },
   {
     "id": "product-08",
-    "name": "GR-08",
+    "name": "Litchi TR-122 GR08",
     "category": "litchi",
     "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-08 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "product-09",
-    "name": "GR-09",
+    "name": "Slate-white GR09",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-09 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -154,7 +154,7 @@
   },
   {
     "id": "product-10",
-    "name": "GR-10",
+    "name": "Dacite white GR10",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-10 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -171,7 +171,7 @@
   },
   {
     "id": "product-11",
-    "name": "GR-11",
+    "name": "Limestone-white GR11",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-11 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -188,7 +188,7 @@
   },
   {
     "id": "product-12",
-    "name": "GR-12",
+    "name": "Travertine-white GR12",
     "category": "travertine",
     "categoryLabel": "Travertine Texture",
     "description": "Bestseller Series — GR-12 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -205,7 +205,7 @@
   },
   {
     "id": "product-13",
-    "name": "GR-13",
+    "name": "Lychee surface-white GR13",
     "category": "litchi",
     "categoryLabel": "Litchi Texture",
     "description": "Bestseller Series — GR-13 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -222,7 +222,7 @@
   },
   {
     "id": "product-14",
-    "name": "GR-14",
+    "name": "Limestone TX34 GR14",
     "category": "limestone",
     "categoryLabel": "Limestone Texture",
     "description": "Bestseller Series — GR-14 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -239,7 +239,7 @@
   },
   {
     "id": "product-15",
-    "name": "GR-15",
+    "name": "Travertine TR-04 GR15",
     "category": "travertine",
     "categoryLabel": "Travertine Texture",
     "description": "Bestseller Series — GR-15 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -256,7 +256,7 @@
   },
   {
     "id": "product-16",
-    "name": "GR-16",
+    "name": "Travertine TR-09 GR16",
     "category": "star",
     "categoryLabel": "Bestseller Series",
     "description": "Bestseller Series — GR-16 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -273,7 +273,7 @@
   },
   {
     "id": "product-17",
-    "name": "GR-17",
+    "name": "Travertine TR-14 GR17",
     "category": "star",
     "categoryLabel": "Bestseller Series",
     "description": "Bestseller Series — GR-17 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -290,7 +290,7 @@
   },
   {
     "id": "product-18",
-    "name": "GR-18",
+    "name": "Travertine TR-26 GR18",
     "category": "star",
     "categoryLabel": "Bestseller Series",
     "description": "Bestseller Series — GR-18 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -307,7 +307,7 @@
   },
   {
     "id": "product-19",
-    "name": "GR-19",
+    "name": "Slate TR-55 GR19",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-19 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -324,7 +324,7 @@
   },
   {
     "id": "product-20",
-    "name": "GR-20",
+    "name": "Slate TR-54 GR20",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-20 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -341,7 +341,7 @@
   },
   {
     "id": "product-21",
-    "name": "GR-21",
+    "name": "Slate TR-64 GR21",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-21 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -358,7 +358,7 @@
   },
   {
     "id": "product-22",
-    "name": "GR-22",
+    "name": "Slate TR-68 GR22",
     "category": "slate",
     "categoryLabel": "Slate Texture",
     "description": "Bestseller Series — GR-22 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -375,7 +375,7 @@
   },
   {
     "id": "product-23",
-    "name": "GR-23",
+    "name": "Wood Texture MR-01 GR23",
     "category": "wood",
     "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-23 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -392,7 +392,7 @@
   },
   {
     "id": "product-24",
-    "name": "GR-24",
+    "name": "Wood Texture MR-05 GR24",
     "category": "wood",
     "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-24 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -409,7 +409,7 @@
   },
   {
     "id": "product-25",
-    "name": "GR-25",
+    "name": "Wood Texture MR-06 GR25",
     "category": "wood",
     "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-25 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -426,7 +426,7 @@
   },
   {
     "id": "product-26",
-    "name": "GR-26",
+    "name": "Flooring Limestone MR-121 GR26",
     "category": "wood",
     "categoryLabel": "Wood Texture",
     "description": "Bestseller Series — GR-26 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -443,7 +443,7 @@
   },
   {
     "id": "product-27",
-    "name": "GR-27",
+    "name": "Brick 02 GR27",
     "category": "brick",
     "categoryLabel": "Brick pattern",
     "description": "Bestseller Series — GR-27 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -460,7 +460,7 @@
   },
   {
     "id": "product-28",
-    "name": "GR-28",
+    "name": "Brick 01 GR28",
     "category": "brick",
     "categoryLabel": "Brick pattern",
     "description": "Bestseller Series — GR-28 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -477,7 +477,7 @@
   },
   {
     "id": "product-29",
-    "name": "GR-29",
+    "name": "Brick 04 GR29",
     "category": "brick",
     "categoryLabel": "Brick pattern",
     "description": "Bestseller Series — GR-29 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -494,7 +494,7 @@
   },
   {
     "id": "product-30",
-    "name": "GR-30",
+    "name": "Brick 03 GR30",
     "category": "brick",
     "categoryLabel": "Brick pattern",
     "description": "Bestseller Series — GR-30 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -511,7 +511,7 @@
   },
   {
     "id": "product-31",
-    "name": "GR-31",
+    "name": "Travertine TR-144 GR31",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-31 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -528,7 +528,7 @@
   },
   {
     "id": "product-32",
-    "name": "GR-32",
+    "name": "Travertine A-01 GR32",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-32 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -545,7 +545,7 @@
   },
   {
     "id": "product-33",
-    "name": "GR-33",
+    "name": "Travertine DTP02-2 GR33",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-33 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -562,7 +562,7 @@
   },
   {
     "id": "product-34",
-    "name": "GR-34",
+    "name": "Travertine DTP02-1 GR34",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-34 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -579,7 +579,7 @@
   },
   {
     "id": "product-35",
-    "name": "GR-35",
+    "name": "Travertine TR-52 GR35",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-35 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -596,7 +596,7 @@
   },
   {
     "id": "product-36",
-    "name": "GR-36",
+    "name": "Travertine TR-12 GR36",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-36 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -613,7 +613,7 @@
   },
   {
     "id": "product-37",
-    "name": "GR-37",
+    "name": "Travertine TR-25 GR37",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-37 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -630,7 +630,7 @@
   },
   {
     "id": "product-38",
-    "name": "GR-38",
+    "name": "Travertine TR-20 GR38",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-38 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -647,7 +647,7 @@
   },
   {
     "id": "product-39",
-    "name": "GR-39",
+    "name": "Travertine TR-02 GR39",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-39 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -664,7 +664,7 @@
   },
   {
     "id": "product-40",
-    "name": "GR-40",
+    "name": "Travertine TR-18 GR40",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-40 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -681,7 +681,7 @@
   },
   {
     "id": "product-41",
-    "name": "GR-41",
+    "name": "Travertine TR-19 GR41",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-41 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -698,7 +698,7 @@
   },
   {
     "id": "product-42",
-    "name": "GR-42",
+    "name": "Travertine TR-16 GR42",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-42 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -715,7 +715,7 @@
   },
   {
     "id": "product-43",
-    "name": "GR-43",
+    "name": "Travertine TR-11 GR43",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-43 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -732,7 +732,7 @@
   },
   {
     "id": "product-44",
-    "name": "GR-44",
+    "name": "Travertine TR-39 GR44",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-44 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -749,7 +749,7 @@
   },
   {
     "id": "product-45",
-    "name": "GR-45",
+    "name": "Travertine TR-28 GR45",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-45 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -766,7 +766,7 @@
   },
   {
     "id": "product-46",
-    "name": "GR-46",
+    "name": "Travertine TR-33 GR46",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-46 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -783,7 +783,7 @@
   },
   {
     "id": "product-47",
-    "name": "GR-47",
+    "name": "Travertine TR-37 GR47",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-47 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -800,7 +800,7 @@
   },
   {
     "id": "product-48",
-    "name": "GR-48",
+    "name": "Travertine TR-03 GR48",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-48 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -817,7 +817,7 @@
   },
   {
     "id": "product-49",
-    "name": "GR-49",
+    "name": "Travertine TR-49 GR49",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-49 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -834,7 +834,7 @@
   },
   {
     "id": "product-50",
-    "name": "GR-50",
+    "name": "Travertine TR-34 GR50",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-50 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -851,7 +851,7 @@
   },
   {
     "id": "product-51",
-    "name": "GR-51",
+    "name": "Travertine TR-30 GR51",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-51 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -868,7 +868,7 @@
   },
   {
     "id": "product-52",
-    "name": "GR-52",
+    "name": "Travertine TR-203 GR52",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-52 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -885,7 +885,7 @@
   },
   {
     "id": "product-53",
-    "name": "GR-53",
+    "name": "Travertine TR-164 GR53",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-53 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -902,7 +902,7 @@
   },
   {
     "id": "product-54",
-    "name": "GR-54",
+    "name": "Travertine TR-33-1 GR54",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-54 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -919,7 +919,7 @@
   },
   {
     "id": "product-55",
-    "name": "GR-55",
+    "name": "Travertine TR-21 GR55",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-55 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -936,7 +936,7 @@
   },
   {
     "id": "product-56",
-    "name": "GR-56",
+    "name": "Travertine TR-06 GR56",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-56 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -953,7 +953,7 @@
   },
   {
     "id": "product-57",
-    "name": "GR-57",
+    "name": "Travertine TR-141 GR57",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-57 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -970,7 +970,7 @@
   },
   {
     "id": "product-58",
-    "name": "GR-58",
+    "name": "Travertine TR-13 GR58",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-58 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -987,7 +987,7 @@
   },
   {
     "id": "product-59",
-    "name": "GR-59",
+    "name": "Travertine TR-29 GR59",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-59 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1004,7 +1004,7 @@
   },
   {
     "id": "product-60",
-    "name": "GR-60",
+    "name": "Travertine TR-08 GR60",
     "category": "gallery",
     "categoryLabel": "Travertine Gallery Series",
     "description": "Travertine Gallery Series — GR-60 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1021,7 +1021,7 @@
   },
   {
     "id": "product-61",
-    "name": "GR-61",
+    "name": "Sand panel 02 GR61",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-61 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1038,7 +1038,7 @@
   },
   {
     "id": "product-62",
-    "name": "GR-62",
+    "name": "Cement board 02 GR62",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-62 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1055,7 +1055,7 @@
   },
   {
     "id": "product-63",
-    "name": "GR-63",
+    "name": "Travertine mosaic 01 GR63",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-63 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "product-64",
-    "name": "GR-64",
+    "name": "Travertine mosaic 02 GR64",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-64 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1089,7 +1089,7 @@
   },
   {
     "id": "product-65",
-    "name": "GR-65",
+    "name": "Round linear stone GR65",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-65 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1106,7 +1106,7 @@
   },
   {
     "id": "product-66",
-    "name": "GR-66",
+    "name": "Square linear stone GR66",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-66 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1123,7 +1123,7 @@
   },
   {
     "id": "product-67",
-    "name": "GR-67",
+    "name": "Stacked stones-white GR67",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-67 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1140,7 +1140,7 @@
   },
   {
     "id": "product-68",
-    "name": "GR-68",
+    "name": "Travertine mosaic-white GR68",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-68 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1157,7 +1157,7 @@
   },
   {
     "id": "product-69",
-    "name": "GR-69",
+    "name": "Cloth pattern light yellow GR69",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-69 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1174,7 +1174,7 @@
   },
   {
     "id": "product-70",
-    "name": "GR-70",
+    "name": "Coarse-grained slate Goldstone marble GR70",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-70 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": "product-71",
-    "name": "GR-71",
+    "name": "Star Moon Stone Gilded GR71",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-71 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1208,7 +1208,7 @@
   },
   {
     "id": "product-72",
-    "name": "GR-72",
+    "name": "Wave board Cement 02 GR72",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-72 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "product-73",
-    "name": "GR-73",
+    "name": "Sawing wood texture-light yellow GR73",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-73 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1242,7 +1242,7 @@
   },
   {
     "id": "product-74",
-    "name": "GR-74",
+    "name": "Firecrackers texture-red GR74",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-74 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1259,7 +1259,7 @@
   },
   {
     "id": "product-75",
-    "name": "GR-75",
+    "name": "Foamed aluminum Silver color GR75",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-75 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1276,7 +1276,7 @@
   },
   {
     "id": "product-76",
-    "name": "GR-76",
+    "name": "Linen weaving GR76",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-76 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1293,7 +1293,7 @@
   },
   {
     "id": "product-77",
-    "name": "GR-77",
+    "name": "Stone slabs light grey GR77",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-77 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1310,7 +1310,7 @@
   },
   {
     "id": "product-78",
-    "name": "GR-78",
+    "name": "Sandstone mosaics Light gray GR78",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-78 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1327,7 +1327,7 @@
   },
   {
     "id": "product-79",
-    "name": "GR-79",
+    "name": "Ridge Stone white GR79",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-79 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1344,7 +1344,7 @@
   },
   {
     "id": "product-80",
-    "name": "GR-80",
+    "name": "Shale-white GR80",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-80 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1361,7 +1361,7 @@
   },
   {
     "id": "product-81",
-    "name": "GR-81",
+    "name": "Linen weaving (coarse)-white GR81",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-81 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1378,7 +1378,7 @@
   },
   {
     "id": "product-82",
-    "name": "GR-82",
+    "name": "Linen weaving (coarse)-yellow GR82",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-82 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1395,7 +1395,7 @@
   },
   {
     "id": "product-83",
-    "name": "GR-83",
+    "name": "Linen weaving (coarse)-grey GR83",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-83 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1412,7 +1412,7 @@
   },
   {
     "id": "product-84",
-    "name": "GR-84",
+    "name": "New linear stone GR84",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-84 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1429,7 +1429,7 @@
   },
   {
     "id": "product-85",
-    "name": "GR-85",
+    "name": "Cement Pouring Board Medium Gray GR85",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-85 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1446,7 +1446,7 @@
   },
   {
     "id": "product-86",
-    "name": "GR-86",
+    "name": "Splicing travertine GR86",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-86 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1463,7 +1463,7 @@
   },
   {
     "id": "product-87",
-    "name": "GR-87",
+    "name": "Rammed earth slab GR87",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-87 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1480,7 +1480,7 @@
   },
   {
     "id": "product-88",
-    "name": "GR-88",
+    "name": "Charred wood GR88",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-88 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1497,7 +1497,7 @@
   },
   {
     "id": "product-89",
-    "name": "GR-89",
+    "name": "Rough-faced Granite GR89",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-89 flexible stone wall panel. Lightweight, durable, easy to install.",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "product-90",
-    "name": "GR-90",
+    "name": "Pine wood texture TR-121 GR90",
     "category": "texture",
     "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-90 flexible stone wall panel. Lightweight, durable, easy to install.",
