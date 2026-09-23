@@ -6,6 +6,7 @@ Run:  py generate_products.py
 Output: product/{slug}.html for every product, plus a regenerated sitemap.xml.
 """
 import json
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).parent.resolve()
@@ -228,28 +229,41 @@ def page_html(p, products):
 """
 
 
+def _lastmod(path):
+    try:
+        return datetime.fromtimestamp((ROOT / path).stat().st_mtime).strftime("%Y-%m-%d")
+    except OSError:
+        return ""
+
+
 def sitemap_xml(products):
     slugs = [slugify(p["name"]) for p in products]
     static = [
-        ("", "weekly", "1.0"),
-        ("products.html", "weekly", "0.9"),
-        ("certificates.html", "monthly", "0.8"),
-        ("applications.html", "monthly", "0.8"),
-        ("projects.html", "monthly", "0.8"),
-        ("factory.html", "monthly", "0.8"),
-        ("news.html", "weekly", "0.7"),
-        ("faq.html", "monthly", "0.7"),
-        ("contact.html", "monthly", "0.6"),
+        ("index.html", "", "weekly", "1.0"),
+        ("products.html", "products.html", "weekly", "0.9"),
+        ("certificates.html", "certificates.html", "monthly", "0.8"),
+        ("applications.html", "applications.html", "monthly", "0.8"),
+        ("projects.html", "projects.html", "monthly", "0.8"),
+        ("factory.html", "factory.html", "monthly", "0.8"),
+        ("news.html", "news.html", "weekly", "0.7"),
+        ("faq.html", "faq.html", "monthly", "0.7"),
+        ("contact.html", "contact.html", "monthly", "0.6"),
     ]
     urls = []
-    for path, freq, prio in static:
+    for file, path, freq, prio in static:
         loc = BASE + "/" + path if path else BASE + "/"
-        urls.append(f"  <url><loc>{loc}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
+        lm = _lastmod(file)
+        lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
+        urls.append(f"  <url><loc>{loc}</loc>{lm_tag}<changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
+    prod_lm = _lastmod("data/products.json")
+    prod_tag = f"<lastmod>{prod_lm}</lastmod>" if prod_lm else ""
     for slug in slugs:
         loc = f"{BASE}/product/{slug}.html"
-        urls.append(f"  <url><loc>{loc}</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>")
+        urls.append(f"  <url><loc>{loc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.6</priority></url>")
     for f in ("llms.txt", "llms-full.txt"):
-        urls.append(f'  <url><loc>{BASE}/{f}</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>')
+        lm = _lastmod(f)
+        lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
+        urls.append(f'  <url><loc>{BASE}/{f}</loc>{lm_tag}<changefreq>weekly</changefreq><priority>0.3</priority></url>')
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
 
 
