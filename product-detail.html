@@ -10,12 +10,21 @@
 (function () {
   var id = new URLSearchParams(window.location.search).get('id');
   function go(url) { window.location.replace(url); }
+  function slugify(name) {
+    var out = '';
+    var s = (name || '').trim().toLowerCase();
+    for (var i = 0; i < s.length; i++) {
+      var ch = s[i];
+      out += (/[a-z0-9-]/.test(ch) ? ch : '-');
+    }
+    return out;
+  }
   if (!id) { go('products.html'); return; }
   fetch('data/products.json')
     .then(function (r) { return r.json(); })
     .then(function (products) {
       var p = products.find(function (x) { return x.id === id; });
-      go(p ? 'product/' + p.name.toLowerCase() + '.html' : 'products.html');
+      go(p ? 'product/' + slugify(p.name) + '.html' : 'products.html');
     })
     .catch(function () { go('products.html'); });
 })();

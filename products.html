@@ -148,9 +148,17 @@
 <script>
 let allProducts = [];
 
+function slugify(name) {
+  let out = '';
+  for (const ch of (name || '').trim().toLowerCase()) {
+    out += (/[a-z0-9-]/.test(ch) ? ch : '-');
+  }
+  return out;
+}
+
 function renderProductCard(p) {
   return `
-    <a href="product/${p.name.toLowerCase()}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
+    <a href="product/${slugify(p.name)}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
       <div class="product-img">
         <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
         ${p.featured ? '<span class="hot-tag">HOT</span>' : ''}
@@ -181,8 +189,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'itemListElement':products.map((p,i) => ({
           '@type':'ListItem',
           'position':i+1,
-          'url':'https://www.fortuneflexiblestone.com/product/' + p.name.toLowerCase() + '.html',
-          'item':{'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + p.name.toLowerCase() + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel}
+          'url':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html',
+          'item':{'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel}
         }))
       };
       document.getElementById('productlist-schema').textContent = JSON.stringify(schema);

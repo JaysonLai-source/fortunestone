@@ -284,6 +284,13 @@
 
 <script src="js/main.js?v=3" defer></script>
 <script>
+function slugify(name) {
+  let out = '';
+  for (const ch of (name || '').trim().toLowerCase()) {
+    out += (/[a-z0-9-]/.test(ch) ? ch : '-');
+  }
+  return out;
+}
 document.addEventListener('DOMContentLoaded', () => {
   fetch('data/products.json')
     .then(r => r.json())
@@ -291,7 +298,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const hot = products.filter(p => p.featured).slice(0, 6);
       const grid = document.getElementById('hot-products');
       grid.innerHTML = hot.map(p => `
-        <a href="product/${p.name.toLowerCase()}.html" class="product-card">
+        <a href="product/${slugify(p.name)}.html" class="product-card">
           <div class="product-img">
             <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
           </div>
