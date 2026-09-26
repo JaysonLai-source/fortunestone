@@ -61,12 +61,15 @@ def product_schema(p, url):
         "name": p["name"],
         "description": p.get("description", ""),
         "url": url,
+        "mainEntityOfPage": url,
         "sku": p["name"],
-        "image": BASE + "/" + p["image"],
+        "image": [BASE + "/" + p["image"]],
         "category": p.get("categoryLabel", ""),
         "brand": {"@type": "Brand", "name": "Fortune Stone"},
         "material": "Flexible stone (MCM)",
         "manufacturer": {"@id": ORG_ID},
+        "countryOfOrigin": "CN",
+        "itemCondition": "https://schema.org/NewCondition",
         "additionalProperty": props,
     }
 
@@ -281,6 +284,10 @@ def sitemap_xml(products):
         ("news.html", "news.html", "weekly", "0.7"),
         ("faq.html", "faq.html", "monthly", "0.7"),
         ("contact.html", "contact.html", "monthly", "0.6"),
+        ("ru/index.html", "ru/index.html", "weekly", "0.9"),
+        ("ru/products.html", "ru/products.html", "weekly", "0.8"),
+        ("ru/factory.html", "ru/factory.html", "monthly", "0.7"),
+        ("ru/contact.html", "ru/contact.html", "monthly", "0.6"),
     ]
     urls = []
     for file, path, freq, prio in static:

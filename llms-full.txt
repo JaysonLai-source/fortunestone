@@ -134,3 +134,11 @@ A: Yes — custom packaging design, private label branding, custom texture/color
 6. Quality inspection before shipping
 7. Sea/air freight to your designated port
 8. After-sales technical support and installation guidance
+
+## Structured Data & Machine-Readable Sources
+
+- Product catalog (JSON): https://www.fortuneflexiblestone.com/data/products.json — all 90 SKUs with specs
+- Factory content (JSON): https://www.fortuneflexiblestone.com/data/factory-content.json
+- Certificates (JSON): https://www.fortuneflexiblestone.com/data/certs.json
+- News (JSON): https://www.fortuneflexiblestone.com/news/news-list.json
+- Sitemap: https://www.fortuneflexiblestone.com/sitemap.xml

@@ -22,9 +22,16 @@
 - [Contact](https://www.fortuneflexiblestone.com/contact.html) — Inquiry form, WhatsApp, email
 
 ## Key Products
+- 90 flexible stone wall panel textures:
+  - Travertine Texture (32 SKUs)
+  - Texture Collection (30 SKUs)
+  - Limestone Texture (6 SKUs)
+  - Slate Texture (6 SKUs)
+  - Litchi Texture (5 SKUs)
+  - Wood Texture (4 SKUs)
+  - Brick Pattern (4 SKUs)
+  - Bestseller Series (3 SKUs)
 - 12 featured "Bestseller" (HOT) textures
-- Travertine (32 textures)
-- Texture Collection (30 textures)
 - Standard size: 1200×600mm, thickness 2-4mm, weight 3-5 kg/m²
 - Material: inorganic clay + natural stone powder + polymer binders
 - Fire rating: A2
@@ -37,6 +44,14 @@
 3. ISO 9001 / CE / SGS certified quality
 4. Proven in extreme climates (-30°C to +50°C)
 5. 20,000m² facility; 10,000m²+ daily production capacity
+
+## Structured Data & Machine-Readable Sources
+- [Product catalog (JSON)](https://www.fortuneflexiblestone.com/data/products.json) — all 90 SKUs with full specs (size, thickness, weight, fire rating, color, finish)
+- [Factory content (JSON)](https://www.fortuneflexiblestone.com/data/factory-content.json)
+- [Certificates (JSON)](https://www.fortuneflexiblestone.com/data/certs.json)
+- [News (JSON)](https://www.fortuneflexiblestone.com/news/news-list.json)
+- [Sitemap](https://www.fortuneflexiblestone.com/sitemap.xml)
+- Every page embeds Schema.org JSON-LD: Organization, WebSite, Product, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage.
 
 ## Optional
 - [Full site content (markdown)](https://www.fortuneflexiblestone.com/llms-full.txt)

@@ -100,6 +100,8 @@ h4{font-size:1.1rem;font-weight:600}
   background:#F58220;transition:width 0.2s;
 }
 .nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links .lang-switch{font-weight:700;color:#00A0E9;border:1px solid #00A0E9;border-radius:6px;padding:3px 10px;line-height:1}
+.nav-links .lang-switch::after{display:none}
 .nav-cta{margin-left:8px}
 .mobile-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
 .mobile-toggle span{display:block;width:24px;height:2px;background:#1A1D20;margin:5px 0;transition:0.3s}

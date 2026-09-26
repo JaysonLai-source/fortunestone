@@ -2,31 +2,43 @@
   {
     "image": "images/factory/factory-01.jpg",
     "title": "Factory Building",
-    "description": "Our manufacturing facility spans over 20,000m² with dedicated zones for production, R&D, QC, and warehousing. ISO 9001 certified management system."
+    "description": "Our manufacturing facility spans over 20,000m² with dedicated zones for production, R&D, QC, and warehousing. ISO 9001 certified management system.",
+    "titleRu": "Здание фабрики",
+    "descriptionRu": "Наше производство занимает более 20 000 м² и включает зоны производства, НИОКР, контроля качества и складирования. Сертифицированная по ISO 9001 система менеджмента."
   },
   {
     "image": "images/factory/factory-02.jpg",
     "title": "Automated Production Lines",
-    "description": "Multiple automated production lines with precision mixing, casting, and curing systems. Daily capacity exceeds 10,000m² of finished panels."
+    "description": "Multiple automated production lines with precision mixing, casting, and curing systems. Daily capacity exceeds 10,000m² of finished panels.",
+    "titleRu": "Автоматизированные производственные линии",
+    "descriptionRu": "Несколько автоматизированных линий с точными системами смешивания, формовки и отверждения. Суточная мощность превышает 10 000 м² готовых панелей."
   },
   {
     "image": "images/factory/factory-03.jpg",
     "title": "Advanced Equipment",
-    "description": "Imported mixing and calendaring equipment ensures consistent material composition and surface quality across every production batch."
+    "description": "Imported mixing and calendaring equipment ensures consistent material composition and surface quality across every production batch.",
+    "titleRu": "Современное оборудование",
+    "descriptionRu": "Импортное смесительное и каландровое оборудование обеспечивает стабильный состав материала и качество поверхности в каждой партии."
   },
   {
     "image": "images/factory/factory-04.jpg",
     "title": "Quality Control Lab",
-    "description": "In-house testing lab conducts fire resistance, weather aging, adhesion strength, and color consistency tests on every production batch."
+    "description": "In-house testing lab conducts fire resistance, weather aging, adhesion strength, and color consistency tests on every production batch.",
+    "titleRu": "Лаборатория контроля качества",
+    "descriptionRu": "Собственная лаборатория проводит испытания на огнестойкость, атмосферное старение, прочность сцепления и стабильность цвета для каждой партии."
   },
   {
     "image": "images/factory/factory-05.jpg",
     "title": "R&D Center",
-    "description": "Dedicated R&D team continuously develops new textures, colors, and formulations. We can create custom products for your specific market needs."
+    "description": "Dedicated R&D team continuously develops new textures, colors, and formulations. We can create custom products for your specific market needs.",
+    "titleRu": "Центр НИОКР",
+    "descriptionRu": "Специальная команда НИОКР постоянно разрабатывает новые текстуры, цвета и составы. Мы можем создавать продукцию под ваши задачи."
   },
   {
     "image": "images/factory/factory-06.jpg",
     "title": "Customer Service",
-    "description": "We support OEM/ODM customization, including private labeling, custom carton packaging, back coating treatment, and exclusive texture development."
+    "description": "We support OEM/ODM customization, including private labeling, custom carton packaging, back coating treatment, and exclusive texture development.",
+    "titleRu": "Сервис для клиентов",
+    "descriptionRu": "Мы поддерживаем OEM/ODM-производство: собственные бренды, индивидуальная картонная упаковка, обработка тыльной стороны и эксклюзивные текстуры."
   }
 ]
