@@ -51,12 +51,12 @@
     {
       "@type": "PropertyValue",
       "name": "Thickness",
-      "value": "3-4mm"
+      "value": "4-8mm"
     },
     {
       "@type": "PropertyValue",
       "name": "Weight",
-      "value": "3-5 kg/m²"
+      "value": "8.6 kg/m²"
     },
     {
       "@type": "PropertyValue",
@@ -138,7 +138,7 @@
         <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">Texture Collection Series</p>
         <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">Texture Collection Series — GR-63 flexible stone wall panel. Lightweight, durable, easy to install.</p>
         <h3 style="margin-bottom:12px;font-size:1rem">Specifications</h3>
-        <div class="detail-specs"><div class="spec-row"><span class="spec-key">Size</span><span class="spec-val">1200×600mm</span></div><div class="spec-row"><span class="spec-key">Thickness</span><span class="spec-val">3-4mm</span></div><div class="spec-row"><span class="spec-key">Weight</span><span class="spec-val">3-5 kg/m²</span></div><div class="spec-row"><span class="spec-key">Fire Rating</span><span class="spec-val">A2</span></div><div class="spec-row"><span class="spec-key">Color</span><span class="spec-val">As shown</span></div><div class="spec-row"><span class="spec-key">Finish</span><span class="spec-val">Matte</span></div></div>
+        <div class="detail-specs"><div class="spec-row"><span class="spec-key">Size</span><span class="spec-val">1200×600mm</span></div><div class="spec-row"><span class="spec-key">Thickness</span><span class="spec-val">4-8mm</span></div><div class="spec-row"><span class="spec-key">Weight</span><span class="spec-val">8.6 kg/m²</span></div><div class="spec-row"><span class="spec-key">Fire Rating</span><span class="spec-val">A2</span></div><div class="spec-row"><span class="spec-key">Color</span><span class="spec-val">As shown</span></div><div class="spec-row"><span class="spec-key">Finish</span><span class="spec-val">Matte</span></div></div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a href="../contact.html" class="btn btn-primary btn-lg">Get Quote</a>
           <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Back to Products</a>
@@ -183,5 +183,35 @@
 </div>
 
 <script src="../js/main.js?v=3" defer></script>
+<div class="lightbox" id="lightbox" style="display:none">
+  <span class="lightbox-close">&times;</span>
+  <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+<script>
+(() => {
+  const lightbox = document.getElementById('lightbox');
+  const wrap = document.querySelector('.detail-main-img');
+  if (!lightbox || !wrap) return;
+  const img = wrap.querySelector('img');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCaption = document.getElementById('lightbox-caption');
+  wrap.addEventListener('click', () => {
+    lbImg.src = img.src;
+    lbCaption.textContent = img.alt || '';
+    lightbox.style.display = 'flex';
+  });
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox || e.target.classList.contains('lightbox-close')) {
+      lightbox.style.display = 'none';
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+      lightbox.style.display = 'none';
+    }
+  });
+})();
+</script>
 </body>
 </html>

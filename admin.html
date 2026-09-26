@@ -122,6 +122,7 @@ h3{font-size:1rem;font-weight:600}
     <div class="tab" data-tab="certs">📜 证书管理</div>
     <div class="tab" data-tab="news">📰 新闻管理</div>
     <div class="tab" data-tab="site-images">🏠 网站图片</div>
+    <div class="tab" data-tab="video">🎬 视频管理</div>
   </div>
   <div id="content"><div style="text-align:center;padding:60px;color:var(--muted)">加载中...</div></div>
 </div>
@@ -310,6 +311,7 @@ async function renderPage() {
   else if (tab==='certs') await renderCerts();
   else if (tab==='news') await renderNews();
   else if (tab==='site-images') await renderSiteImages();
+  else if (tab==='video') await renderVideo();
 }
 
 // ══════════ PRODUCTS ══════════
@@ -320,6 +322,13 @@ async function renderProducts() {
   const catNames = catNameMap();
   const featured = products.filter(p=>p.featured).length;
 
+  // Read current filter/search state BEFORE rebuilding the toolbar
+  const pf = document.getElementById('pf')?.value || 'all';
+  const psRaw = (document.getElementById('ps')?.value || '').trim();
+
+  const catOptions = '<option value="all"' + (pf==='all' ? ' selected' : '') + '>全部纹理</option>' +
+    Object.entries(catNames).map(([k,v])=>`<option value="${k}"${pf===k?' selected':''}>${v}</option>`).join('');
+
   let html = `
     <div class="stats">
       <div class="stat"><div class="num">${products.length}</div><div class="lbl">产品总数</div></div>
@@ -328,10 +337,8 @@ async function renderProducts() {
       <div class="stat"><div class="num">${textures.length}</div><div class="lbl">纹理系列</div></div>
     </div>
     <div class="toolbar">
-      <select id="pf" onchange="renderProducts()">
-        <option value="all">全部纹理</option>${Object.entries(catNames).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}
-      </select>
-      <input type="text" id="ps" placeholder="搜索产品..." oninput="filterProducts()" style="width:180px">
+      <select id="pf" onchange="renderProducts()">${catOptions}</select>
+      <input type="text" id="ps" placeholder="搜索产品..." oninput="filterProducts()" style="width:180px" value="${escAttr(psRaw)}">
       <button class="btn btn-accent btn-sm" onclick="addProduct()">+ 添加产品</button>
       <button class="btn btn-outline btn-sm" onclick="manageTextures()">🏷️ 管理纹理</button>
       <button class="btn btn-accent btn-sm" onclick="uploadProductImage()">📤 上传产品图片</button>
@@ -341,14 +348,10 @@ async function renderProducts() {
     <div class="card-grid" id="prod-grid">`;
 
   let list = products;
-  const pf = document.getElementById('pf')?.value||'all';
-  const ps = (document.getElementById('ps')?.value||'').toLowerCase();
   if (pf!=='all') list = list.filter(p=>p.category===pf);
-  if (ps) list = list.filter(p=>p.name.toLowerCase().includes(ps)||p.description.toLowerCase().includes(ps));
-  // Sort by name (natural sort: "GR-6" before "GR-10")
-  list = [...list].sort(naturalCompare);
-  // Also keep the raw products sorted
-  products.sort(naturalCompare);
+  if (psRaw) list = list.filter(p=>p.name.toLowerCase().includes(psRaw.toLowerCase())||p.description.toLowerCase().includes(psRaw.toLowerCase()));
+  // Sort by GR number (GR-1 .. GR-90)
+  list = [...list].sort((a,b) => (grNumber(a)-grNumber(b)) || naturalCompare(a,b));
 
   html += list.map(p => {
     const imgName = p.image.split('/').pop();
@@ -628,7 +631,7 @@ function deleteProduct(id) {
 }
 
 async function saveProducts() {
-  products.sort(naturalCompare);
+  products.sort((a,b) => (grNumber(a)-grNumber(b)) || naturalCompare(a,b));
   await api('PUT','/api/data?file=data/products.json',products);
   toast('💾 产品数据已保存','ok');
 }
@@ -967,26 +970,44 @@ let siteImageFolders = {
 
 let _sitePickerTarget = null;  // {path, name}
 
-async function renderSiteImages() {
-  const sections = [
+let _siteSubTab = 'factory';
+let factoryContent = [];
+
+const SITE_TABS = [
+  {key:'home', label:'🏠 首页'},
+  {key:'factory', label:'🏭 工厂'},
+  {key:'projects', label:'🏗️ 项目案例'},
+  {key:'applications', label:'🏢 应用场景'}
+];
+
+const SITE_SECTIONS = {
+  home: [
     {key:'hero', title:'首页 Hero 大图背景', hint:'位置: 首页顶部全屏背景图 — 建议尺寸 1920×1080', single:'hero-bg.jpg'},
-    {key:'company', title:'首页公司展示图', hint:'位置: 首页 Who We Are 区域 — 建议尺寸 800×600', single:'factory-01.jpg'},
-    {key:'factory', title:'工厂图片 (6张)', hint:'位置: 工厂页面 (factory.html)', grid:true},
-    {key:'apps', title:'应用场景图片 (9张)', hint:'位置: 首页3张封面 + 应用场景页9张详情', grid:true},
+    {key:'company', title:'首页公司展示图', hint:'位置: 首页 Who We Are 区域 — 建议尺寸 800×600', single:'factory-01.jpg'}
+  ],
+  factory: [
+    {key:'factory', title:'工厂图片 (6张)', hint:'位置: 工厂页面 (factory.html)', grid:true}
+  ],
+  projects: [
     {key:'projects', title:'项目案例图片 (6张)', hint:'位置: 首页项目区域 + 项目案例页面', grid:true}
-  ];
+  ],
+  applications: [
+    {key:'apps', title:'应用场景图片 (9张)', hint:'位置: 首页3张封面 + 应用场景页9张详情', grid:true}
+  ]
+};
 
+async function renderSiteImages() {
   let html = '<h2 style="margin-bottom:8px">🏠 网站全局图片管理</h2>';
-  html += '<p style="color:var(--muted);font-size:0.82rem;margin-bottom:20px">点击图片选择文件夹中的图片进行替换，无需手动输入文件名</p>';
+  html += '<p style="color:var(--muted);font-size:0.82rem;margin-bottom:16px">按页面分类管理图片，点击图片选择文件夹中的图片进行替换</p>';
 
-  // Batch compress buttons
-  const allFolders = [...new Set(Object.values(siteImageFolders).map(c => c.folder))];
-  html += '<div class="toolbar" style="margin-bottom:14px"><span style="font-size:0.78rem;color:var(--muted);margin-right:8px">🗜️ 批量压缩:</span>';
-  for (const f of allFolders) {
-    html += `<button class="btn btn-outline btn-xs" onclick="batchCompressFolder('${f}')">${f}</button>`;
+  // 页面分类按钮
+  html += '<div class="toolbar" style="margin-bottom:16px">';
+  for (const t of SITE_TABS) {
+    html += `<button class="btn ${_siteSubTab===t.key?'btn-accent':'btn-outline'} btn-sm" onclick="switchSiteTab('${t.key}')">${t.label}</button>`;
   }
   html += '</div>';
 
+  const sections = SITE_SECTIONS[_siteSubTab] || [];
   for (const sec of sections) {
     const cfg = siteImageFolders[sec.key];
     let imgs = [];
@@ -1029,7 +1050,66 @@ async function renderSiteImages() {
     </div>`;
   }
 
+  if (_siteSubTab === 'factory') {
+    html += await factoryEditorHTML();
+  }
+
+  // 批量压缩（放在底部，不占主视图）
+  const allFolders = [...new Set(Object.values(siteImageFolders).map(c => c.folder))];
+  html += '<div class="toolbar" style="margin-top:8px;border-top:1px solid var(--border);padding-top:14px"><span style="font-size:0.78rem;color:var(--muted);margin-right:8px">🗜️ 批量压缩:</span>';
+  for (const f of allFolders) {
+    html += `<button class="btn btn-outline btn-xs" onclick="batchCompressFolder('${f}')">${f}</button>`;
+  }
+  html += '</div>';
+
   document.getElementById('content').innerHTML = html;
+}
+
+function switchSiteTab(key) {
+  _siteSubTab = key;
+  renderSiteImages();
+}
+
+async function factoryEditorHTML() {
+  try { factoryContent = await api('GET', '/api/data?file=data/factory-content.json'); }
+  catch(e) { factoryContent = []; }
+
+  let h = '<h3 style="font-size:1rem;margin:8px 0 4px">✏️ 工厂卡片文案</h3>';
+  h += '<p style="color:var(--muted);font-size:0.75rem;margin-bottom:12px">编辑工厂页每张卡片下方的标题和描述，保存后前台工厂页同步显示</p>';
+  factoryContent.forEach((c, idx) => {
+    h += `
+      <div class="factory-edit-card" data-idx="${idx}" style="background:var(--card);border-radius:10px;padding:14px;margin-bottom:12px;border:1px solid var(--border)">
+        <div style="display:flex;gap:14px;align-items:flex-start">
+          <div style="flex-shrink:0;text-align:center">
+            <div class="card-img" style="width:120px;height:88px;cursor:pointer;margin:0 auto" onclick="openSiteImagePicker('${c.image}','${c.image.split('/').pop()}','images/factory')" title="点击替换图片">
+              <img src="${c.image}?t=${Date.now()}" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover">
+              <span class="no-img" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%">📷</span>
+            </div>
+            <div style="font-size:0.68rem;color:var(--muted);margin-top:4px">${c.image.split('/').pop()}</div>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="fg" style="margin-bottom:8px"><label>标题</label><input class="fc-title" value="${escAttr(c.title)}"></div>
+            <div class="fg"><label>描述</label><textarea class="fc-desc" style="min-height:72px">${esc(c.description)}</textarea></div>
+          </div>
+        </div>
+      </div>`;
+  });
+  h += '<div class="toolbar" style="margin-top:12px"><button class="btn btn-green btn-sm" onclick="saveFactoryContent()">💾 保存工厂文案</button></div>';
+  return h;
+}
+
+async function saveFactoryContent() {
+  document.querySelectorAll('.factory-edit-card').forEach(card => {
+    const idx = parseInt(card.dataset.idx);
+    factoryContent[idx].title = card.querySelector('.fc-title').value.trim();
+    factoryContent[idx].description = card.querySelector('.fc-desc').value.trim();
+  });
+  try {
+    await api('PUT', '/api/data?file=data/factory-content.json', factoryContent);
+    toast('✅ 工厂文案已保存', 'ok');
+  } catch(e) {
+    toast('保存失败: ' + e.message, 'err');
+  }
 }
 
 async function openSiteImagePicker(targetPath, displayName, folder) {
@@ -1096,6 +1176,56 @@ async function uploadToSiteFolder(folder) {
   await uploadToFolder(folder);
   renderPage();
   toast('✅ 上传完成 — 刷新后可在图片选择器中看到新图片','ok');
+}
+
+// ══════════ VIDEO ══════════
+async function renderVideo() {
+  let info = { exists: false };
+  try { info = await api('GET', '/api/video'); } catch(e) {}
+
+  const vpath = 'videos/factory-tour.mp4';
+
+  let html = `<h2 style="margin-bottom:8px">🎬 视频管理</h2>
+    <p style="color:var(--muted);font-size:0.82rem;margin-bottom:20px">管理工厂页（factory.html）顶部的视频。上传后会自动压缩到 25MB 以内（1080p / 30fps），并生成封面图。</p>`;
+
+  html += `<div style="background:var(--card);border-radius:10px;padding:16px;margin-bottom:14px;border:1px solid var(--border)">
+    <h3 style="margin-bottom:8px">当前视频</h3>`;
+  if (info.exists) {
+    html += `<p style="color:var(--muted);font-size:0.85rem">路径: ${vpath} · ${info.sizeMb} MB</p>`;
+  } else {
+    html += `<p style="color:var(--muted);font-size:0.85rem">尚未上传视频</p>`;
+  }
+  html += `</div>`;
+
+  html += `<div class="toolbar">
+    <button class="btn btn-accent btn-sm" onclick="uploadVideo()">📤 上传/替换视频</button>
+    <button class="btn btn-outline btn-sm" onclick="renderPage()">🔄 刷新</button>
+  </div>`;
+
+  document.getElementById('content').innerHTML = html;
+}
+
+async function uploadVideo() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = 'video/*';
+  input.onchange = async () => {
+    const file = input.files[0];
+    if (!file) return;
+    const fd = new FormData();
+    fd.append('file', file);
+    toast('🎬 正在上传并压缩视频，请稍候（约 1-2 分钟）...', 'ok');
+    try {
+      const r = await fetch(API + '/api/video', { method: 'POST', body: fd });
+      const res = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(res.error || r.statusText);
+      toast('✅ 视频已更新并压缩到 ' + res.sizeMb + ' MB', 'ok');
+      renderPage();
+    } catch(e) {
+      toast('上传失败: ' + e.message, 'err');
+    }
+  };
+  input.click();
 }
 
 // ── Image Compression ──
@@ -1167,6 +1297,10 @@ async function batchCompressFolder(folder) {
 }
 
 // ── Utils ──
+function grNumber(p) {
+  const m = (p.name || '').match(/GR[-\s]*(\d+)/i);
+  return m ? parseInt(m[1], 10) : 0;
+}
 function naturalCompare(a, b) {
   // Extract name from object if passed as product object
   const sa = (typeof a === 'string' ? a : (a.name || '')).toString();

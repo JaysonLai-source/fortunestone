@@ -1,0 +1,32 @@
+[
+  {
+    "image": "images/factory/factory-01.jpg",
+    "title": "Factory Building",
+    "description": "Our manufacturing facility spans over 20,000m² with dedicated zones for production, R&D, QC, and warehousing. ISO 9001 certified management system."
+  },
+  {
+    "image": "images/factory/factory-02.jpg",
+    "title": "Automated Production Lines",
+    "description": "Multiple automated production lines with precision mixing, casting, and curing systems. Daily capacity exceeds 10,000m² of finished panels."
+  },
+  {
+    "image": "images/factory/factory-03.jpg",
+    "title": "Advanced Equipment",
+    "description": "Imported mixing and calendaring equipment ensures consistent material composition and surface quality across every production batch."
+  },
+  {
+    "image": "images/factory/factory-04.jpg",
+    "title": "Quality Control Lab",
+    "description": "In-house testing lab conducts fire resistance, weather aging, adhesion strength, and color consistency tests on every production batch."
+  },
+  {
+    "image": "images/factory/factory-05.jpg",
+    "title": "R&D Center",
+    "description": "Dedicated R&D team continuously develops new textures, colors, and formulations. We can create custom products for your specific market needs."
+  },
+  {
+    "image": "images/factory/factory-06.jpg",
+    "title": "Customer Service",
+    "description": "We support OEM/ODM customization, including private labeling, custom carton packaging, back coating treatment, and exclusive texture development."
+  }
+]

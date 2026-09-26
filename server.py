@@ -13,10 +13,45 @@ import email.parser
 from pathlib import Path
 from io import BytesIO
 import mimetypes
+import subprocess
 
 mimetypes.add_type('image/webp', '.webp')
+mimetypes.add_type('video/mp4', '.mp4')
 
 ROOT = Path(__file__).parent.resolve()
+
+
+def _ffmpeg_exe():
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return None
+
+
+def compress_factory_video(src, dst, poster):
+    exe = _ffmpeg_exe()
+    if not exe:
+        raise RuntimeError('ffmpeg 不可用：请先运行 py -m pip install imageio-ffmpeg')
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        exe, '-y', '-i', str(src),
+        '-vf', 'fps=30,scale=-2:1080',
+        '-c:v', 'libx264', '-preset', 'slow',
+        '-b:v', '2200k', '-maxrate', '2800k', '-bufsize', '5600k',
+        '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+        '-c:a', 'aac', '-b:a', '128k',
+        '-movflags', '+faststart',
+        str(dst),
+    ]
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if r.returncode != 0:
+        raise RuntimeError('ffmpeg 压缩失败: ' + r.stderr[-500:])
+    pcmd = [exe, '-y', '-i', str(dst), '-frames:v', '1', '-q:v', '2', str(poster)]
+    pr = subprocess.run(pcmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if pr.returncode != 0:
+        raise RuntimeError('封面生成失败: ' + pr.stderr[-300:])
+
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -64,6 +99,61 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     pass
         super().send_error(code, message, explain)
 
+    def send_head(self):
+        """Serve files with HTTP Range support (needed for video seeking)."""
+        path = self.translate_path(self.path)
+        if os.path.isdir(path):
+            return super().send_head()
+        ctype = self.guess_type(path)
+        try:
+            f = open(path, 'rb')
+        except OSError:
+            self.send_error(404, "File not found")
+            return None
+        with f:
+            fs = os.fstat(f.fileno())
+            size = fs.st_size
+            rng = self.headers.get('Range')
+            start, end = 0, size - 1
+            partial = False
+            if rng:
+                m = re.match(r'bytes=(\d*)-(\d*)', rng)
+                if m and (m.group(1) or m.group(2)):
+                    partial = True
+                    if m.group(1) == '':
+                        n = int(m.group(2))
+                        start = max(0, size - n)
+                        end = size - 1
+                    else:
+                        start = int(m.group(1))
+                        end = int(m.group(2)) if m.group(2) else size - 1
+                    if start >= size or start > end:
+                        self.send_response(416)
+                        self.send_header('Content-Range', f'bytes */{size}')
+                        self.end_headers()
+                        return None
+                    end = min(end, size - 1)
+            length = end - start + 1
+            if partial:
+                self.send_response(206)
+                self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
+            else:
+                self.send_response(200)
+            self.send_header('Content-Type', ctype)
+            self.send_header('Content-Length', str(length))
+            self.send_header('Accept-Ranges', 'bytes')
+            self.end_headers()
+            if self.command != 'HEAD':
+                f.seek(start)
+                remaining = length
+                while remaining > 0:
+                    chunk = f.read(min(65536, remaining))
+                    if not chunk:
+                        break
+                    self.wfile.write(chunk)
+                    remaining -= len(chunk)
+            return None
+
     def do_POST(self):
         p = urllib.parse.urlparse(self.path)
         if p.path.startswith('/api/'):
@@ -97,6 +187,39 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if not str(target).startswith(str(ROOT)):
             raise ValueError("Path traversal blocked")
         return target
+
+    def _read_upload(self):
+        """Parse multipart/form-data; return (filename, filedata)."""
+        content_type = self.headers.get('Content-Type', '')
+        if 'multipart/form-data' not in content_type:
+            return None, None
+        length = int(self.headers.get('Content-Length', 0))
+        raw = self.rfile.read(length)
+        boundary_match = re.search(r'boundary=(.+)', content_type)
+        if not boundary_match:
+            return None, None
+        boundary = boundary_match.group(1).strip('"')
+        msg = email.parser.BytesParser().parsebytes(
+            b'Content-Type: multipart/form-data; boundary="' + boundary.encode() + b'"\r\n\r\n' + raw
+        )
+        filename = None
+        filedata = None
+        for part in msg.walk():
+            cd = part.get('Content-Disposition', '')
+            if 'filename=' in cd:
+                m = re.search(r'filename="?([^";\r\n]+)"?', cd)
+                if m:
+                    filename = m.group(1)
+                    filedata = part.get_payload(decode=True)
+                    break
+        return filename, filedata
+
+    def _regenerate_products(self):
+        try:
+            import generate_products
+            generate_products.main()
+        except BaseException as e:
+            print(f'[API] regenerate products failed: {e!r}')
 
     # ── GET API ──
     def handle_api_get(self, p):
@@ -153,6 +276,17 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             except json.JSONDecodeError:
                 return self.json(500, {'error': 'Invalid JSON'})
 
+        # Video info: GET /api/video
+        elif path == '/api/video':
+            v = ROOT / 'videos' / 'factory-tour.mp4'
+            if v.is_file():
+                return self.json(200, {
+                    'exists': True,
+                    'path': 'videos/factory-tour.mp4',
+                    'sizeMb': round(v.stat().st_size / 1024 / 1024, 2)
+                })
+            return self.json(200, {'exists': False})
+
         else:
             self.send_error(404)
 
@@ -167,37 +301,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if not folder:
                 return self.json(400, {'error': '?folder= required'})
 
-            content_type = self.headers.get('Content-Type', '')
-            if 'multipart/form-data' not in content_type:
-                return self.json(400, {'error': 'Use multipart/form-data'})
-
-            # Parse multipart form data
-            length = int(self.headers.get('Content-Length', 0))
-            raw = self.rfile.read(length)
-
-            # Extract boundary
-            boundary_match = re.search(r'boundary=(.+)', content_type)
-            if not boundary_match:
-                return self.json(400, {'error': 'No boundary found'})
-            boundary = boundary_match.group(1).strip('"')
-
-            # Parse multipart manually (cgi removed in Python 3.13)
-            # Wrap in proper multipart format for email parser
-            msg = email.parser.BytesParser().parsebytes(
-                b'Content-Type: multipart/form-data; boundary="' + boundary.encode() + b'"\r\n\r\n' + raw
-            )
-
-            filename = None
-            filedata = None
-            for part in msg.walk():
-                cd = part.get('Content-Disposition', '')
-                if 'filename=' in cd:
-                    filename_match = re.search(r'filename="?([^";\r\n]+)"?', cd)
-                    if filename_match:
-                        filename = filename_match.group(1)
-                        filedata = part.get_payload(decode=True)
-                        break
-
+            filename, filedata = self._read_upload()
             if not filename or filedata is None:
                 return self.json(400, {'error': 'No file found in upload'})
 
@@ -223,6 +327,35 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             except ValueError as e:
                 return self.json(403, {'error': str(e)})
 
+        # Upload + compress factory video: POST /api/video
+        elif path == '/api/video':
+            filename, filedata = self._read_upload()
+            if not filename or filedata is None:
+                return self.json(400, {'error': 'No file found in upload'})
+
+            tmp_dir = ROOT / '_upload_tmp'
+            tmp_dir.mkdir(exist_ok=True)
+            suffix = Path(filename).suffix.lower() or '.mp4'
+            tmp = tmp_dir / ('incoming' + suffix)
+            tmp.write_bytes(filedata)
+
+            try:
+                dst = ROOT / 'videos' / 'factory-tour.mp4'
+                poster = ROOT / 'videos' / 'factory-tour-poster.jpg'
+                compress_factory_video(tmp, dst, poster)
+                return self.json(200, {
+                    'ok': True,
+                    'path': 'videos/factory-tour.mp4',
+                    'sizeMb': round(dst.stat().st_size / 1024 / 1024, 2)
+                })
+            except Exception as e:
+                return self.json(500, {'error': '视频处理失败: ' + str(e)})
+            finally:
+                try:
+                    tmp.unlink(missing_ok=True)
+                except OSError:
+                    pass
+
         else:
             self.send_error(404)
 
@@ -244,6 +377,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 target = self.safe_path(fname)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
+                if fname == 'data/products.json':
+                    self._regenerate_products()
                 return self.json(200, {'ok': True, 'file': fname})
             except ValueError as e:
                 return self.json(403, {'error': str(e)})
@@ -294,4 +429,4 @@ if __name__ == '__main__':
 ║  Press Ctrl+C to stop                   ║
 ╚══════════════════════════════════════════╝
 """)
-    http.server.HTTPServer(('0.0.0.0', PORT), Handler).serve_forever()
+    http.server.ThreadingHTTPServer(('0.0.0.0', PORT), Handler).serve_forever()

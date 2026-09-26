@@ -94,7 +94,7 @@
     <div class="filter-tabs">
       <button class="filter-tab active" data-filter="all">All Series</button>
       <button class="filter-tab" data-filter="star">Bestseller (12)</button>
-      <button class="filter-tab" data-filter="gallery">Travertine Gallery (30)</button>
+      <button class="filter-tab" data-filter="travertine">Travertine (32)</button>
       <button class="filter-tab" data-filter="texture">Texture Collection (30)</button>
     </div>
 
@@ -110,7 +110,7 @@
     </div>
 
     <!-- All Products -->
-    <h3 style="font-size:1.2rem;margin-bottom:20px">All 90 Products</h3>
+    <h3 style="font-size:1.2rem;margin-bottom:20px" id="products-heading">All 90 Products</h3>
     <div class="product-grid" id="all-products">
       <div style="padding:40px;color:#9CA3AF;text-align:center;grid-column:1/-1">Loading products...</div>
     </div>
@@ -207,6 +207,15 @@ document.addEventListener('DOMContentLoaded', () => {
       // All products
       document.getElementById('all-products').innerHTML = products.map(renderProductCard).join('');
 
+      // Products heading text per filter (Bestseller count = featured, others by category)
+      const heading = document.getElementById('products-heading');
+      const headingText = {
+        all: `All ${products.length} Products`,
+        star: hot.length > 0 ? `Bestseller (${hot.length})` : 'Bestseller',
+        travertine: `Travertine (${products.filter(p => p.category === 'travertine').length})`,
+        texture: `Texture Collection (${products.filter(p => p.category === 'texture').length})`
+      };
+
       // Filter tabs
       document.querySelectorAll('.filter-tab').forEach(tab => {
         tab.addEventListener('click', () => {
@@ -222,6 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
             card.style.display = show ? '' : 'none';
           });
           document.getElementById('hot-section').style.display = filter === 'all' ? '' : 'none';
+          if (heading) heading.textContent = headingText[filter] || headingText.all;
         });
       });
     })

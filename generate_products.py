@@ -100,6 +100,38 @@ def related_cards(p, products):
     return "".join(cards)
 
 
+LIGHTBOX = """<div class="lightbox" id="lightbox" style="display:none">
+  <span class="lightbox-close">&times;</span>
+  <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+<script>
+(() => {
+  const lightbox = document.getElementById('lightbox');
+  const wrap = document.querySelector('.detail-main-img');
+  if (!lightbox || !wrap) return;
+  const img = wrap.querySelector('img');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCaption = document.getElementById('lightbox-caption');
+  wrap.addEventListener('click', () => {
+    lbImg.src = img.src;
+    lbCaption.textContent = img.alt || '';
+    lightbox.style.display = 'flex';
+  });
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox || e.target.classList.contains('lightbox-close')) {
+      lightbox.style.display = 'none';
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+      lightbox.style.display = 'none';
+    }
+  });
+})();
+</script>"""
+
+
 def page_html(p, products):
     slug = slugify(p["name"])
     url = f"{BASE}/product/{slug}.html"
@@ -224,6 +256,7 @@ def page_html(p, products):
 </div>
 
 <script src="../js/main.js?v=3" defer></script>
+{LIGHTBOX}
 </body>
 </html>
 """

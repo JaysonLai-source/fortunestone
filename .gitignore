@@ -3,6 +3,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Server temp upload dir
+_upload_tmp/
+
 # wrangler files
 .wrangler
 .dev.vars*

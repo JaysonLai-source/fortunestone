@@ -16,6 +16,10 @@
 /images/*
   Cache-Control: public, max-age=604800
 
+# Videos — cache 1 hour, revalidate (replaceable via admin)
+/videos/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
 # Security headers
 /*
   X-Frame-Options: SAMEORIGIN

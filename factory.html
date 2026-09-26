@@ -88,6 +88,18 @@
   </div>
 </section>
 
+<div class="section" style="padding-top:24px;padding-bottom:0">
+  <div class="container">
+    <div style="max-width:960px;margin:0 auto">
+      <span class="section-label">Factory Tour Video</span>
+      <video controls preload="metadata" playsinline poster="videos/factory-tour-poster.jpg" style="width:100%;border-radius:12px;background:#000;box-shadow:0 10px 40px rgba(0,0,0,0.12);display:block;margin-top:12px">
+        <source src="videos/factory-tour.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</div>
+
 <div class="section" style="padding-top:20px">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / <span>Factory</span></div>
@@ -97,38 +109,7 @@
     </div>
 
     <!-- 6-card factory grid -->
-    <div class="factory-grid">
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-01.jpg" alt="Factory Building" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>Factory Building</h3>
-        <p>Our manufacturing facility spans over 20,000m² with dedicated zones for production, R&D, QC, and warehousing. ISO 9001 certified management system.</p>
-      </div>
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-02.jpg" alt="Production Line" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>Automated Production Lines</h3>
-        <p>Multiple automated production lines with precision mixing, casting, and curing systems. Daily capacity exceeds 10,000m² of finished panels.</p>
-      </div>
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-03.jpg" alt="Advanced Equipment" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>Advanced Equipment</h3>
-        <p>Imported mixing and calendaring equipment ensures consistent material composition and surface quality across every production batch.</p>
-      </div>
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-04.jpg" alt="Quality Control Lab" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>Quality Control Lab</h3>
-        <p>In-house testing lab conducts fire resistance, weather aging, adhesion strength, and color consistency tests on every production batch.</p>
-      </div>
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-05.jpg" alt="R&D Center" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>R&D Center</h3>
-        <p>Dedicated R&D team continuously develops new textures, colors, and formulations. We can create custom products for your specific market needs.</p>
-      </div>
-      <div class="factory-card">
-        <div class="factory-img"><img src="images/factory/factory-06.jpg" alt="Our Team" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
-        <h3>Our Team</h3>
-        <p>200+ skilled professionals including chemical engineers, production specialists, QC inspectors, and international sales — all dedicated to your project success.</p>
-      </div>
-    </div>
+    <div class="factory-grid" id="factory-grid"></div>
 
     <!-- Customer visits CTA -->
     <div class="factory-visit-cta">
@@ -179,5 +160,21 @@
 </div>
 
 <script src="js/main.js?v=3" defer></script>
+<script>
+function escHtml(s){if(!s)return'';const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+fetch('data/factory-content.json')
+  .then(r => r.json())
+  .then(cards => {
+    const grid = document.getElementById('factory-grid');
+    if (!grid) return;
+    grid.innerHTML = cards.map(c => `
+      <div class="factory-card">
+        <div class="factory-img"><img src="${c.image}" alt="${escHtml(c.title)}" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+        <h3>${escHtml(c.title)}</h3>
+        <p>${escHtml(c.description)}</p>
+      </div>`).join('');
+  })
+  .catch(() => {});
+</script>
 </body>
 </html>

@@ -23,7 +23,7 @@
 
 ## Key Products
 - 12 featured "Bestseller" (HOT) textures
-- Travertine Gallery (30 textures)
+- Travertine (32 textures)
 - Texture Collection (30 textures)
 - Standard size: 1200×600mm, thickness 2-4mm, weight 3-5 kg/m²
 - Material: inorganic clay + natural stone powder + polymer binders
