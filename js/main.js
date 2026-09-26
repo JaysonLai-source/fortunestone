@@ -121,4 +121,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   })();
 
+  // ── Split Text Reveal ──────────────────────────────
+  (function() {
+    const els = document.querySelectorAll('.split-text');
+    if (!els.length) return;
+    els.forEach(function(el) {
+      const text = el.textContent;
+      el.setAttribute('aria-label', text);
+      el.textContent = '';
+      const delay = el.dataset.splitDelay ? parseFloat(el.dataset.splitDelay) : 0.025;
+      [...text].forEach(function(ch, i) {
+        const span = document.createElement('span');
+        span.className = 'char';
+        span.textContent = ch === ' ' ? ' ' : ch;
+        span.style.transitionDelay = (i * delay).toFixed(3) + 's';
+        el.appendChild(span);
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      els.forEach(function(el) { io.observe(el); });
+    } else {
+      els.forEach(function(el) { el.classList.add('in-view'); });
+    }
+  })();
+
 });

@@ -152,6 +152,18 @@ h4{font-size:1.1rem;font-weight:600}
   width:100%;height:auto;display:block;
 }
 
+/* ── Split Text Reveal ────────────────────────────── */
+.split-text .char{
+  display:inline-block;
+  opacity:0;
+  transform:translateY(0.6em);
+  transition:opacity 0.5s cubic-bezier(0.22,1,0.36,1),transform 0.5s cubic-bezier(0.22,1,0.36,1);
+}
+.split-text.in-view .char{
+  opacity:1;
+  transform:translateY(0);
+}
+
 /* ── Advantage Cards ──────────────────────────────── */
 .advantages-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;

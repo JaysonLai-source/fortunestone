@@ -234,7 +234,7 @@ def page_html(p, products):
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="../css/style.css?v=8">
 
 <meta property="og:title" content="{esc(p['name'])} | Flexible Stone Wall Panel – Fortune Stone">
 <meta property="og:description" content="{esc(p.get('description', ''))}">
@@ -333,7 +333,7 @@ def page_html(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
 
-<script src="../js/main.js?v=5" defer></script>
+<script src="../js/main.js?v=6" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -369,7 +369,7 @@ def page_html_zh(p, products):
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=7">
+<link rel="stylesheet" href="../../css/style.css?v=8">
 
 <meta property="og:title" content="{esc(name)} | 软瓷墙板 – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
@@ -469,7 +469,7 @@ def page_html_zh(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">开始聊天 &rarr;</a>
 </div>
 
-<script src="../../js/main.js?v=5" defer></script>
+<script src="../../js/main.js?v=6" defer></script>
 {LIGHTBOX}
 </body>
 </html>
