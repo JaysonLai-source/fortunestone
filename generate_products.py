@@ -288,6 +288,10 @@ def sitemap_xml(products):
         ("ru/products.html", "ru/products.html", "weekly", "0.8"),
         ("ru/factory.html", "ru/factory.html", "monthly", "0.7"),
         ("ru/contact.html", "ru/contact.html", "monthly", "0.6"),
+        ("zh/index.html", "zh/index.html", "weekly", "0.9"),
+        ("zh/products.html", "zh/products.html", "weekly", "0.8"),
+        ("zh/factory.html", "zh/factory.html", "monthly", "0.7"),
+        ("zh/contact.html", "zh/contact.html", "monthly", "0.6"),
     ]
     urls = []
     for file, path, freq, prio in static:

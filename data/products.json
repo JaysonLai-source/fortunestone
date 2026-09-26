@@ -16,7 +16,10 @@
     "image": "images/products/1.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-01. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 水泥灰深MC01",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-01。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-02",
@@ -35,7 +38,10 @@
     "image": "images/products/2.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-02. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 水泥灰深MC02",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-02。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-03",
@@ -54,7 +60,10 @@
     "image": "images/products/3.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-03. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 水泥灰深MC03",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-03。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-04",
@@ -73,7 +82,10 @@
     "image": "images/products/4.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-04. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 水泥灰深MC04",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-04。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-05",
@@ -92,7 +104,10 @@
     "image": "images/products/5.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-05. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура личи"
+    "categoryLabelRu": "Текстура личи",
+    "nameZh": "荔枝面 FZ-02GZMB",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-05。轻质、耐用、易安装。",
+    "categoryLabelZh": "荔枝面"
   },
   {
     "id": "product-06",
@@ -111,7 +126,10 @@
     "image": "images/products/6.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-06. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура личи"
+    "categoryLabelRu": "Текстура личи",
+    "nameZh": "荔枝面 FZ-02",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-06。轻质、耐用、易安装。",
+    "categoryLabelZh": "荔枝面"
   },
   {
     "id": "product-07",
@@ -130,7 +148,10 @@
     "image": "images/products/7.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-07. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура личи"
+    "categoryLabelRu": "Текстура личи",
+    "nameZh": "荔枝面 黄金麻TR-112",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-07。轻质、耐用、易安装。",
+    "categoryLabelZh": "荔枝面"
   },
   {
     "id": "product-08",
@@ -149,7 +170,10 @@
     "image": "images/products/8.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-08. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура личи"
+    "categoryLabelRu": "Текстура личи",
+    "nameZh": "荔枝面 芝麻灰TR-122",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-08。轻质、耐用、易安装。",
+    "categoryLabelZh": "荔枝面"
   },
   {
     "id": "product-09",
@@ -168,7 +192,10 @@
     "image": "images/products/9.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-09. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "板岩白色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-09。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-10",
@@ -187,7 +214,10 @@
     "image": "images/products/10.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-10. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "英安岩 白色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-10。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-11",
@@ -206,7 +236,10 @@
     "image": "images/products/11.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-11. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 白色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-11。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-12",
@@ -225,7 +258,10 @@
     "image": "images/products/12.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-12. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "洞石 白色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-12。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-13",
@@ -244,7 +280,10 @@
     "image": "images/products/13.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-13. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура личи"
+    "categoryLabelRu": "Текстура личи",
+    "nameZh": "荔枝面 白色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-13。轻质、耐用、易安装。",
+    "categoryLabelZh": "荔枝面"
   },
   {
     "id": "product-14",
@@ -263,7 +302,10 @@
     "image": "images/products/14.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-14. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура известняка"
+    "categoryLabelRu": "Текстура известняка",
+    "nameZh": "莱姆石 金箔TX34",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-14。轻质、耐用、易安装。",
+    "categoryLabelZh": "莱姆石纹理"
   },
   {
     "id": "product-15",
@@ -282,7 +324,10 @@
     "image": "images/products/15.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-15. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "洞石 TR-04",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-15。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-16",
@@ -301,7 +346,10 @@
     "image": "images/products/16.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-16. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "洞石 TR-09",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-16。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-17",
@@ -320,7 +368,10 @@
     "image": "images/products/17.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-17. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "洞石 TR-14",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-17。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-18",
@@ -339,7 +390,10 @@
     "image": "images/products/18.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-18. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "洞石 TR-26",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-18。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-19",
@@ -358,7 +412,10 @@
     "image": "images/products/19.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-19. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "板岩 溪砂灰TR-55",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-19。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-20",
@@ -377,7 +434,10 @@
     "image": "images/products/20.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-20. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "板岩 溪砂白TR-54",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-20。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-21",
@@ -396,7 +456,10 @@
     "image": "images/products/21.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-21. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "板岩 斑澜TR-64",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-21。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-22",
@@ -415,7 +478,10 @@
     "image": "images/products/22.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-22. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура сланца"
+    "categoryLabelRu": "Текстура сланца",
+    "nameZh": "板岩 黄锈石TR-68",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-22。轻质、耐用、易安装。",
+    "categoryLabelZh": "板岩纹理"
   },
   {
     "id": "product-23",
@@ -434,7 +500,10 @@
     "image": "images/products/23.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-23. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "松木纹 MR-01",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-23。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-24",
@@ -453,7 +522,10 @@
     "image": "images/products/24.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-24. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "松木纹 MR-05",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-24。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-25",
@@ -472,7 +544,10 @@
     "image": "images/products/25.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-25. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "松木纹 MR-06",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-25。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-26",
@@ -491,7 +566,10 @@
     "image": "images/products/26.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-26. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "莱姆石 木纹地板专用MR-121",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-26。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-27",
@@ -510,7 +588,10 @@
     "image": "images/products/27.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-27. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Кирпичный узор"
+    "categoryLabelRu": "Кирпичный узор",
+    "nameZh": "小红砖02深红",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-27。轻质、耐用、易安装。",
+    "categoryLabelZh": "砖纹"
   },
   {
     "id": "product-28",
@@ -529,7 +610,10 @@
     "image": "images/products/28.webp",
     "featured": true,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-28. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Кирпичный узор"
+    "categoryLabelRu": "Кирпичный узор",
+    "nameZh": "小红砖01浅红",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-28。轻质、耐用、易安装。",
+    "categoryLabelZh": "砖纹"
   },
   {
     "id": "product-29",
@@ -548,7 +632,10 @@
     "image": "images/products/29.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-29. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Кирпичный узор"
+    "categoryLabelRu": "Кирпичный узор",
+    "nameZh": "小青砖04混色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-29。轻质、耐用、易安装。",
+    "categoryLabelZh": "砖纹"
   },
   {
     "id": "product-30",
@@ -567,7 +654,10 @@
     "image": "images/products/30.webp",
     "featured": false,
     "descriptionRu": "Серия бестселлеров — гибкая каменная стеновая панель GR-30. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Кирпичный узор"
+    "categoryLabelRu": "Кирпичный узор",
+    "nameZh": "小青砖03纯色",
+    "descriptionZh": "热销系列 — 软瓷墙板 GR-30。轻质、耐用、易安装。",
+    "categoryLabelZh": "砖纹"
   },
   {
     "id": "product-31",
@@ -586,7 +676,10 @@
     "image": "images/products/31.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-31. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-144侘寂白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-31。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-32",
@@ -605,7 +698,10 @@
     "image": "images/products/32.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-32. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "A-01 云白罗马洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-32。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-33",
@@ -624,7 +720,10 @@
     "image": "images/products/33.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-33. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "DTP02-2云烟白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-33。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-34",
@@ -643,7 +742,10 @@
     "image": "images/products/34.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-34. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "DTP02-1侘米灰",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-34。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-35",
@@ -662,7 +764,10 @@
     "image": "images/products/35.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-35. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-52画线-罗马浅灰洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-35。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-36",
@@ -681,7 +786,10 @@
     "image": "images/products/36.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-36. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-12云山白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-36。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-37",
@@ -700,7 +808,10 @@
     "image": "images/products/37.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-37. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-25画线-米兰奶油白洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-37。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-38",
@@ -719,7 +830,10 @@
     "image": "images/products/38.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-38. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-20渐变-线罗马黄",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-38。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-39",
@@ -738,7 +852,10 @@
     "image": "images/products/39.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-39. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-02线画-罗马白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-39。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-40",
@@ -757,7 +874,10 @@
     "image": "images/products/40.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-40. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-18渐变-瑰白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-40。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-41",
@@ -776,7 +896,10 @@
     "image": "images/products/41.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-41. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-19 渐变-云山黄",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-41。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-42",
@@ -795,7 +918,10 @@
     "image": "images/products/42.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-42. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-16渐变-侘寂白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-42。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-43",
@@ -814,7 +940,10 @@
     "image": "images/products/43.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-43. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-11米兰白洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-43。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-44",
@@ -833,7 +962,10 @@
     "image": "images/products/44.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-44. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-39画线-侘寂米黄洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-44。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-45",
@@ -852,7 +984,10 @@
     "image": "images/products/45.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-45. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-28画线-冰川灰洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-45。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-46",
@@ -871,7 +1006,10 @@
     "image": "images/products/46.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-46. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-33画线-罗马米白洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-46。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-47",
@@ -890,7 +1028,10 @@
     "image": "images/products/47.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-47. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-37画线-米兰黄洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-47。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-48",
@@ -909,7 +1050,10 @@
     "image": "images/products/48.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-48. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-03线画-深罗马白",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-48。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-49",
@@ -928,7 +1072,10 @@
     "image": "images/products/49.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-49. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-49画线-米兰古洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-49。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-50",
@@ -947,7 +1094,10 @@
     "image": "images/products/50.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-50. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-34画线-罗马云黄洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-50。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-51",
@@ -966,7 +1116,10 @@
     "image": "images/products/51.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-51. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-30画线-罗马米黄洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-51。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-52",
@@ -985,7 +1138,10 @@
     "image": "images/products/52.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-52. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-203古象牙",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-52。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-53",
@@ -1004,7 +1160,10 @@
     "image": "images/products/53.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-53. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-164海浪石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-53。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-54",
@@ -1023,7 +1182,10 @@
     "image": "images/products/54.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-54. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-33-1画线-罗马米白洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-54。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-55",
@@ -1042,7 +1204,10 @@
     "image": "images/products/55.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-55. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-21渐变-深罗马黄",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-55。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-56",
@@ -1061,7 +1226,10 @@
     "image": "images/products/56.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-56. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-06线画黄",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-56。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-57",
@@ -1080,7 +1248,10 @@
     "image": "images/products/57.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-57. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-141 线画-罗马黄",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-57。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-58",
@@ -1099,7 +1270,10 @@
     "image": "images/products/58.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-58. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-13 米兰云瑰洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-58。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-59",
@@ -1118,7 +1292,10 @@
     "image": "images/products/59.webp",
     "featured": true,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-59. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-29 画线-红洞石",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-59。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-60",
@@ -1137,7 +1314,10 @@
     "image": "images/products/60.webp",
     "featured": false,
     "descriptionRu": "Текстура травертина — гибкая каменная стеновая панель GR-60. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура травертина"
+    "categoryLabelRu": "Текстура травертина",
+    "nameZh": "TR-08 线画灰",
+    "descriptionZh": "洞石纹理 — 软瓷墙板 GR-60。轻质、耐用、易安装。",
+    "categoryLabelZh": "洞石纹理"
   },
   {
     "id": "product-61",
@@ -1156,7 +1336,10 @@
     "image": "images/products/61.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-61. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "砂岩水泥灰02",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-61。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-62",
@@ -1175,7 +1358,10 @@
     "image": "images/products/62.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-62. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "木浇板水泥灰02",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-62。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-63",
@@ -1194,7 +1380,10 @@
     "image": "images/products/63.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-63. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "火山岩 水泥灰02",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-63。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-64",
@@ -1213,7 +1402,10 @@
     "image": "images/products/64.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-64. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "凹槽马赛克 水泥灰02",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-64。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-65",
@@ -1232,7 +1424,10 @@
     "image": "images/products/65.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-65. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "脉络石 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-65。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-66",
@@ -1251,7 +1446,10 @@
     "image": "images/products/66.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-66. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "阡陌石 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-66。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-67",
@@ -1270,7 +1468,10 @@
     "image": "images/products/67.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-67. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "堆砌石拼接 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-67。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-68",
@@ -1289,7 +1490,10 @@
     "image": "images/products/68.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-68. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "洞石马赛克 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-68。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-69",
@@ -1308,7 +1512,10 @@
     "image": "images/products/69.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-69. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "布纹石 浅米黄色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-69。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-70",
@@ -1327,7 +1534,10 @@
     "image": "images/products/70.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-70. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "粗纹线石 黄金麻",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-70。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-71",
@@ -1346,7 +1556,10 @@
     "image": "images/products/71.webp",
     "featured": true,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-71. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "星月石 鎏金",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-71。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-72",
@@ -1365,7 +1578,10 @@
     "image": "images/products/72.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-72. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "波浪板 水泥灰02",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-72。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-73",
@@ -1384,7 +1600,10 @@
     "image": "images/products/73.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-73. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "榉木纹 原木色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-73。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-74",
@@ -1403,7 +1622,10 @@
     "image": "images/products/74.webp",
     "featured": true,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-74. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "鞭炮纹 砖红色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-74。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-75",
@@ -1422,7 +1644,10 @@
     "image": "images/products/75.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-75. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "发泡铝 银色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-75。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-76",
@@ -1441,7 +1666,10 @@
     "image": "images/products/76.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-76. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения"
+    "categoryLabelRu": "Текстура льняного плетения",
+    "nameZh": "细麻编 浅米黄",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-76。轻质、耐用、易安装。",
+    "categoryLabelZh": "麻编纹理"
   },
   {
     "id": "product-77",
@@ -1460,7 +1688,10 @@
     "image": "images/products/77.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-77. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "条石拼接 浅灰色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-77。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-78",
@@ -1479,7 +1710,10 @@
     "image": "images/products/78.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-78. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "砂岩拼接 浅灰色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-78。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-79",
@@ -1498,7 +1732,10 @@
     "image": "images/products/79.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-79. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "脊线石 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-79。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-80",
@@ -1517,7 +1754,10 @@
     "image": "images/products/80.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-80. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "页岩 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-80。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-81",
@@ -1536,7 +1776,10 @@
     "image": "images/products/81.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-81. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения"
+    "categoryLabelRu": "Текстура льняного плетения",
+    "nameZh": "粗麻编 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-81。轻质、耐用、易安装。",
+    "categoryLabelZh": "麻编纹理"
   },
   {
     "id": "product-82",
@@ -1555,7 +1798,10 @@
     "image": "images/products/82.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-82. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения"
+    "categoryLabelRu": "Текстура льняного плетения",
+    "nameZh": "粗麻编 浅米黄",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-82。轻质、耐用、易安装。",
+    "categoryLabelZh": "麻编纹理"
   },
   {
     "id": "product-83",
@@ -1574,7 +1820,10 @@
     "image": "images/products/83.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-83. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения"
+    "categoryLabelRu": "Текстура льняного плетения",
+    "nameZh": "粗麻编 浅灰色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-83。轻质、耐用、易安装。",
+    "categoryLabelZh": "麻编纹理"
   },
   {
     "id": "product-84",
@@ -1593,7 +1842,10 @@
     "image": "images/products/84.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-84. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "新线石 浅米黄",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-84。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-85",
@@ -1612,7 +1864,10 @@
     "image": "images/products/85.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-85. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "水泥浇筑板 中灰色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-85。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-86",
@@ -1631,7 +1886,10 @@
     "image": "images/products/86.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-86. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "洞石拼接 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-86。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-87",
@@ -1650,7 +1908,10 @@
     "image": "images/products/87.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-87. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "粗夯土板 砖红色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-87。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-88",
@@ -1669,7 +1930,10 @@
     "image": "images/products/88.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-88. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "炭烧木 黑色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-88。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   },
   {
     "id": "product-89",
@@ -1688,7 +1952,10 @@
     "image": "images/products/89.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-89. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Коллекция текстур"
+    "categoryLabelRu": "Коллекция текстур",
+    "nameZh": "毛面花岗岩 白色",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-89。轻质、耐用、易安装。",
+    "categoryLabelZh": "纹理合集系列"
   },
   {
     "id": "product-90",
@@ -1707,6 +1974,9 @@
     "image": "images/products/90.webp",
     "featured": true,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-90. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева"
+    "categoryLabelRu": "Текстура дерева",
+    "nameZh": "松木纹 TR-121",
+    "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-90。轻质、耐用、易安装。",
+    "categoryLabelZh": "木纹"
   }
 ]
