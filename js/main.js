@@ -141,10 +141,10 @@ document.addEventListener('DOMContentLoaded', () => {
       units.forEach(function(u, i) {
         const span = document.createElement('span');
         span.className = 'char';
-        span.textContent = u;
+        span.textContent = (byWord || u !== ' ') ? u : '\u00a0';
         span.style.transitionDelay = (i * delay).toFixed(3) + 's';
         el.appendChild(span);
-        if (byWord) el.appendChild(document.createTextNode(' '));
+        if (byWord) el.appendChild(document.createTextNode('\u00a0'));
       });
     });
     if ('IntersectionObserver' in window) {
