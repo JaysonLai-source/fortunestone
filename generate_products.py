@@ -333,7 +333,7 @@ def page_html(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
 
-<script src="../js/main.js?v=7" defer></script>
+<script src="../js/main.js?v=8" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -469,7 +469,7 @@ def page_html_zh(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">开始聊天 &rarr;</a>
 </div>
 
-<script src="../../js/main.js?v=7" defer></script>
+<script src="../../js/main.js?v=8" defer></script>
 {LIGHTBOX}
 </body>
 </html>

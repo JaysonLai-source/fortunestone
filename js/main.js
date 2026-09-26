@@ -121,12 +121,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   })();
 
-  // ── Split Text Reveal (homepage, except image captions) ──
+  // ── Split Text Reveal (all pages, except image captions) ──
   (function() {
-    const p = location.pathname;
-    const isHome = p === '/' || p === '/index.html' || p === '/zh/index.html' || p === '/ru/index.html' || p === '/zh/' || p === '/ru/';
-    if (!isHome) return;
-    const skip = '.product-card, .project-card, .app-card, .site-footer, .site-header, .float-wa-popup';
+    const skip = '.product-card, .project-card, .app-card, .blog-card, .cert-card, .factory-card, .site-footer, .site-header, .float-wa-popup, .faq-item';
     const els = [];
     document.querySelectorAll('h1, h2, h3, .section-label, .section-subtitle, p').forEach(function(el) {
       if (el.closest(skip)) return;
