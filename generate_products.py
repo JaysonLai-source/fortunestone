@@ -395,12 +395,12 @@ def page_html_zh(p, products):
       <ul class="nav-links">
         <li><a href="../index.html">首页</a></li>
         <li><a href="../products.html" class="active">产品</a></li>
-        <li><a href="../../certificates.html">证书</a></li>
-        <li><a href="../../applications.html">应用场景</a></li>
-        <li><a href="../../projects.html">项目案例</a></li>
+        <li><a href="../certificates.html">证书</a></li>
+        <li><a href="../applications.html">应用场景</a></li>
+        <li><a href="../projects.html">项目案例</a></li>
         <li><a href="../factory.html">工厂</a></li>
-        <li><a href="../../news.html">新闻</a></li>
-        <li><a href="../../faq.html">常见问题</a></li>
+        <li><a href="../news.html">新闻</a></li>
+        <li><a href="../faq.html">常见问题</a></li>
         <li><a href="../contact.html">联系我们</a></li>
         <li><a href="../../product/{slug}.html" class="lang-switch">EN</a></li>
       </ul>
@@ -497,11 +497,21 @@ def sitemap_xml(products):
         ("contact.html", "contact.html", "monthly", "0.6"),
         ("ru/index.html", "ru/index.html", "weekly", "0.9"),
         ("ru/products.html", "ru/products.html", "weekly", "0.8"),
+        ("ru/certificates.html", "ru/certificates.html", "monthly", "0.7"),
+        ("ru/applications.html", "ru/applications.html", "monthly", "0.7"),
+        ("ru/projects.html", "ru/projects.html", "monthly", "0.7"),
         ("ru/factory.html", "ru/factory.html", "monthly", "0.7"),
+        ("ru/news.html", "ru/news.html", "weekly", "0.6"),
+        ("ru/faq.html", "ru/faq.html", "monthly", "0.6"),
         ("ru/contact.html", "ru/contact.html", "monthly", "0.6"),
         ("zh/index.html", "zh/index.html", "weekly", "0.9"),
         ("zh/products.html", "zh/products.html", "weekly", "0.8"),
+        ("zh/certificates.html", "zh/certificates.html", "monthly", "0.7"),
+        ("zh/applications.html", "zh/applications.html", "monthly", "0.7"),
+        ("zh/projects.html", "zh/projects.html", "monthly", "0.7"),
         ("zh/factory.html", "zh/factory.html", "monthly", "0.7"),
+        ("zh/news.html", "zh/news.html", "weekly", "0.6"),
+        ("zh/faq.html", "zh/faq.html", "monthly", "0.6"),
         ("zh/contact.html", "zh/contact.html", "monthly", "0.6"),
     ]
     urls = []
