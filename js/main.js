@@ -67,4 +67,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // ── Language Switcher (single dropdown) ────────────
+  const navLinks = document.querySelector('.nav-links');
+  if (navLinks) {
+    let path = location.pathname;
+    let cur = 'en';
+    let base = path;
+    if (path.startsWith('/ru/')) { cur = 'ru'; base = path.slice(3); }
+    else if (path.startsWith('/zh/')) { cur = 'zh'; base = path.slice(3); }
+    if (base === '' || base === '/') base = '/index.html';
+    const enUrl = base;
+    const ruUrl = '/ru' + base;
+    const zhUrl = '/zh' + base;
+    const langs = [
+      { code: 'EN', url: enUrl, active: cur === 'en' },
+      { code: 'RU', url: ruUrl, active: cur === 'ru' },
+      { code: '中文', url: zhUrl, active: cur === 'zh' }
+    ];
+    const li = document.createElement('li');
+    li.className = 'lang-switch-wrap';
+    li.innerHTML = '<button class="lang-btn" type="button" aria-label="切换语言">🌐 <span>' +
+      (cur === 'en' ? 'EN' : cur === 'ru' ? 'RU' : '中文') + '</span></button>' +
+      '<ul class="lang-dropdown">' +
+      langs.map(l => '<li><a href="' + l.url + '"' + (l.active ? ' class="active"' : '') + '>' + l.code + '</a></li>').join('') +
+      '</ul>';
+    navLinks.appendChild(li);
+    li.querySelector('.lang-btn').addEventListener('click', function(e) {
+      e.stopPropagation();
+      li.classList.toggle('open');
+    });
+    document.addEventListener('click', function() { li.classList.remove('open'); });
+  }
+
 });

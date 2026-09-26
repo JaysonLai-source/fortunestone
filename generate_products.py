@@ -320,7 +320,7 @@ def page_html(p, products):
       <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
       <div class="footer-col"><h4>Quick Links</h4><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
       <div class="footer-col"><h4>Resources</h4><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
-      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p><p style="margin-top:4px"><a href="https://gdfortunestone.en.alibaba.com/?spm=a2700.shop_cp.88.10.67014dd997QH3b" target="_blank" rel="noopener" style="color:inherit">Alibaba International Store &rarr;</a></p></div>
+      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
   </div>
@@ -402,7 +402,7 @@ def page_html_zh(p, products):
         <li><a href="../news.html">新闻</a></li>
         <li><a href="../faq.html">常见问题</a></li>
         <li><a href="../contact.html">联系我们</a></li>
-        <li><a href="../../product/{slug}.html" class="lang-switch">EN</a></li>
+
       </ul>
       <button class="mobile-toggle" aria-label="菜单"><span></span><span></span><span></span></button>
     </nav>
@@ -456,7 +456,7 @@ def page_html_zh(p, products):
       <div class="footer-col"><h4>广东鑫润石新材料有限公司</h4><p>专业软瓷制造商和建筑饰面解决方案供应商。</p></div>
       <div class="footer-col"><h4>快速链接</h4><a href="../products.html">产品</a><a href="../../applications.html">应用场景</a><a href="../../projects.html">项目案例</a><a href="../factory.html">工厂参观</a></div>
       <div class="footer-col"><h4>资源</h4><a href="../../certificates.html">证书</a><a href="../../news.html">新闻</a><a href="../../faq.html">常见问题</a><a href="../contact.html">联系我们</a></div>
-      <div class="footer-col"><h4>联系方式</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 广东省惠州市博罗县罗阳街道黎村村委会小登龙、大巷、新屋及杨沟</p><p style="margin-top:4px"><a href="https://gdfortunestone.en.alibaba.com/?spm=a2700.shop_cp.88.10.67014dd997QH3b" target="_blank" rel="noopener" style="color:inherit">阿里巴巴国际站 &rarr;</a></p></div>
+      <div class="footer-col"><h4>联系方式</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 广东省惠州市博罗县罗阳街道黎村村委会小登龙、大巷、新屋及杨沟</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 广东鑫润石新材料有限公司 版权所有</span><span>ISO 9001 &middot; CE &middot; SGS 认证</span></div>
   </div>

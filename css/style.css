@@ -100,8 +100,12 @@ h4{font-size:1.1rem;font-weight:600}
   background:#F58220;transition:width 0.2s;
 }
 .nav-links a:hover::after,.nav-links a.active::after{width:100%}
-.nav-links .lang-switch{font-weight:700;color:#00A0E9;border:1px solid #00A0E9;border-radius:6px;padding:3px 10px;line-height:1}
-.nav-links .lang-switch::after{display:none}
+.nav-links .lang-switch-wrap{position:relative}
+.lang-btn{background:none;border:1px solid #00A0E9;border-radius:6px;color:#00A0E9;font-weight:700;padding:4px 10px;cursor:pointer;font-size:0.85rem;line-height:1.2;font-family:inherit;display:inline-flex;align-items:center;gap:4px}
+.lang-dropdown{display:none;position:absolute;top:calc(100% + 8px);right:0;background:#FFF;border:1px solid #E5E7EB;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.12);list-style:none;margin:0;padding:6px 0;min-width:100px;z-index:200}
+.lang-switch-wrap.open .lang-dropdown{display:block}
+.lang-dropdown a{display:block;padding:8px 16px;color:#4A5568;font-size:0.9rem;text-decoration:none;white-space:nowrap}
+.lang-dropdown a:hover,.lang-dropdown a.active{background:#F0F7FF;color:#00A0E9}
 .nav-cta{margin-left:8px}
 .mobile-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
 .mobile-toggle span{display:block;width:24px;height:2px;background:#1A1D20;margin:5px 0;transition:0.3s}
