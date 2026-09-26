@@ -53,10 +53,11 @@
 ## Structured Data & Machine-Readable Sources
 - [Product catalog (JSON)](https://www.fortuneflexiblestone.com/data/products.json) — all 90 SKUs with full specs (size, thickness, weight, fire rating, color, finish)
 - [Factory content (JSON)](https://www.fortuneflexiblestone.com/data/factory-content.json)
+- [Factory tour video (MP4)](https://www.fortuneflexiblestone.com/videos/factory-tour.mp4)
 - [Certificates (JSON)](https://www.fortuneflexiblestone.com/data/certs.json)
 - [News (JSON)](https://www.fortuneflexiblestone.com/news/news-list.json)
 - [Sitemap](https://www.fortuneflexiblestone.com/sitemap.xml)
-- Every page embeds Schema.org JSON-LD: Organization, WebSite, Product, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage.
+- Every page embeds Schema.org JSON-LD: Organization, WebSite, Product, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage, VideoObject.
 
 ## Optional
 - [Full site content (markdown)](https://www.fortuneflexiblestone.com/llms-full.txt)
