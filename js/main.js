@@ -121,21 +121,33 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   })();
 
-  // ── Split Text Reveal ──────────────────────────────
+  // ── Split Text Reveal (homepage, except image captions) ──
   (function() {
-    const els = document.querySelectorAll('.split-text');
+    const p = location.pathname;
+    const isHome = p === '/' || p === '/index.html' || p === '/zh/index.html' || p === '/ru/index.html' || p === '/zh/' || p === '/ru/';
+    if (!isHome) return;
+    const skip = '.product-card, .project-card, .app-card, .site-footer, .site-header, .float-wa-popup';
+    const els = [];
+    document.querySelectorAll('h1, h2, h3, .section-label, .section-subtitle, p').forEach(function(el) {
+      if (el.closest(skip)) return;
+      els.push(el);
+    });
     if (!els.length) return;
     els.forEach(function(el) {
       const text = el.textContent;
+      el.classList.add('split-text');
       el.setAttribute('aria-label', text);
       el.textContent = '';
-      const delay = el.dataset.splitDelay ? parseFloat(el.dataset.splitDelay) : 0.025;
-      [...text].forEach(function(ch, i) {
+      const byWord = el.tagName === 'P';
+      const delay = el.dataset.splitDelay ? parseFloat(el.dataset.splitDelay) : (byWord ? 0.06 : 0.025);
+      const units = byWord ? text.split(/\s+/).filter(Boolean) : [...text];
+      units.forEach(function(u, i) {
         const span = document.createElement('span');
         span.className = 'char';
-        span.textContent = ch === ' ' ? ' ' : ch;
+        span.textContent = u;
         span.style.transitionDelay = (i * delay).toFixed(3) + 's';
         el.appendChild(span);
+        if (byWord) el.appendChild(document.createTextNode(' '));
       });
     });
     if ('IntersectionObserver' in window) {
