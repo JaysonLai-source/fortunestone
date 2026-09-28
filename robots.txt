@@ -78,7 +78,25 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
+User-agent: FacebookBot
+Allow: /
+
 User-agent: Amazonbot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: ExaBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: Diffbot
 Allow: /
 
 Sitemap: https://www.fortuneflexiblestone.com/sitemap.xml

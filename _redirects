@@ -10,7 +10,8 @@
 /product/gr-10.html /product/dacite-white-gr10.html 301
 /product/gr-11.html /product/limestone-white-gr11.html 301
 /product/gr-12.html /product/travertine-white-gr12.html 301
-/product/gr-13.html /product/lychee-surface-white-gr13.html 301
+/product/gr-13.html /product/litchi-white-gr13.html 301
+/product/lychee-surface-white-gr13.html /product/litchi-white-gr13.html 301
 /product/gr-14.html /product/limestone-tx34-gr14.html 301
 /product/gr-15.html /product/travertine-tr-04-gr15.html 301
 /product/gr-16.html /product/travertine-tr-09-gr16.html 301
@@ -88,3 +89,6 @@
 /product/gr-88.html /product/charred-wood-gr88.html 301
 /product/gr-89.html /product/rough-faced-granite-gr89.html 301
 /product/gr-90.html /product/pine-wood-texture-tr-121-gr90.html 301
+
+# AI / LLM 发现文件（llms.txt 规范的回退路径）
+/.well-known/llms.txt /llms.txt 200

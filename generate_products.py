@@ -73,28 +73,6 @@ def spec_data_zh(specs):
     return "".join(rows), props
 
 
-def product_schema(p, url):
-    _, props = spec_data(p.get("specs"))
-    return {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "@id": url,
-        "name": p["name"],
-        "description": p.get("description", ""),
-        "url": url,
-        "mainEntityOfPage": url,
-        "sku": p["name"],
-        "image": [BASE + "/" + p["image"]],
-        "category": p.get("categoryLabel", ""),
-        "brand": {"@type": "Brand", "name": "Fortune Stone"},
-        "material": "Flexible stone (MCM)",
-        "manufacturer": {"@id": ORG_ID},
-        "countryOfOrigin": "CN",
-        "itemCondition": "https://schema.org/NewCondition",
-        "additionalProperty": props,
-    }
-
-
 def breadcrumb_schema(p, url):
     return {
         "@context": "https://schema.org",
@@ -104,28 +82,6 @@ def breadcrumb_schema(p, url):
             {"@type": "ListItem", "position": 2, "name": "Products", "item": BASE + "/products.html"},
             {"@type": "ListItem", "position": 3, "name": p["name"], "item": url},
         ],
-    }
-
-
-def product_schema_zh(p, url):
-    _, props = spec_data_zh(p.get("specs"))
-    return {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "@id": url,
-        "name": p.get("nameZh") or p["name"],
-        "description": p.get("descriptionZh") or p.get("description", ""),
-        "url": url,
-        "mainEntityOfPage": url,
-        "sku": p["name"],
-        "image": [BASE + "/" + p["image"]],
-        "category": p.get("categoryLabelZh") or p.get("categoryLabel", ""),
-        "brand": {"@type": "Brand", "name": "Fortune Stone"},
-        "material": "软瓷（MCM）",
-        "manufacturer": {"@id": ORG_ID},
-        "countryOfOrigin": "CN",
-        "itemCondition": "https://schema.org/NewCondition",
-        "additionalProperty": props,
     }
 
 
@@ -218,7 +174,6 @@ def page_html(p, products):
         if p.get("featured")
         else ""
     )
-    ps_json = json.dumps(product_schema(p, url), ensure_ascii=False, indent=2)
     bc_json = json.dumps(breadcrumb_schema(p, url), ensure_ascii=False, indent=2)
 
     return f"""<!DOCTYPE html>
@@ -248,7 +203,6 @@ def page_html(p, products):
 <meta name="twitter:description" content="{esc(p.get('description', ''))}">
 <meta name="twitter:image" content="{BASE}/{p['image']}">
 
-<script type="application/ld+json">{ps_json}</script>
 <script type="application/ld+json">{bc_json}</script>
 </head>
 <body>
@@ -353,7 +307,6 @@ def page_html_zh(p, products):
         if p.get("featured")
         else ""
     )
-    ps_json = json.dumps(product_schema_zh(p, zh_url), ensure_ascii=False, indent=2)
     bc_json = json.dumps(breadcrumb_schema_zh(p, zh_url), ensure_ascii=False, indent=2)
 
     return f"""<!DOCTYPE html>
@@ -383,7 +336,6 @@ def page_html_zh(p, products):
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/{p['image']}">
 
-<script type="application/ld+json">{ps_json}</script>
 <script type="application/ld+json">{bc_json}</script>
 </head>
 <body>
