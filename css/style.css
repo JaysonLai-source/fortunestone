@@ -354,9 +354,16 @@ h4{font-size:1.1rem;font-weight:600}
 .float-wa-popup .btn-whatsapp{width:100%;justify-content:center}
 
 /* ── Footer ───────────────────────────────────────── */
+.page-main{
+  position:relative;z-index:1;background:#FFFFFF;
+}
 .site-footer{
   background:#0A2540;color:rgba(255,255,255,0.7);
   padding:60px 0 30px;
+  position:sticky;bottom:0;z-index:0;
+}
+@media(max-width:600px){
+  .site-footer{position:static;z-index:auto}
 }
 .footer-grid{
   display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;

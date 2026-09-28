@@ -207,6 +207,8 @@ def page_html(p, products):
 </head>
 <body>
 
+<main class="page-main">
+
 <header class="site-header">
   <div class="container">
     <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
@@ -267,6 +269,8 @@ def page_html(p, products):
     <a href="../contact.html" class="btn btn-primary btn-lg">Inquire Now &rarr;</a>
   </div>
 </section>
+
+</main>
 
 <footer class="site-footer">
   <div class="container">
@@ -340,6 +344,8 @@ def page_html_zh(p, products):
 </head>
 <body>
 
+<main class="page-main">
+
 <header class="site-header">
   <div class="container">
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
@@ -401,6 +407,8 @@ def page_html_zh(p, products):
     <a href="../contact.html" class="btn btn-primary btn-lg">立即咨询 &rarr;</a>
   </div>
 </section>
+
+</main>
 
 <footer class="site-footer">
   <div class="container">
