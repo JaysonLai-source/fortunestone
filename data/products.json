@@ -19,7 +19,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 水泥灰深MC01",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-01。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-02",
@@ -41,7 +55,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 水泥灰深MC02",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-02。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-03",
@@ -63,7 +91,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 水泥灰深MC03",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-03。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-04",
@@ -85,7 +127,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 水泥灰深MC04",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-04。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-05",
@@ -107,7 +163,21 @@
     "categoryLabelRu": "Текстура личи",
     "nameZh": "荔枝面 FZ-02GZMB",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-05。轻质、耐用、易安装。",
-    "categoryLabelZh": "荔枝面"
+    "categoryLabelZh": "荔枝面",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-06",
@@ -129,7 +199,21 @@
     "categoryLabelRu": "Текстура личи",
     "nameZh": "荔枝面 FZ-02",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-06。轻质、耐用、易安装。",
-    "categoryLabelZh": "荔枝面"
+    "categoryLabelZh": "荔枝面",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-07",
@@ -151,7 +235,21 @@
     "categoryLabelRu": "Текстура личи",
     "nameZh": "荔枝面 黄金麻TR-112",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-07。轻质、耐用、易安装。",
-    "categoryLabelZh": "荔枝面"
+    "categoryLabelZh": "荔枝面",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-08",
@@ -173,7 +271,21 @@
     "categoryLabelRu": "Текстура личи",
     "nameZh": "荔枝面 芝麻灰TR-122",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-08。轻质、耐用、易安装。",
-    "categoryLabelZh": "荔枝面"
+    "categoryLabelZh": "荔枝面",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-09",
@@ -195,7 +307,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "板岩白色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-09。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 3.85
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 4.62
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-10",
@@ -217,7 +343,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "英安岩 白色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-10。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 3.85
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 4.62
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-11",
@@ -239,7 +379,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 白色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-11。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 3.85
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 4.62
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-12",
@@ -261,7 +415,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "洞石 白色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-12。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 3.85
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 4.62
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-13",
@@ -283,7 +451,21 @@
     "categoryLabelRu": "Текстура личи",
     "nameZh": "荔枝面 白色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-13。轻质、耐用、易安装。",
-    "categoryLabelZh": "荔枝面"
+    "categoryLabelZh": "荔枝面",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 3.85
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 4.62
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-14",
@@ -305,7 +487,21 @@
     "categoryLabelRu": "Текстура известняка",
     "nameZh": "莱姆石 金箔TX34",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-14。轻质、耐用、易安装。",
-    "categoryLabelZh": "莱姆石纹理"
+    "categoryLabelZh": "莱姆石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 9.23
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-15",
@@ -327,7 +523,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "洞石 TR-04",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-15。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-16",
@@ -349,7 +559,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "洞石 TR-09",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-16。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-17",
@@ -371,7 +595,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "洞石 TR-14",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-17。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-18",
@@ -393,7 +631,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "洞石 TR-26",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-18。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-19",
@@ -415,7 +667,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "板岩 溪砂灰TR-55",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-19。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-20",
@@ -437,7 +703,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "板岩 溪砂白TR-54",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-20。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-21",
@@ -459,7 +739,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "板岩 斑澜TR-64",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-21。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-22",
@@ -481,7 +775,21 @@
     "categoryLabelRu": "Текстура сланца",
     "nameZh": "板岩 黄锈石TR-68",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-22。轻质、耐用、易安装。",
-    "categoryLabelZh": "板岩纹理"
+    "categoryLabelZh": "板岩纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-23",
@@ -503,7 +811,13 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "松木纹 MR-01",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-23。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-24",
@@ -525,7 +839,13 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "松木纹 MR-05",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-24。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-25",
@@ -547,7 +867,13 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "松木纹 MR-06",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-25。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-26",
@@ -569,7 +895,21 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "莱姆石 木纹地板专用MR-121",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-26。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-27",
@@ -591,7 +931,13 @@
     "categoryLabelRu": "Кирпичный узор",
     "nameZh": "小红砖02深红",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-27。轻质、耐用、易安装。",
-    "categoryLabelZh": "砖纹"
+    "categoryLabelZh": "砖纹",
+    "prices": [
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-28",
@@ -613,7 +959,13 @@
     "categoryLabelRu": "Кирпичный узор",
     "nameZh": "小红砖01浅红",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-28。轻质、耐用、易安装。",
-    "categoryLabelZh": "砖纹"
+    "categoryLabelZh": "砖纹",
+    "prices": [
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-29",
@@ -635,7 +987,13 @@
     "categoryLabelRu": "Кирпичный узор",
     "nameZh": "小青砖04混色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-29。轻质、耐用、易安装。",
-    "categoryLabelZh": "砖纹"
+    "categoryLabelZh": "砖纹",
+    "prices": [
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-30",
@@ -657,7 +1015,13 @@
     "categoryLabelRu": "Кирпичный узор",
     "nameZh": "小青砖03纯色",
     "descriptionZh": "热销系列 — 软瓷墙板 GR-30。轻质、耐用、易安装。",
-    "categoryLabelZh": "砖纹"
+    "categoryLabelZh": "砖纹",
+    "prices": [
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-31",
@@ -679,7 +1043,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-144侘寂白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-31。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-32",
@@ -701,7 +1079,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "A-01 云白罗马洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-32。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-33",
@@ -723,7 +1115,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "DTP02-2云烟白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-33。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-34",
@@ -745,7 +1151,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "DTP02-1侘米灰",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-34。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-35",
@@ -767,7 +1187,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-52画线-罗马浅灰洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-35。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-36",
@@ -789,7 +1223,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-12云山白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-36。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-37",
@@ -811,7 +1259,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-25画线-米兰奶油白洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-37。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-38",
@@ -833,7 +1295,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-20渐变-线罗马黄",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-38。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-39",
@@ -855,7 +1331,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-02线画-罗马白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-39。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-40",
@@ -877,7 +1367,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-18渐变-瑰白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-40。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-41",
@@ -899,7 +1403,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-19 渐变-云山黄",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-41。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-42",
@@ -921,7 +1439,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-16渐变-侘寂白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-42。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-43",
@@ -943,7 +1475,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-11米兰白洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-43。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-44",
@@ -965,7 +1511,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-39画线-侘寂米黄洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-44。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-45",
@@ -987,7 +1547,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-28画线-冰川灰洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-45。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-46",
@@ -1009,7 +1583,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-33画线-罗马米白洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-46。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-47",
@@ -1031,7 +1619,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-37画线-米兰黄洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-47。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-48",
@@ -1053,7 +1655,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-03线画-深罗马白",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-48。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-49",
@@ -1075,7 +1691,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-49画线-米兰古洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-49。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-50",
@@ -1097,7 +1727,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-34画线-罗马云黄洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-50。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-51",
@@ -1119,7 +1763,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-30画线-罗马米黄洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-51。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-52",
@@ -1141,7 +1799,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-203古象牙",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-52。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-53",
@@ -1163,7 +1835,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-164海浪石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-53。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-54",
@@ -1185,7 +1871,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-33-1画线-罗马米白洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-54。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-55",
@@ -1207,7 +1907,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-21渐变-深罗马黄",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-55。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-56",
@@ -1229,7 +1943,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-06线画黄",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-56。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-57",
@@ -1251,7 +1979,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-141 线画-罗马黄",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-57。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-58",
@@ -1273,7 +2015,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-13 米兰云瑰洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-58。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-59",
@@ -1295,7 +2051,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-29 画线-红洞石",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-59。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-60",
@@ -1317,7 +2087,21 @@
     "categoryLabelRu": "Текстура травертина",
     "nameZh": "TR-08 线画灰",
     "descriptionZh": "洞石纹理 — 软瓷墙板 GR-60。轻质、耐用、易安装。",
-    "categoryLabelZh": "洞石纹理"
+    "categoryLabelZh": "洞石纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-61",
@@ -1339,7 +2123,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "砂岩水泥灰02",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-61。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-62",
@@ -1361,7 +2159,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "木浇板水泥灰02",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-62。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 8.46
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-63",
@@ -1383,7 +2195,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "火山岩 水泥灰02",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-63。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      }
+    ]
   },
   {
     "id": "product-64",
@@ -1405,7 +2223,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "凹槽马赛克 水泥灰02",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-64。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      }
+    ]
   },
   {
     "id": "product-65",
@@ -1427,7 +2251,17 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "脉络石 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-65。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-66",
@@ -1449,7 +2283,17 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "阡陌石 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-66。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-67",
@@ -1471,7 +2315,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "堆砌石拼接 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-67。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      }
+    ]
   },
   {
     "id": "product-68",
@@ -1493,7 +2343,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "洞石马赛克 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-68。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 9.23
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 10.0
+      }
+    ]
   },
   {
     "id": "product-69",
@@ -1515,7 +2379,17 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "布纹石 浅米黄色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-69。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-70",
@@ -1537,7 +2411,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "粗纹线石 黄金麻",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-70。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 8.46
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-71",
@@ -1559,7 +2447,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "星月石 鎏金",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-71。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 10.0
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 10.77
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 12.31
+      }
+    ]
   },
   {
     "id": "product-72",
@@ -1581,7 +2483,17 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "波浪板 水泥灰02",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-72。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-73",
@@ -1603,7 +2515,13 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "榉木纹 原木色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-73。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-74",
@@ -1625,7 +2543,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "鞭炮纹 砖红色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-74。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 8.46
+      }
+    ]
   },
   {
     "id": "product-75",
@@ -1647,7 +2571,17 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "发泡铝 银色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-75。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 10.77
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 11.54
+      }
+    ]
   },
   {
     "id": "product-76",
@@ -1669,7 +2603,13 @@
     "categoryLabelRu": "Текстура льняного плетения",
     "nameZh": "细麻编 浅米黄",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-76。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理"
+    "categoryLabelZh": "麻编纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 7.23
+      }
+    ]
   },
   {
     "id": "product-77",
@@ -1691,7 +2631,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "条石拼接 浅灰色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-77。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 11.54
+      }
+    ]
   },
   {
     "id": "product-78",
@@ -1713,7 +2659,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "砂岩拼接 浅灰色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-78。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 11.54
+      }
+    ]
   },
   {
     "id": "product-79",
@@ -1735,7 +2687,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "脊线石 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-79。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      }
+    ]
   },
   {
     "id": "product-80",
@@ -1757,7 +2715,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "页岩 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-80。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 4.62
+      }
+    ]
   },
   {
     "id": "product-81",
@@ -1779,7 +2743,21 @@
     "categoryLabelRu": "Текстура льняного плетения",
     "nameZh": "粗麻编 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-81。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理"
+    "categoryLabelZh": "麻编纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-82",
@@ -1801,7 +2779,21 @@
     "categoryLabelRu": "Текстура льняного плетения",
     "nameZh": "粗麻编 浅米黄",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-82。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理"
+    "categoryLabelZh": "麻编纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-83",
@@ -1823,7 +2815,21 @@
     "categoryLabelRu": "Текстура льняного плетения",
     "nameZh": "粗麻编 浅灰色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-83。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理"
+    "categoryLabelZh": "麻编纹理",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-84",
@@ -1845,7 +2851,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "新线石 浅米黄",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-84。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      }
+    ]
   },
   {
     "id": "product-85",
@@ -1867,7 +2879,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "水泥浇筑板 中灰色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-85。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 7.69
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 8.46
+      }
+    ]
   },
   {
     "id": "product-86",
@@ -1889,7 +2915,13 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "洞石拼接 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-86。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 9.23
+      }
+    ]
   },
   {
     "id": "product-87",
@@ -1911,7 +2943,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "粗夯土板 砖红色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-87。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.15
+      }
+    ]
   },
   {
     "id": "product-88",
@@ -1933,7 +2979,21 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "炭烧木 黑色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-88。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.92
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 7.69
+      }
+    ]
   },
   {
     "id": "product-89",
@@ -1955,7 +3015,21 @@
     "categoryLabelRu": "Коллекция текстур",
     "nameZh": "毛面花岗岩 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-89。轻质、耐用、易安装。",
-    "categoryLabelZh": "纹理合集系列"
+    "categoryLabelZh": "纹理合集系列",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 5.38
+      },
+      {
+        "size": "1200×2400mm",
+        "price": 6.15
+      },
+      {
+        "size": "1200×3000mm",
+        "price": 6.92
+      }
+    ]
   },
   {
     "id": "product-90",
@@ -1977,6 +3051,12 @@
     "categoryLabelRu": "Текстура дерева",
     "nameZh": "松木纹 TR-121",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-90。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹"
+    "categoryLabelZh": "木纹",
+    "prices": [
+      {
+        "size": "600×1200mm",
+        "price": 6.15
+      }
+    ]
   }
 ]

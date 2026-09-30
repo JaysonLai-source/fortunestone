@@ -298,6 +298,13 @@ function slugify(name) {
   }
   return out;
 }
+
+function priceTag(p, unit) {
+  const ps = (p.prices || []).map(x => parseFloat(x.price)).filter(x => !isNaN(x));
+  if (!ps.length) return '';
+  const m = Math.min(...ps);
+  return `<span class="price-tag">$${m.toFixed(2)}/${unit}</span>`;
+}
 document.addEventListener('DOMContentLoaded', () => {
   fetch('data/products.json')
     .then(r => r.json())
@@ -308,6 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a href="product/${slugify(p.name)}.html" class="product-card">
           <div class="product-img">
             <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+            ${priceTag(p, 'm²')}
           </div>
           <div class="product-info">
             <h3>${p.name}</h3>

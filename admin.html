@@ -366,7 +366,7 @@ async function renderProducts() {
         </div>
         <div class="card-body">
           <h4>${esc(p.name)}</h4>
-          <div class="meta">${catNames[p.category]||p.category} · ${p.id}</div>
+          <div class="meta">${catNames[p.category]||p.category} · ${p.id}${minPriceStr(p)}</div>
           <div class="desc">${esc(p.description)}</div>
         </div>
       </div>
@@ -478,6 +478,19 @@ async function uploadToFolder(folder) {
 }
 
 // ── Product Edit Modal ──
+function priceOf(p, size) {
+  const it = (p.prices || []).find(x => x.size === size);
+  return it ? String(it.price) : '';
+}
+function minPriceOf(p) {
+  const ps = (p.prices || []).map(x => parseFloat(x.price)).filter(x => !isNaN(x));
+  return ps.length ? Math.min(...ps) : null;
+}
+function minPriceStr(p) {
+  const m = minPriceOf(p);
+  return m != null ? ` · <span style="color:var(--accent);font-weight:700">$${m.toFixed(2)}/㎡</span>` : '';
+}
+
 function editProductModal(id) {
   const p = products.find(x=>x.id===id); if (!p) return;
   const overlay = document.createElement('div'); overlay.className='modal-overlay';
@@ -498,6 +511,12 @@ function editProductModal(id) {
         <div class="fg"><label>防火等级</label><input id="efr" value="${esc(p.specs.fireRating)}"></div>
         <div class="fg"><label>颜色</label><input id="eco" value="${esc(p.specs.color)}"></div>
         <div class="fg"><label>表面</label><input id="efi" value="${esc(p.specs.finish)}"></div>
+      </div>
+      <div class="fg" style="margin-bottom:4px"><label>价格（USD / ㎡，留空表示无此规格）</label></div>
+      <div class="form-row">
+        <div class="fg"><label>600×1200mm</label><input id="ep1" placeholder="如 5.38" value="${esc(priceOf(p,'600×1200mm'))}"></div>
+        <div class="fg"><label>1200×2400mm</label><input id="ep2" placeholder="如 6.15" value="${esc(priceOf(p,'1200×2400mm'))}"></div>
+        <div class="fg"><label>1200×3000mm</label><input id="ep3" placeholder="如 6.15" value="${esc(priceOf(p,'1200×3000mm'))}"></div>
       </div>
       <div class="fg"><label>设为热门产品</label><select id="eh"><option value="0" ${p.featured?'':'selected'}>否</option><option value="1" ${p.featured?'selected':''}>是 ⭐</option></select></div>
       <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
@@ -521,6 +540,16 @@ function saveProductEdit(id) {
   p.specs.color = document.getElementById('eco')?.value||p.specs.color;
   p.specs.finish = document.getElementById('efi')?.value||p.specs.finish;
   p.featured = document.getElementById('eh')?.value==='1';
+  const sizes = ['600×1200mm', '1200×2400mm', '1200×3000mm'];
+  const prices = [];
+  ['ep1','ep2','ep3'].forEach((id, i) => {
+    const v = (document.getElementById(id)?.value || '').trim();
+    if (v && v !== '无此规格') {
+      const num = parseFloat(v);
+      if (!isNaN(num)) prices.push({size: sizes[i], price: num});
+    }
+  });
+  p.prices = prices;
   const catLabels = catLabelMap();
   p.categoryLabel = catLabels[p.category]||p.categoryLabel;
   saveProducts().then(()=>{
@@ -548,6 +577,7 @@ function addProduct() {
     specs: { size: '1200×600mm', thickness: '2-4mm', weight: '3-5 kg/m²', fireRating: 'A2', color: 'Natural', finish: 'Matte' },
     image: 'images/products/' + id + '.jpg',
     scenes: ['images/products/scenes/' + id + '-scene1.jpg', 'images/products/scenes/' + id + '-scene2.jpg'],
+    prices: [],
     featured: false
   });
   saveProducts().then(() => renderPage());

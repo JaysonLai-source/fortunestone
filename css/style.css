@@ -413,6 +413,10 @@ h4{font-size:1.1rem;font-weight:600}
 .product-img-name{
   background:rgba(0,0,0,0.55);color:#FFF;padding:4px 12px;border-radius:4px;font-size:0.72rem;
 }
+.price-tag{
+  position:absolute;bottom:10px;left:10px;background:rgba(0,0,0,0.65);color:#FFF;
+  padding:4px 10px;border-radius:6px;font-size:0.82rem;font-weight:700;z-index:2;
+}
 
 /* ── Product Detail ────────────────────────────────── */
 .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
@@ -446,6 +450,18 @@ h4{font-size:1.1rem;font-weight:600}
 .spec-row:last-child{border-bottom:none}
 .spec-key{flex:1;font-weight:600;color:#4A5568;text-transform:capitalize}
 .spec-val{flex:1;color:#1A1D20}
+
+/* ── Product Price ─────────────────────────────────── */
+.price-section{margin-bottom:24px}
+.price-from{font-size:1.4rem;font-weight:700;color:#00A0E9;margin-bottom:12px;line-height:1.3}
+.price-from .price-amount{font-size:1.9rem;color:#F58220}
+.price-from .price-unit{font-size:0.95rem;color:#4A5568;font-weight:500}
+.detail-prices{display:flex;flex-direction:column;border:1px solid #E5E7EB;border-radius:10px;overflow:hidden}
+.price-row{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #E5E7EB;font-size:0.95rem}
+.price-row:last-child{border-bottom:none}
+.price-size{color:#4A5568}
+.price-amount{font-weight:700;color:#1A1D20}
+.price-unit{font-size:0.8rem;color:#9CA3AF;font-weight:500;margin-left:2px}
 
 /* ── Certificate Grid ──────────────────────────────── */
 .certs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}

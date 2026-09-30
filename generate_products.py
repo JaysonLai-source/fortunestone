@@ -6,6 +6,7 @@ Run:  py generate_products.py
 Output: product/{slug}.html for every product, plus a regenerated sitemap.xml.
 """
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
@@ -47,6 +48,141 @@ def esc(s):
         .replace(">", "&gt;")
         .replace('"', "&quot;")
     )
+
+
+def product_prices(p):
+    """Return [(size, price), ...] with only valid numeric prices (USD/m²)."""
+    out = []
+    for item in (p.get("prices") or []):
+        try:
+            price = float(item.get("price"))
+        except (TypeError, ValueError):
+            continue
+        size = (item.get("size") or "").strip()
+        if not size:
+            continue
+        out.append((size, price))
+    return out
+
+
+def fmt_price(v):
+    return f"{v:.2f}"
+
+
+def sku_of(p):
+    m = re.search(r"GR[-\s]*(\d+)", p.get("name", ""), re.I)
+    return f"GR{int(m.group(1)):02d}" if m else None
+
+
+def cover_price_tag(p, unit="m²"):
+    prices = product_prices(p)
+    if not prices:
+        return ""
+    low = min(x[1] for x in prices)
+    return f'<span class="price-tag">${fmt_price(low)}/{unit}</span>'
+
+
+def price_block_html(p, unit="m²", from_label="From"):
+    prices = product_prices(p)
+    if not prices:
+        return ""
+    low = min(x[1] for x in prices)
+    rows = "".join(
+        f'<div class="price-row"><span class="price-size">{esc(size)}</span>'
+        f'<span class="price-amount">${fmt_price(price)}<span class="price-unit"> /{unit}</span></span></div>'
+        for size, price in prices
+    )
+    return (
+        f'<div class="price-section">'
+        f'<div class="price-from">{esc(from_label)} <span class="price-amount">${fmt_price(low)}</span>'
+        f'<span class="price-unit"> /{unit}</span></div>'
+        f'<div class="detail-prices">{rows}</div>'
+        f'</div>'
+    )
+
+
+def product_schema(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [
+        {
+            "@type": "Offer",
+            "name": size,
+            "price": fmt_price(price),
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": url,
+            "priceValidUntil": "2027-12-31",
+        }
+        for size, price in prices
+    ]
+    low = min(x[1] for x in prices)
+    high = max(x[1] for x in prices)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": p["name"],
+        "image": BASE + "/" + p["image"],
+        "description": p.get("description", ""),
+        "brand": {"@type": "Brand", "name": "Fortune Stone"},
+        "offers": {
+            "@type": "AggregateOffer",
+            "url": url,
+            "priceCurrency": "USD",
+            "lowPrice": fmt_price(low),
+            "highPrice": fmt_price(high),
+            "offerCount": len(prices),
+            "availability": "https://schema.org/InStock",
+            "offers": offers,
+        },
+    }
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
+def product_schema_zh(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [
+        {
+            "@type": "Offer",
+            "name": size,
+            "price": fmt_price(price),
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": url,
+            "priceValidUntil": "2027-12-31",
+        }
+        for size, price in prices
+    ]
+    low = min(x[1] for x in prices)
+    high = max(x[1] for x in prices)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": p.get("nameZh") or p["name"],
+        "image": BASE + "/" + p["image"],
+        "description": p.get("descriptionZh") or p.get("description", ""),
+        "brand": {"@type": "Brand", "name": "Fortune Stone"},
+        "offers": {
+            "@type": "AggregateOffer",
+            "url": url,
+            "priceCurrency": "USD",
+            "lowPrice": fmt_price(low),
+            "highPrice": fmt_price(high),
+            "offerCount": len(prices),
+            "availability": "https://schema.org/InStock",
+            "offers": offers,
+        },
+    }
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
 
 
 def spec_data(specs):
@@ -105,7 +241,7 @@ def related_cards(p, products):
         cards.append(
             f'<a href="{rs}.html" class="product-card">'
             f'<div class="product-img"><img src="../{esc(r["image"])}" alt="{esc(r["name"])}" '
-            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover"></div>'
+            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r)}</div>'
             f'<div class="product-info"><h3>{esc(r["name"])}</h3><p>{esc(r.get("description", ""))}</p>'
             f'<div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details &rarr;</span></div></div></a>'
         )
@@ -124,7 +260,7 @@ def related_cards_zh(p, products):
         cards.append(
             f'<a href="{rs}.html" class="product-card">'
             f'<div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" '
-            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover"></div>'
+            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "㎡")}</div>'
             f'<div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p>'
             f'<div class="product-actions"><span class="btn btn-outline-dark btn-sm">查看详情 &rarr;</span></div></div></a>'
         )
@@ -169,6 +305,12 @@ def page_html(p, products):
     slug = slugify(p["name"])
     url = f"{BASE}/product/{slug}.html"
     specs_html, _ = spec_data(p.get("specs"))
+    price_html = price_block_html(p)
+    prod_schema = product_schema(p, url)
+    prod_ld = (
+        f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>'
+        if prod_schema else ""
+    )
     hot = (
         '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">HOT PRODUCT</span>'
         if p.get("featured")
@@ -203,7 +345,7 @@ def page_html(p, products):
 <meta name="twitter:description" content="{esc(p.get('description', ''))}">
 <meta name="twitter:image" content="{BASE}/{p['image']}">
 
-<script type="application/ld+json">{bc_json}</script>
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
 </head>
 <body>
 
@@ -244,6 +386,7 @@ def page_html(p, products):
         <h1 style="font-size:2rem;margin-bottom:8px">{esc(p['name'])}</h1>
         <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(p.get('categoryLabel', ''))}</p>
         <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(p.get('description', ''))}</p>
+        {price_html}
         <h3 style="margin-bottom:12px;font-size:1rem">Specifications</h3>
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
@@ -306,6 +449,12 @@ def page_html_zh(p, products):
     name = p.get("nameZh") or p["name"]
     desc = p.get("descriptionZh") or p.get("description", "")
     cat = p.get("categoryLabelZh") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="㎡", from_label="起价")
+    prod_schema = product_schema_zh(p, zh_url)
+    prod_ld = (
+        f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>'
+        if prod_schema else ""
+    )
     hot = (
         '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">热销产品</span>'
         if p.get("featured")
@@ -340,7 +489,7 @@ def page_html_zh(p, products):
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/{p['image']}">
 
-<script type="application/ld+json">{bc_json}</script>
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
 </head>
 <body>
 
@@ -382,6 +531,7 @@ def page_html_zh(p, products):
         <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
         <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
         <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
         <h3 style="margin-bottom:12px;font-size:1rem">产品规格</h3>
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
