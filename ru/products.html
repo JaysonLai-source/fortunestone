@@ -168,6 +168,27 @@ function priceTag(p, unit) {
   return `<span class="price-tag">$${m.toFixed(2)}/${unit}</span>`;
 }
 
+function buildOffers(p) {
+  const prices = (p.prices || []).filter(x => x.size && !isNaN(parseFloat(x.price)));
+  if (!prices.length) return null;
+  const nums = prices.map(x => parseFloat(x.price));
+  return {
+    '@type': 'AggregateOffer',
+    'priceCurrency': 'USD',
+    'lowPrice': Math.min(...nums).toFixed(2),
+    'highPrice': Math.max(...nums).toFixed(2),
+    'offerCount': prices.length,
+    'availability': 'https://schema.org/InStock',
+    'offers': prices.map(x => ({
+      '@type': 'Offer',
+      'name': x.size,
+      'price': parseFloat(x.price).toFixed(2),
+      'priceCurrency': 'USD',
+      'availability': 'https://schema.org/InStock'
+    }))
+  };
+}
+
 function renderProductCard(p) {
   return `
     <a href="../product/${slugify(p.name)}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
@@ -198,12 +219,12 @@ document.addEventListener('DOMContentLoaded', () => {
         'name':'Стеновые панели из гибкого камня',
         'url':'https://www.fortuneflexiblestone.com/ru/products.html',
         'numberOfItems':products.length,
-        'itemListElement':products.map((p,i) => ({
-          '@type':'ListItem',
-          'position':i+1,
-          'url':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html',
-          'item':{'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel}
-        }))
+        'itemListElement':products.map((p,i) => {
+          const item = {'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel};
+          const off = buildOffers(p);
+          if (off) item.offers = off;
+          return {'@type':'ListItem','position':i+1,'url':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','item':item};
+        })
       };
       document.getElementById('productlist-schema').textContent = JSON.stringify(schema);
 
