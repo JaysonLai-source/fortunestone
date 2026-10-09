@@ -32,6 +32,24 @@ SPEC_LABELS_ZH = {
     "finish": "表面",
 }
 
+SPEC_LABELS_KO = {
+    "size": "크기",
+    "thickness": "두께",
+    "weight": "무게",
+    "fireRating": "내화 등급",
+    "color": "색상",
+    "finish": "마감",
+}
+
+SPEC_LABELS_RU = {
+    "size": "Размер",
+    "thickness": "Толщина",
+    "weight": "Вес",
+    "fireRating": "Огнестойкость",
+    "color": "Цвет",
+    "finish": "Отделка",
+}
+
 
 def slugify(name):
     out = []
@@ -185,6 +203,90 @@ def product_schema_zh(p, url):
     return schema
 
 
+def product_schema_ko(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [
+        {
+            "@type": "Offer",
+            "name": size,
+            "price": fmt_price(price),
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": url,
+            "priceValidUntil": "2027-12-31",
+        }
+        for size, price in prices
+    ]
+    low = min(x[1] for x in prices)
+    high = max(x[1] for x in prices)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": p.get("nameKo") or p["name"],
+        "image": BASE + "/" + p["image"],
+        "description": p.get("descriptionKo") or p.get("description", ""),
+        "brand": {"@type": "Brand", "name": "Fortune Stone"},
+        "offers": {
+            "@type": "AggregateOffer",
+            "url": url,
+            "priceCurrency": "USD",
+            "lowPrice": fmt_price(low),
+            "highPrice": fmt_price(high),
+            "offerCount": len(prices),
+            "availability": "https://schema.org/InStock",
+            "offers": offers,
+        },
+    }
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
+def product_schema_ru(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [
+        {
+            "@type": "Offer",
+            "name": size,
+            "price": fmt_price(price),
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": url,
+            "priceValidUntil": "2027-12-31",
+        }
+        for size, price in prices
+    ]
+    low = min(x[1] for x in prices)
+    high = max(x[1] for x in prices)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": p.get("nameRu") or p["name"],
+        "image": BASE + "/" + p["image"],
+        "description": p.get("descriptionRu") or p.get("description", ""),
+        "brand": {"@type": "Brand", "name": "Fortune Stone"},
+        "offers": {
+            "@type": "AggregateOffer",
+            "url": url,
+            "priceCurrency": "USD",
+            "lowPrice": fmt_price(low),
+            "highPrice": fmt_price(high),
+            "offerCount": len(prices),
+            "availability": "https://schema.org/InStock",
+            "offers": offers,
+        },
+    }
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
 def spec_data(specs):
     rows, props = [], []
     for key, val in (specs or {}).items():
@@ -201,6 +303,30 @@ def spec_data_zh(specs):
     rows, props = [], []
     for key, val in (specs or {}).items():
         label = SPEC_LABELS_ZH.get(key, key)
+        rows.append(
+            f'<div class="spec-row"><span class="spec-key">{esc(label)}</span>'
+            f'<span class="spec-val">{esc(val)}</span></div>'
+        )
+        props.append({"@type": "PropertyValue", "name": label, "value": val})
+    return "".join(rows), props
+
+
+def spec_data_ko(specs):
+    rows, props = [], []
+    for key, val in (specs or {}).items():
+        label = SPEC_LABELS_KO.get(key, key)
+        rows.append(
+            f'<div class="spec-row"><span class="spec-key">{esc(label)}</span>'
+            f'<span class="spec-val">{esc(val)}</span></div>'
+        )
+        props.append({"@type": "PropertyValue", "name": label, "value": val})
+    return "".join(rows), props
+
+
+def spec_data_ru(specs):
+    rows, props = [], []
+    for key, val in (specs or {}).items():
+        label = SPEC_LABELS_RU.get(key, key)
         rows.append(
             f'<div class="spec-row"><span class="spec-key">{esc(label)}</span>'
             f'<span class="spec-val">{esc(val)}</span></div>'
@@ -229,6 +355,30 @@ def breadcrumb_schema_zh(p, url):
             {"@type": "ListItem", "position": 1, "name": "首页", "item": BASE + "/zh/index.html"},
             {"@type": "ListItem", "position": 2, "name": "产品", "item": BASE + "/zh/products.html"},
             {"@type": "ListItem", "position": 3, "name": p.get("nameZh") or p["name"], "item": url},
+        ],
+    }
+
+
+def breadcrumb_schema_ko(p, url):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "홈", "item": BASE + "/ko/index.html"},
+            {"@type": "ListItem", "position": 2, "name": "제품", "item": BASE + "/ko/products.html"},
+            {"@type": "ListItem", "position": 3, "name": p.get("nameKo") or p["name"], "item": url},
+        ],
+    }
+
+
+def breadcrumb_schema_ru(p, url):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Главная", "item": BASE + "/ru/index.html"},
+            {"@type": "ListItem", "position": 2, "name": "Продукция", "item": BASE + "/ru/products.html"},
+            {"@type": "ListItem", "position": 3, "name": p.get("nameRu") or p["name"], "item": url},
         ],
     }
 
@@ -266,6 +416,44 @@ def related_cards_zh(p, products):
         )
     if not cards:
         return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">查看完整产品目录了解更多。</div>'
+    return "".join(cards)
+
+
+def related_cards_ko(p, products):
+    same = [x for x in products if x.get("category") == p.get("category") and x["id"] != p["id"]]
+    cards = []
+    for r in same[:4]:
+        rs = slugify(r["name"])
+        rname = r.get("nameKo") or r["name"]
+        rdesc = r.get("descriptionKo") or r.get("description", "")
+        cards.append(
+            f'<a href="{rs}.html" class="product-card">'
+            f'<div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" '
+            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "㎡")}</div>'
+            f'<div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p>'
+            f'<div class="product-actions"><span class="btn btn-outline-dark btn-sm">자세히 보기 &rarr;</span></div></div></a>'
+        )
+    if not cards:
+        return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">전체 제품 카탈로그를 확인해 보세요.</div>'
+    return "".join(cards)
+
+
+def related_cards_ru(p, products):
+    same = [x for x in products if x.get("category") == p.get("category") and x["id"] != p["id"]]
+    cards = []
+    for r in same[:4]:
+        rs = slugify(r["name"])
+        rname = r.get("nameRu") or r["name"]
+        rdesc = r.get("descriptionRu") or r.get("description", "")
+        cards.append(
+            f'<a href="{rs}.html" class="product-card">'
+            f'<div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" '
+            f'loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "м²")}</div>'
+            f'<div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p>'
+            f'<div class="product-actions"><span class="btn btn-outline-dark btn-sm">Подробнее &rarr;</span></div></div></a>'
+        )
+    if not cards:
+        return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">Смотрите полный каталог продукции.</div>'
     return "".join(cards)
 
 
@@ -330,6 +518,8 @@ def page_html(p, products):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="stylesheet" href="../css/style.css?v=8">
 
@@ -474,6 +664,8 @@ def page_html_zh(p, products):
 <link rel="canonical" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
 <link rel="stylesheet" href="../../css/style.css?v=8">
 
@@ -586,6 +778,303 @@ def page_html_zh(p, products):
 """
 
 
+def page_html_ko(p, products):
+    slug = slugify(p["name"])
+    en_url = f"{BASE}/product/{slug}.html"
+    zh_url = f"{BASE}/zh/product/{slug}.html"
+    ko_url = f"{BASE}/ko/product/{slug}.html"
+    specs_html, _ = spec_data_ko(p.get("specs"))
+    name = p.get("nameKo") or p["name"]
+    desc = p.get("descriptionKo") or p.get("description", "")
+    cat = p.get("categoryLabelKo") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="㎡", from_label="최저가")
+    prod_schema = product_schema_ko(p, ko_url)
+    prod_ld = (
+        f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>'
+        if prod_schema else ""
+    )
+    hot = (
+        '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">인기 상품</span>'
+        if p.get("featured")
+        else ""
+    )
+    bc_json = json.dumps(breadcrumb_schema_ko(p, ko_url), ensure_ascii=False, indent=2)
+
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{ko_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="zh" href="{zh_url}">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{ko_url}">
+<link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="stylesheet" href="../../css/style.css?v=8">
+
+<meta property="og:title" content="{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/{p['image']}">
+<meta property="og:url" content="{ko_url}">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/{p['image']}">
+
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
+</head>
+<body>
+
+<main class="page-main">
+
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">홈</a></li>
+        <li><a href="../products.html" class="active">제품</a></li>
+        <li><a href="../certificates.html">인증서</a></li>
+        <li><a href="../applications.html">적용 사례</a></li>
+        <li><a href="../projects.html">프로젝트</a></li>
+        <li><a href="../factory.html">공장</a></li>
+        <li><a href="../news.html">뉴스</a></li>
+        <li><a href="../faq.html">자주 묻는 질문</a></li>
+        <li><a href="../contact.html">문의하기</a></li>
+
+      </ul>
+      <button class="mobile-toggle" aria-label="메뉴"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">홈</a> / <a href="../products.html">제품</a> / <span>{esc(name)}</span></div>
+
+    <div class="detail-grid">
+      <div class="detail-gallery">
+        <div class="detail-main-img">
+          <img src="../../{esc(p['image'])}" alt="{esc(name)}" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </div>
+      <div class="detail-info">
+        {hot}
+        <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
+        <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
+        <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
+        <h3 style="margin-bottom:12px;font-size:1rem">제품 사양</h3>
+        <div class="detail-specs">{specs_html}</div>
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+          <a href="../contact.html" class="btn btn-primary btn-lg">견적 문의</a>
+          <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; 제품 목록으로</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">관련 제품</h2>
+    <div class="product-grid">{related_cards_ko(p, products)}</div>
+  </div>
+</section>
+
+<section class="cta-bar">
+  <div class="container">
+    <h2>이 제품에 관심이 있으신가요?</h2>
+    <p>공장 직거래 가격을 받아보시고, 샘플을 요청하거나 기술 사양을 문의하세요.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">지금 문의하기 &rarr;</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>광둥성 포춘 스톤 신소재 유한회사</h4><p>전문 플렉시블 스톤 제조사이자 건축 마감 솔루션 공급업체입니다.</p></div>
+      <div class="footer-col"><h4>바로 가기</h4><a href="../products.html">제품</a><a href="../applications.html">적용 사례</a><a href="../projects.html">프로젝트</a><a href="../factory.html">공장 둘러보기</a></div>
+      <div class="footer-col"><h4>자료</h4><a href="../certificates.html">인증서</a><a href="../news.html">뉴스</a><a href="../faq.html">자주 묻는 질문</a><a href="../contact.html">문의하기</a></div>
+      <div class="footer-col"><h4>문의처</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 중국 광둥성 후이저우시 보뤄현 뤄양 가도 리춘촌 샤오덩룽·다샹·신우·양거우, 516100</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 광둥성 포춘 스톤 신소재 유한회사 All Rights Reserved.</span><span>ISO 9001 &middot; CE &middot; SGS 인증</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>WhatsApp으로 문의하세요</h4>
+  <p>제품·가격·샘플에 대해 빠르게 안내해 드립니다.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">채팅 시작 &rarr;</a>
+</div>
+
+<script src="../../js/main.js?v=9" defer></script>
+{LIGHTBOX}
+</body>
+</html>
+"""
+
+
+def page_html_ru(p, products):
+    slug = slugify(p["name"])
+    en_url = f"{BASE}/product/{slug}.html"
+    zh_url = f"{BASE}/zh/product/{slug}.html"
+    ru_url = f"{BASE}/ru/product/{slug}.html"
+    ko_url = f"{BASE}/ko/product/{slug}.html"
+    specs_html, _ = spec_data_ru(p.get("specs"))
+    name = p.get("nameRu") or p["name"]
+    desc = p.get("descriptionRu") or p.get("description", "")
+    cat = p.get("categoryLabelRu") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="м²", from_label="от")
+    prod_schema = product_schema_ru(p, ru_url)
+    prod_ld = (
+        f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>'
+        if prod_schema else ""
+    )
+    hot = (
+        '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">Хит продаж</span>'
+        if p.get("featured")
+        else ""
+    )
+    bc_json = json.dumps(breadcrumb_schema_ru(p, ru_url), ensure_ascii=False, indent=2)
+
+    return f"""<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{ru_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="zh" href="{zh_url}">
+<link rel="alternate" hreflang="ru" href="{ru_url}">
+<link rel="alternate" hreflang="ko" href="{ko_url}">
+<link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="stylesheet" href="../../css/style.css?v=8">
+
+<meta property="og:title" content="{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/{p['image']}">
+<meta property="og:url" content="{ru_url}">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/{p['image']}">
+
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
+</head>
+<body>
+
+<main class="page-main">
+
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="../products.html" class="active">Продукция</a></li>
+        <li><a href="../certificates.html">Сертификаты</a></li>
+        <li><a href="../applications.html">Применение</a></li>
+        <li><a href="../projects.html">Проекты</a></li>
+        <li><a href="../factory.html">Фабрика</a></li>
+        <li><a href="../news.html">Новости</a></li>
+        <li><a href="../faq.html">Вопросы</a></li>
+        <li><a href="../contact.html">Контакты</a></li>
+
+      </ul>
+      <button class="mobile-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Главная</a> / <a href="../products.html">Продукция</a> / <span>{esc(name)}</span></div>
+
+    <div class="detail-grid">
+      <div class="detail-gallery">
+        <div class="detail-main-img">
+          <img src="../../{esc(p['image'])}" alt="{esc(name)}" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </div>
+      <div class="detail-info">
+        {hot}
+        <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
+        <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
+        <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
+        <h3 style="margin-bottom:12px;font-size:1rem">Характеристики</h3>
+        <div class="detail-specs">{specs_html}</div>
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+          <a href="../contact.html" class="btn btn-primary btn-lg">Получить расчёт</a>
+          <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Назад к продукции</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">Похожие продукты</h2>
+    <div class="product-grid">{related_cards_ru(p, products)}</div>
+  </div>
+</section>
+
+<section class="cta-bar">
+  <div class="container">
+    <h2>Заинтересовал этот продукт?</h2>
+    <p>Получите заводские цены, запросите образцы или уточните технические характеристики.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">Связаться сейчас &rarr;</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Профессиональный производитель гибкого камня и поставщик решений для архитектурных поверхностей.</p></div>
+      <div class="footer-col"><h4>Быстрые ссылки</h4><a href="../products.html">Продукция</a><a href="../applications.html">Применение</a><a href="../projects.html">Проекты</a><a href="../factory.html">Экскурсия по фабрике</a></div>
+      <div class="footer-col"><h4>Ресурсы</h4><a href="../certificates.html">Сертификаты</a><a href="../news.html">Новости</a><a href="../faq.html">Вопросы</a><a href="../contact.html">Контакты</a></div>
+      <div class="footer-col"><h4>Контакты</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Все права защищены.</span><span>ISO 9001 &middot; CE &middot; SGS</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>Напишите нам в WhatsApp</h4>
+  <p>Быстрые ответы о продукции, ценах и образцах.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Начать чат &rarr;</a>
+</div>
+
+<script src="../../js/main.js?v=9" defer></script>
+{LIGHTBOX}
+</body>
+</html>
+"""
+
+
 def _lastmod(path):
     try:
         return datetime.fromtimestamp((ROOT / path).stat().st_mtime).strftime("%Y-%m-%d")
@@ -623,6 +1112,15 @@ def sitemap_xml(products):
         ("zh/news.html", "zh/news.html", "weekly", "0.6"),
         ("zh/faq.html", "zh/faq.html", "monthly", "0.6"),
         ("zh/contact.html", "zh/contact.html", "monthly", "0.6"),
+        ("ko/index.html", "ko/index.html", "weekly", "0.9"),
+        ("ko/products.html", "ko/products.html", "weekly", "0.8"),
+        ("ko/certificates.html", "ko/certificates.html", "monthly", "0.7"),
+        ("ko/applications.html", "ko/applications.html", "monthly", "0.7"),
+        ("ko/projects.html", "ko/projects.html", "monthly", "0.7"),
+        ("ko/factory.html", "ko/factory.html", "monthly", "0.7"),
+        ("ko/news.html", "ko/news.html", "weekly", "0.6"),
+        ("ko/faq.html", "ko/faq.html", "monthly", "0.6"),
+        ("ko/contact.html", "ko/contact.html", "monthly", "0.6"),
     ]
     urls = []
     for file, path, freq, prio in static:
@@ -637,6 +1135,19 @@ def sitemap_xml(products):
         urls.append(f"  <url><loc>{loc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.6</priority></url>")
         zloc = f"{BASE}/zh/product/{slug}.html"
         urls.append(f"  <url><loc>{zloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+        rloc = f"{BASE}/ru/product/{slug}.html"
+        urls.append(f"  <url><loc>{rloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+        kloc = f"{BASE}/ko/product/{slug}.html"
+        urls.append(f"  <url><loc>{kloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+    news_lm = _lastmod("news/news-list.json")
+    news_tag = f"<lastmod>{news_lm}</lastmod>" if news_lm else ""
+    try:
+        news_list = json.loads((ROOT / "news" / "news-list.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        news_list = []
+    for n in news_list:
+        loc = f"{BASE}/news/{n.get('id', '')}.html"
+        urls.append(f'  <url><loc>{loc}</loc>{news_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>')
     for f in ("llms.txt", "llms-full.txt"):
         lm = _lastmod(f)
         lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
@@ -650,6 +1161,10 @@ def main():
     out_dir.mkdir(exist_ok=True)
     zh_dir = ROOT / "zh" / "product"
     zh_dir.mkdir(parents=True, exist_ok=True)
+    ru_dir = ROOT / "ru" / "product"
+    ru_dir.mkdir(parents=True, exist_ok=True)
+    ko_dir = ROOT / "ko" / "product"
+    ko_dir.mkdir(parents=True, exist_ok=True)
 
     seen = {}
     for p in products:
@@ -659,11 +1174,13 @@ def main():
         seen[slug] = p["name"]
         (out_dir / f"{slug}.html").write_text(page_html(p, products), encoding="utf-8")
         (zh_dir / f"{slug}.html").write_text(page_html_zh(p, products), encoding="utf-8")
+        (ru_dir / f"{slug}.html").write_text(page_html_ru(p, products), encoding="utf-8")
+        (ko_dir / f"{slug}.html").write_text(page_html_ko(p, products), encoding="utf-8")
 
     (ROOT / "sitemap.xml").write_text(sitemap_xml(products), encoding="utf-8")
 
-    print(f"Generated {len(products)} product pages in product/ and zh/product/")
-    print(f"Regenerated sitemap.xml ({len(products)} product URLs + zh)")
+    print(f"Generated {len(products)} product pages in product/, zh/product/, ru/product/ and ko/product/")
+    print(f"Regenerated sitemap.xml ({len(products)} product URLs + zh + ru + ko)")
 
 
 if __name__ == "__main__":

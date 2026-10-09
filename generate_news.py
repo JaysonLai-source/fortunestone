@@ -1,0 +1,220 @@
+"""
+Generate static HTML pages for news articles from news-list.json + docx files.
+Output: news/{id}.html for every news item, plus a regenerated sitemap.xml.
+The article body (converted from .docx via mammoth) is embedded directly in the
+HTML so search engines and AI crawlers can read it.
+"""
+import json
+from pathlib import Path
+
+import mammoth
+
+import generate_products
+
+ROOT = Path(__file__).parent.resolve()
+BASE = generate_products.BASE
+esc = generate_products.esc
+NEWS_DIR = ROOT / "news"
+
+
+def news_content_html(docx_rel):
+    """Convert a docx (path relative to ROOT) to HTML via mammoth.
+
+    Returns the HTML fragment, or '' if the file is missing/unreadable.
+    """
+    if not docx_rel:
+        return ""
+    docx_path = ROOT / docx_rel
+    if not docx_path.is_file():
+        return ""
+    try:
+        with open(docx_path, "rb") as f:
+            result = mammoth.convert_to_html(f)
+        return result.value
+    except Exception as e:
+        print(f"[news] mammoth failed for {docx_rel}: {e!r}")
+        return ""
+
+
+def _article_schema(item, url):
+    return {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": item.get("title", ""),
+        "description": item.get("summary", ""),
+        "datePublished": item.get("date", ""),
+        "articleSection": item.get("tag", "News"),
+        "mainEntityOfPage": url,
+        "author": {
+            "@type": "Organization",
+            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
+            "url": BASE + "/",
+        },
+    }
+
+
+def _breadcrumb_schema(item, url):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "News", "item": BASE + "/news.html"},
+            {"@type": "ListItem", "position": 3, "name": item.get("title", ""), "item": url},
+        ],
+    }
+
+
+def page_html(item, content_html):
+    nid = item["id"]
+    title = item.get("title", "")
+    date = item.get("date", "")
+    summary = item.get("summary", "")
+    tag = item.get("tag", "News")
+    image = item.get("image", "")
+    url = f"{BASE}/news/{nid}.html"
+
+    og_image = f"{BASE}/{image}" if image else f"{BASE}/images/logo-icon.png"
+    img_tag = ""
+    if image:
+        img_tag = (
+            f'<img src="../{esc(image)}" alt="{esc(title)}" '
+            f'onerror="this.style.display=\'none\'" style="width:100%;max-height:420px;object-fit:cover;border-radius:10px;margin-bottom:20px">'
+        )
+
+    body = content_html if content_html else (
+        '<p style="color:#9CA3AF;text-align:center;padding:40px">The full article is being prepared. '
+        'Please check back soon, or contact us for the document.</p>'
+    )
+
+    schema = json.dumps(
+        [_breadcrumb_schema(item, url), _article_schema(item, url)],
+        ensure_ascii=False,
+        indent=2,
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(title)} | Fortune Stone News</title>
+<link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
+<meta name="description" content="{esc(summary)}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
+<link rel="stylesheet" href="../css/style.css?v=8">
+
+<meta property="og:title" content="{esc(title)} | Fortune Stone News">
+<meta property="og:description" content="{esc(summary)}">
+<meta property="og:image" content="{og_image}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)} | Fortune Stone News">
+<meta name="twitter:description" content="{esc(summary)}">
+<meta name="twitter:image" content="{og_image}">
+
+<script type="application/ld+json">{schema}</script>
+</head>
+<body>
+
+<main class="page-main">
+
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../products.html">Products</a></li>
+        <li><a href="../certificates.html">Certificates</a></li>
+        <li><a href="../applications.html">Applications</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../factory.html">Factory</a></li>
+        <li><a href="../news.html" class="active">News</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="section" style="padding-top:32px;padding-bottom:32px">
+  <div class="container" style="max-width:860px">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../news.html">News</a> / <span>{esc(title)}</span></div>
+
+    <article>
+      <h1 style="font-size:1.9rem;line-height:1.35;margin:16px 0 12px">{esc(title)}</h1>
+      <div class="blog-date" style="margin-bottom:20px">{date} &middot; <span class="blog-tag">{esc(tag)}</span></div>
+      {img_tag}
+      <div class="news-article">{body}</div>
+    </article>
+
+    <div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap">
+      <a href="../news.html" class="btn btn-outline-dark btn-lg">&larr; Back to News</a>
+      <a href="../contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+    </div>
+  </div>
+</div>
+
+<section class="cta-bar">
+  <div class="container">
+    <h2>Stay Updated on Flexible Stone</h2>
+    <p>New articles about product innovations, installation techniques, and project case studies.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">Contact Us &rarr;</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>Chat with us on WhatsApp</h4>
+  <p>Get quick answers about products, pricing, and samples.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
+</div>
+
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>
+"""
+
+
+def main():
+    news_list = json.loads((NEWS_DIR / "news-list.json").read_text(encoding="utf-8"))
+    NEWS_DIR.mkdir(exist_ok=True)
+    for item in news_list:
+        content_html = news_content_html(item.get("docx", ""))
+        (NEWS_DIR / f"{item['id']}.html").write_text(page_html(item, content_html), encoding="utf-8")
+
+    # Rebuild sitemap so news detail pages are included (generate_products.sitemap_xml reads news-list.json too).
+    products = json.loads((ROOT / "data" / "products.json").read_text(encoding="utf-8"))
+    (ROOT / "sitemap.xml").write_text(generate_products.sitemap_xml(products), encoding="utf-8")
+
+    print(f"Generated {len(news_list)} news pages in news/ + regenerated sitemap.xml")
+
+
+if __name__ == "__main__":
+    main()

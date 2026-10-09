@@ -13,6 +13,7 @@
 <link rel="alternate" hreflang="en" href="https://www.fortuneflexiblestone.com/products.html">
 <link rel="alternate" hreflang="ru" href="https://www.fortuneflexiblestone.com/ru/products.html">
 <link rel="alternate" hreflang="zh" href="https://www.fortuneflexiblestone.com/zh/products.html">
+<link rel="alternate" hreflang="ko" href="https://www.fortuneflexiblestone.com/ko/products.html">
 <link rel="alternate" hreflang="x-default" href="https://www.fortuneflexiblestone.com/products.html">
 <link rel="stylesheet" href="../css/style.css?v=8">
 <script type="application/ld+json" id="productlist-schema">
@@ -96,7 +97,7 @@
     <div class="filter-tabs">
       <button class="filter-tab active" data-filter="all">全部系列</button>
       <button class="filter-tab" data-filter="star">热销 (12)</button>
-      <button class="filter-tab" data-filter="travertine">洞石 (32)</button>
+      <button class="filter-tab" data-filter="travertine">洞石 (35)</button>
       <button class="filter-tab" data-filter="texture">纹理合集 (30)</button>
     </div>
 
@@ -232,6 +233,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const bestsellerTab = document.querySelector('.filter-tab[data-filter="star"]');
       if (bestsellerTab) bestsellerTab.textContent = hot.length > 0 ? `热销 (${hot.length})` : '热销';
+      const travertineTab = document.querySelector('.filter-tab[data-filter="travertine"]');
+      if (travertineTab) travertineTab.textContent = `洞石 (${products.filter(p => p.category === 'travertine').length})`;
+      const textureTab = document.querySelector('.filter-tab[data-filter="texture"]');
+      if (textureTab) textureTab.textContent = `纹理合集 (${products.filter(p => p.category === 'texture').length})`;
 
       document.getElementById('all-products').innerHTML = products.map(renderProductCard).join('');
 

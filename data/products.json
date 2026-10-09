@@ -33,7 +33,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "라임스톤 MC01 GR01",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-01 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк MC01 GR01"
   },
   {
     "id": "product-02",
@@ -69,7 +73,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "라임스톤 MC02 GR02",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-02 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк MC02 GR02"
   },
   {
     "id": "product-03",
@@ -105,7 +113,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "라임스톤 MC03 GR03",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-03 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк MC03 GR03"
   },
   {
     "id": "product-04",
@@ -141,7 +153,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "라임스톤 MC04 GR04",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-04 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк MC04 GR04"
   },
   {
     "id": "product-05",
@@ -177,7 +193,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "리치 FZ-02GZMB GR05",
+    "categoryLabelKo": "리치 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-05 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Личи FZ-02GZMB GR05"
   },
   {
     "id": "product-06",
@@ -213,7 +233,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "리치 FZ-02 GR06",
+    "categoryLabelKo": "리치 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-06 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Личи FZ-02 GR06"
   },
   {
     "id": "product-07",
@@ -249,7 +273,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "리치 TR-112 GR07",
+    "categoryLabelKo": "리치 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-07 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Личи TR-112 GR07"
   },
   {
     "id": "product-08",
@@ -285,7 +313,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "리치 TR-122 GR08",
+    "categoryLabelKo": "리치 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-08 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Личи TR-122 GR08"
   },
   {
     "id": "product-09",
@@ -321,7 +353,11 @@
         "size": "1200×3000mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "슬레이트 화이트 GR09",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-09 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сланец белый GR09"
   },
   {
     "id": "product-10",
@@ -357,7 +393,11 @@
         "size": "1200×3000mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "데이사이트 화이트 GR10",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-10 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Дацит белый GR10"
   },
   {
     "id": "product-11",
@@ -393,7 +433,11 @@
         "size": "1200×3000mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "라임스톤 화이트 GR11",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-11 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк белый GR11"
   },
   {
     "id": "product-12",
@@ -429,7 +473,11 @@
         "size": "1200×3000mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "트래버틴 화이트 GR12",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-12 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин белый GR12"
   },
   {
     "id": "product-13",
@@ -465,7 +513,11 @@
         "size": "1200×3000mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "리치 화이트 GR13",
+    "categoryLabelKo": "리치 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-13 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Личи белый GR13"
   },
   {
     "id": "product-14",
@@ -501,7 +553,11 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "라임스톤 TX34 GR14",
+    "categoryLabelKo": "라임스톤 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-14 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк TX34 GR14"
   },
   {
     "id": "product-15",
@@ -537,7 +593,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-04 GR15",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-15 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-04 GR15"
   },
   {
     "id": "product-16",
@@ -573,7 +633,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-09 GR16",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-16 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-09 GR16"
   },
   {
     "id": "product-17",
@@ -609,7 +673,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-14 GR17",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-17 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-14 GR17"
   },
   {
     "id": "product-18",
@@ -645,7 +713,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-26 GR18",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-18 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-26 GR18"
   },
   {
     "id": "product-19",
@@ -681,7 +753,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "슬레이트 TR-55 GR19",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-19 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сланец TR-55 GR19"
   },
   {
     "id": "product-20",
@@ -717,7 +793,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "슬레이트 TR-54 GR20",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-20 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сланец TR-54 GR20"
   },
   {
     "id": "product-21",
@@ -753,7 +833,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "슬레이트 TR-64 GR21",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-21 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сланец TR-64 GR21"
   },
   {
     "id": "product-22",
@@ -789,7 +873,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "슬레이트 TR-68 GR22",
+    "categoryLabelKo": "슬레이트 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-22 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сланец TR-68 GR22"
   },
   {
     "id": "product-23",
@@ -817,7 +905,11 @@
         "size": "600×1200mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "우드 텍스처 MR-01 GR23",
+    "categoryLabelKo": "우드 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-23 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Дерево MR-01 GR23"
   },
   {
     "id": "product-24",
@@ -845,7 +937,11 @@
         "size": "600×1200mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "우드 텍스처 MR-05 GR24",
+    "categoryLabelKo": "우드 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-24 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Дерево MR-05 GR24"
   },
   {
     "id": "product-25",
@@ -873,7 +969,11 @@
         "size": "600×1200mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "우드 텍스처 MR-06 GR25",
+    "categoryLabelKo": "우드 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-25 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Дерево MR-06 GR25"
   },
   {
     "id": "product-26",
@@ -909,7 +1009,11 @@
         "size": "1200×3000mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "플로어링 라임스톤 MR-121 GR26",
+    "categoryLabelKo": "우드 텍스처",
+    "descriptionKo": "베스트셀러 시리즈 — GR-26 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Известняк напольный MR-121 GR26"
   },
   {
     "id": "product-27",
@@ -937,7 +1041,11 @@
         "size": "1200×2400mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "브릭 02 GR27",
+    "categoryLabelKo": "브릭 패턴",
+    "descriptionKo": "베스트셀러 시리즈 — GR-27 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Кирпич 02 GR27"
   },
   {
     "id": "product-28",
@@ -965,7 +1073,11 @@
         "size": "1200×2400mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "브릭 01 GR28",
+    "categoryLabelKo": "브릭 패턴",
+    "descriptionKo": "베스트셀러 시리즈 — GR-28 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Кирпич 01 GR28"
   },
   {
     "id": "product-29",
@@ -993,7 +1105,11 @@
         "size": "1200×2400mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "브릭 04 GR29",
+    "categoryLabelKo": "브릭 패턴",
+    "descriptionKo": "베스트셀러 시리즈 — GR-29 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Кирпич 04 GR29"
   },
   {
     "id": "product-30",
@@ -1021,7 +1137,11 @@
         "size": "1200×2400mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "브릭 03 GR30",
+    "categoryLabelKo": "브릭 패턴",
+    "descriptionKo": "베스트셀러 시리즈 — GR-30 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Кирпич 03 GR30"
   },
   {
     "id": "product-31",
@@ -1057,7 +1177,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-144 GR31",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-31 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-144 GR31"
   },
   {
     "id": "product-32",
@@ -1093,7 +1217,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 A-01 GR32",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-32 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин A-01 GR32"
   },
   {
     "id": "product-33",
@@ -1129,7 +1257,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 DTP02-2 GR33",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-33 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин DTP02-2 GR33"
   },
   {
     "id": "product-34",
@@ -1165,7 +1297,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 DTP02-1 GR34",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-34 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин DTP02-1 GR34"
   },
   {
     "id": "product-35",
@@ -1201,7 +1337,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-52 GR35",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-35 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-52 GR35"
   },
   {
     "id": "product-36",
@@ -1237,7 +1377,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-12 GR36",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-36 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-12 GR36"
   },
   {
     "id": "product-37",
@@ -1273,7 +1417,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-25 GR37",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-37 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-25 GR37"
   },
   {
     "id": "product-38",
@@ -1309,7 +1457,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-20 GR38",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-38 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-20 GR38"
   },
   {
     "id": "product-39",
@@ -1345,7 +1497,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-02 GR39",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-39 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-02 GR39"
   },
   {
     "id": "product-40",
@@ -1381,7 +1537,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-18 GR40",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-40 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-18 GR40"
   },
   {
     "id": "product-41",
@@ -1417,7 +1577,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-19 GR41",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-41 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-19 GR41"
   },
   {
     "id": "product-42",
@@ -1453,7 +1617,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-16 GR42",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-42 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-16 GR42"
   },
   {
     "id": "product-43",
@@ -1489,7 +1657,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-11 GR43",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-43 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-11 GR43"
   },
   {
     "id": "product-44",
@@ -1525,7 +1697,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-39 GR44",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-44 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-39 GR44"
   },
   {
     "id": "product-45",
@@ -1561,7 +1737,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-28 GR45",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-45 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-28 GR45"
   },
   {
     "id": "product-46",
@@ -1597,7 +1777,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-33 GR46",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-46 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-33 GR46"
   },
   {
     "id": "product-47",
@@ -1633,7 +1817,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-37 GR47",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-47 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-37 GR47"
   },
   {
     "id": "product-48",
@@ -1669,7 +1857,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-03 GR48",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-48 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-03 GR48"
   },
   {
     "id": "product-49",
@@ -1705,7 +1897,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-49 GR49",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-49 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-49 GR49"
   },
   {
     "id": "product-50",
@@ -1741,7 +1937,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-34 GR50",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-50 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-34 GR50"
   },
   {
     "id": "product-51",
@@ -1777,7 +1977,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-30 GR51",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-51 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-30 GR51"
   },
   {
     "id": "product-52",
@@ -1813,7 +2017,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-203 GR52",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-52 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-203 GR52"
   },
   {
     "id": "product-53",
@@ -1849,7 +2057,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-164 GR53",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-53 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-164 GR53"
   },
   {
     "id": "product-54",
@@ -1885,7 +2097,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-33-1 GR54",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-54 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-33-1 GR54"
   },
   {
     "id": "product-55",
@@ -1921,7 +2137,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-21 GR55",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-55 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-21 GR55"
   },
   {
     "id": "product-56",
@@ -1957,7 +2177,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-06 GR56",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-56 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-06 GR56"
   },
   {
     "id": "product-57",
@@ -1993,7 +2217,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-141 GR57",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-57 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-141 GR57"
   },
   {
     "id": "product-58",
@@ -2029,7 +2257,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-13 GR58",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-58 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-13 GR58"
   },
   {
     "id": "product-59",
@@ -2065,7 +2297,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-29 GR59",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-59 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-29 GR59"
   },
   {
     "id": "product-60",
@@ -2101,7 +2337,11 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "트래버틴 TR-08 GR60",
+    "categoryLabelKo": "트래버틴 텍스처",
+    "descriptionKo": "트래버틴 텍스처 — GR-60 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Травертин TR-08 GR60"
   },
   {
     "id": "product-61",
@@ -2137,7 +2377,11 @@
         "size": "1200×3000mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "샌드 패널 02 GR61",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-61 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Песчаная панель 02 GR61"
   },
   {
     "id": "product-62",
@@ -2173,7 +2417,11 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "시멘트 보드 02 GR62",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-62 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Цементная плита 02 GR62"
   },
   {
     "id": "product-63",
@@ -2201,7 +2449,11 @@
         "size": "600×1200mm",
         "price": 8.46
       }
-    ]
+    ],
+    "nameKo": "트래버틴 모자이크 01 GR63",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-63 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Мозаика из травертина 01 GR63"
   },
   {
     "id": "product-64",
@@ -2229,7 +2481,11 @@
         "size": "600×1200mm",
         "price": 8.46
       }
-    ]
+    ],
+    "nameKo": "트래버틴 모자이크 02 GR64",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-64 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Мозаика из травертина 02 GR64"
   },
   {
     "id": "product-65",
@@ -2261,7 +2517,11 @@
         "size": "1200×2400mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "라운드 라인 스톤 GR65",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-65 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Круглый линейный камень GR65"
   },
   {
     "id": "product-66",
@@ -2293,7 +2553,11 @@
         "size": "1200×2400mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "스퀘어 라인 스톤 GR66",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-66 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Квадратный линейный камень GR66"
   },
   {
     "id": "product-67",
@@ -2321,7 +2585,11 @@
         "size": "600×1200mm",
         "price": 8.46
       }
-    ]
+    ],
+    "nameKo": "스택드 스톤 화이트 GR67",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-67 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сложенный камень белый GR67"
   },
   {
     "id": "product-68",
@@ -2357,7 +2625,11 @@
         "size": "1200×3000mm",
         "price": 10.0
       }
-    ]
+    ],
+    "nameKo": "트래버틴 모자이크 화이트 GR68",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-68 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Мозаика из травертина белая GR68"
   },
   {
     "id": "product-69",
@@ -2389,7 +2661,11 @@
         "size": "1200×2400mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "클로스 패턴 라이트 옐로우 GR69",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-69 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Тканевый узор светло-жёлтый GR69"
   },
   {
     "id": "product-70",
@@ -2425,7 +2701,11 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "코스 그레인 슬레이트 골드스톤 마블 GR70",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-70 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Крупнозернистый сланец «Голдстоун» GR70"
   },
   {
     "id": "product-71",
@@ -2461,7 +2741,11 @@
         "size": "1200×3000mm",
         "price": 12.31
       }
-    ]
+    ],
+    "nameKo": "스타 문 스톤 길디드 GR71",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-71 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Камень «Звезда и луна» позолоченный GR71"
   },
   {
     "id": "product-72",
@@ -2493,13 +2777,17 @@
         "size": "1200×2400mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "웨이브 보드 시멘트 02 GR72",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-72 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Волнообразная цементная плита 02 GR72"
   },
   {
     "id": "product-73",
     "name": "Sawing wood texture-light yellow GR73",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-73 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2512,16 +2800,20 @@
     "image": "images/products/73.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-73. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "榉木纹 原木色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-73。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "쏘잉 우드 텍스처 라이트 옐로우 GR73",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-73 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Пиленая древесина светло-жёлтая GR73"
   },
   {
     "id": "product-74",
@@ -2549,7 +2841,11 @@
         "size": "600×1200mm",
         "price": 8.46
       }
-    ]
+    ],
+    "nameKo": "파이어크래커 텍스처 레드 GR74",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-74 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Текстура «петарды» красная GR74"
   },
   {
     "id": "product-75",
@@ -2581,13 +2877,17 @@
         "size": "1200×2400mm",
         "price": 11.54
       }
-    ]
+    ],
+    "nameKo": "폼드 알루미늄 실버 GR75",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-75 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Вспененный алюминий серебристый GR75"
   },
   {
     "id": "product-76",
     "name": "Linen weaving GR76",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-76 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2600,16 +2900,20 @@
     "image": "images/products/76.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-76. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "细麻编 浅米黄",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-76。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
         "price": 7.23
       }
-    ]
+    ],
+    "nameKo": "린넨 위빙 GR76",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-76 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Льняное плетение GR76"
   },
   {
     "id": "product-77",
@@ -2637,7 +2941,11 @@
         "size": "600×1200mm",
         "price": 11.54
       }
-    ]
+    ],
+    "nameKo": "스톤 슬래브 라이트 그레이 GR77",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-77 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Каменные плиты светло-серые GR77"
   },
   {
     "id": "product-78",
@@ -2665,7 +2973,11 @@
         "size": "600×1200mm",
         "price": 11.54
       }
-    ]
+    ],
+    "nameKo": "샌드스톤 모자이크 라이트 그레이 GR78",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-78 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Мозаика из песчаника светло-серая GR78"
   },
   {
     "id": "product-79",
@@ -2693,7 +3005,11 @@
         "size": "600×1200mm",
         "price": 6.92
       }
-    ]
+    ],
+    "nameKo": "리지 스톤 화이트 GR79",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-79 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Камень «гребень» белый GR79"
   },
   {
     "id": "product-80",
@@ -2721,13 +3037,17 @@
         "size": "600×1200mm",
         "price": 4.62
       }
-    ]
+    ],
+    "nameKo": "셰일 화이트 GR80",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-80 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Глинистый сланец белый GR80"
   },
   {
     "id": "product-81",
     "name": "Linen weaving (coarse)-white GR81",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-81 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2740,10 +3060,10 @@
     "image": "images/products/81.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-81. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "粗麻编 白色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-81。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
@@ -2757,13 +3077,17 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "린넨 위빙 코스 화이트 GR81",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-81 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Льняное плетение (грубое) белое GR81"
   },
   {
     "id": "product-82",
     "name": "Linen weaving (coarse)-yellow GR82",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-82 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2776,10 +3100,10 @@
     "image": "images/products/82.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-82. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "粗麻编 浅米黄",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-82。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
@@ -2793,13 +3117,17 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "린넨 위빙 코스 옐로우 GR82",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-82 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Льняное плетение (грубое) жёлтое GR82"
   },
   {
     "id": "product-83",
     "name": "Linen weaving (coarse)-grey GR83",
-    "category": "linen",
-    "categoryLabel": "Linen Weaving Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-83 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2812,10 +3140,10 @@
     "image": "images/products/83.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-83. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура льняного плетения",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "粗麻编 浅灰色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-83。轻质、耐用、易安装。",
-    "categoryLabelZh": "麻编纹理",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
@@ -2829,7 +3157,11 @@
         "size": "1200×3000mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "린넨 위빙 코스 그레이 GR83",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-83 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Льняное плетение (грубое) серое GR83"
   },
   {
     "id": "product-84",
@@ -2857,7 +3189,11 @@
         "size": "600×1200mm",
         "price": 6.92
       }
-    ]
+    ],
+    "nameKo": "뉴 라인 스톤 GR84",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-84 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Новый линейный камень GR84"
   },
   {
     "id": "product-85",
@@ -2893,7 +3229,11 @@
         "size": "1200×3000mm",
         "price": 8.46
       }
-    ]
+    ],
+    "nameKo": "시멘트 푸어링 보드 미디엄 그레이 GR85",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-85 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Цементная заливочная плита средне-серая GR85"
   },
   {
     "id": "product-86",
@@ -2921,7 +3261,11 @@
         "size": "600×1200mm",
         "price": 9.23
       }
-    ]
+    ],
+    "nameKo": "스플라이싱 트래버틴 GR86",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-86 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сращённый травертин GR86"
   },
   {
     "id": "product-87",
@@ -2957,13 +3301,17 @@
         "size": "1200×3000mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "램드 어스 슬래브 GR87",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-87 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Плита из утрамбованной земли GR87"
   },
   {
     "id": "product-88",
     "name": "Charred wood GR88",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-88 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -2976,10 +3324,10 @@
     "image": "images/products/88.webp",
     "featured": false,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-88. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "炭烧木 黑色",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-88。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
@@ -2993,7 +3341,11 @@
         "size": "1200×3000mm",
         "price": 7.69
       }
-    ]
+    ],
+    "nameKo": "차드 우드 GR88",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-88 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Обугленная древесина GR88"
   },
   {
     "id": "product-89",
@@ -3029,13 +3381,17 @@
         "size": "1200×3000mm",
         "price": 6.92
       }
-    ]
+    ],
+    "nameKo": "러프 페이스드 그래닛 GR89",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-89 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Шероховатый гранит GR89"
   },
   {
     "id": "product-90",
     "name": "Pine wood texture TR-121 GR90",
-    "category": "wood",
-    "categoryLabel": "Wood Texture",
+    "category": "texture",
+    "categoryLabel": "Texture Collection Series",
     "description": "Texture Collection Series — GR-90 flexible stone wall panel. Lightweight, durable, easy to install.",
     "specs": {
       "size": "1200×600mm",
@@ -3048,15 +3404,19 @@
     "image": "images/products/90.webp",
     "featured": true,
     "descriptionRu": "Коллекция текстур — гибкая каменная стеновая панель GR-90. Лёгкая, прочная, простая в монтаже.",
-    "categoryLabelRu": "Текстура дерева",
+    "categoryLabelRu": "Коллекция текстур",
     "nameZh": "松木纹 TR-121",
     "descriptionZh": "纹理合集系列 — 软瓷墙板 GR-90。轻质、耐用、易安装。",
-    "categoryLabelZh": "木纹",
+    "categoryLabelZh": "纹理合集系列",
     "prices": [
       {
         "size": "600×1200mm",
         "price": 6.15
       }
-    ]
+    ],
+    "nameKo": "파인 우드 텍스처 TR-121 GR90",
+    "categoryLabelKo": "텍스처 컬렉션 시리즈",
+    "descriptionKo": "텍스처 컬렉션 시리즈 — GR-90 플렉시블 스톤 벽재. 가볍고 내구성이 뛰어나며 시공이 간편합니다.",
+    "nameRu": "Сосновая древесина TR-121 GR90"
   }
 ]

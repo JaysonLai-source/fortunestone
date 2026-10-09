@@ -16,6 +16,7 @@
 <link rel="alternate" hreflang="en" href="https://www.fortuneflexiblestone.com/index.html">
 <link rel="alternate" hreflang="ru" href="https://www.fortuneflexiblestone.com/ru/index.html">
 <link rel="alternate" hreflang="zh" href="https://www.fortuneflexiblestone.com/zh/index.html">
+<link rel="alternate" hreflang="ko" href="https://www.fortuneflexiblestone.com/ko/index.html">
 <link rel="alternate" hreflang="x-default" href="https://www.fortuneflexiblestone.com/index.html">
 <link rel="preload" as="image" href="../images/bg/hero-bg.jpg">
 <link rel="stylesheet" href="../css/style.css?v=8">
@@ -309,14 +310,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const hot = products.filter(p => p.featured).slice(0, 6);
       const grid = document.getElementById('hot-products');
       grid.innerHTML = hot.map(p => `
-        <a href="../product/${slugify(p.name)}.html" class="product-card">
+        <a href="product/${slugify(p.name)}.html" class="product-card">
           <div class="product-img">
-            <img src="../${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+            <img src="../${p.image}" alt="${p.nameRu || p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
             ${priceTag(p, 'м²')}
           </div>
           <div class="product-info">
-            <h3>${p.name}</h3>
-            <p>${p.description}</p>
+            <h3>${p.nameRu || p.name}</h3>
+            <p>${p.descriptionRu || p.description}</p>
             <div class="product-actions">
               <span class="btn btn-outline-dark btn-sm">Подробнее →</span>
             </div>

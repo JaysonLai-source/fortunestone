@@ -13,6 +13,7 @@
 <link rel="alternate" hreflang="en" href="https://www.fortuneflexiblestone.com/products.html">
 <link rel="alternate" hreflang="ru" href="https://www.fortuneflexiblestone.com/ru/products.html">
 <link rel="alternate" hreflang="zh" href="https://www.fortuneflexiblestone.com/zh/products.html">
+<link rel="alternate" hreflang="ko" href="https://www.fortuneflexiblestone.com/ko/products.html">
 <link rel="alternate" hreflang="x-default" href="https://www.fortuneflexiblestone.com/products.html">
 <link rel="stylesheet" href="../css/style.css?v=8">
 <script type="application/ld+json" id="productlist-schema">
@@ -96,7 +97,7 @@
     <div class="filter-tabs">
       <button class="filter-tab active" data-filter="all">Все серии</button>
       <button class="filter-tab" data-filter="star">Хиты продаж (12)</button>
-      <button class="filter-tab" data-filter="travertine">Травертин (32)</button>
+      <button class="filter-tab" data-filter="travertine">Травертин (35)</button>
       <button class="filter-tab" data-filter="texture">Коллекция текстур (30)</button>
     </div>
 
@@ -191,14 +192,14 @@ function buildOffers(p) {
 
 function renderProductCard(p) {
   return `
-    <a href="../product/${slugify(p.name)}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
+    <a href="product/${slugify(p.name)}.html" class="product-card" data-category="${p.category}" data-featured="${p.featured}">
       <div class="product-img">
-        <img src="../${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
+        <img src="../${p.image}" alt="${p.nameRu || p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
         ${p.featured ? '<span class="hot-tag">HOT</span>' : ''}
         ${priceTag(p, 'м²')}
       </div>
       <div class="product-info">
-        <h3>${p.name}</h3>
+        <h3>${p.nameRu || p.name}</h3>
         <p>${p.descriptionRu || p.description}</p>
         <div class="product-actions">
           <span class="btn btn-outline-dark btn-sm">Подробнее →</span>
@@ -220,10 +221,10 @@ document.addEventListener('DOMContentLoaded', () => {
         'url':'https://www.fortuneflexiblestone.com/ru/products.html',
         'numberOfItems':products.length,
         'itemListElement':products.map((p,i) => {
-          const item = {'@type':'Product','@id':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','name':p.name,'description':p.description,'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':p.categoryLabel};
+          const item = {'@type':'Product','@id':'https://www.fortuneflexiblestone.com/ru/product/' + slugify(p.name) + '.html','name':(p.nameRu || p.name),'description':(p.descriptionRu || p.description),'image':'https://www.fortuneflexiblestone.com/' + p.image,'category':(p.categoryLabelRu || p.categoryLabel)};
           const off = buildOffers(p);
           if (off) item.offers = off;
-          return {'@type':'ListItem','position':i+1,'url':'https://www.fortuneflexiblestone.com/product/' + slugify(p.name) + '.html','item':item};
+          return {'@type':'ListItem','position':i+1,'url':'https://www.fortuneflexiblestone.com/ru/product/' + slugify(p.name) + '.html','item':item};
         })
       };
       document.getElementById('productlist-schema').textContent = JSON.stringify(schema);
@@ -234,6 +235,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const bestsellerTab = document.querySelector('.filter-tab[data-filter="star"]');
       if (bestsellerTab) bestsellerTab.textContent = hot.length > 0 ? `Хиты продаж (${hot.length})` : 'Хиты продаж';
+      const travertineTab = document.querySelector('.filter-tab[data-filter="travertine"]');
+      if (travertineTab) travertineTab.textContent = `Травертин (${products.filter(p => p.category === 'travertine').length})`;
+      const textureTab = document.querySelector('.filter-tab[data-filter="texture"]');
+      if (textureTab) textureTab.textContent = `Коллекция текстур (${products.filter(p => p.category === 'texture').length})`;
 
       document.getElementById('all-products').innerHTML = products.map(renderProductCard).join('');
 

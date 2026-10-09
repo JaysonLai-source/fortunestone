@@ -75,19 +75,22 @@ document.addEventListener('DOMContentLoaded', () => {
     let base = path;
     if (path.startsWith('/ru/')) { cur = 'ru'; base = path.slice(3); }
     else if (path.startsWith('/zh/')) { cur = 'zh'; base = path.slice(3); }
+    else if (path.startsWith('/ko/')) { cur = 'ko'; base = path.slice(3); }
     if (base === '' || base === '/') base = '/index.html';
     const enUrl = base;
     const ruUrl = '/ru' + base;
     const zhUrl = '/zh' + base;
+    const koUrl = '/ko' + base;
     const langs = [
       { code: 'EN', url: enUrl, active: cur === 'en' },
       { code: 'RU', url: ruUrl, active: cur === 'ru' },
-      { code: '中文', url: zhUrl, active: cur === 'zh' }
+      { code: '中文', url: zhUrl, active: cur === 'zh' },
+      { code: '한국어', url: koUrl, active: cur === 'ko' }
     ];
     const li = document.createElement('li');
     li.className = 'lang-switch-wrap';
-    li.innerHTML = '<button class="lang-btn" type="button" aria-label="切换语言">🌐 <span>' +
-      (cur === 'en' ? 'EN' : cur === 'ru' ? 'RU' : '中文') + '</span></button>' +
+    li.innerHTML = '<button class="lang-btn" type="button" aria-label="언어 변경">🌐 <span>' +
+      (cur === 'en' ? 'EN' : cur === 'ru' ? 'RU' : cur === 'zh' ? '中文' : '한국어') + '</span></button>' +
       '<ul class="lang-dropdown">' +
       langs.map(l => '<li><a href="' + l.url + '"' + (l.active ? ' class="active"' : '') + '>' + l.code + '</a></li>').join('') +
       '</ul>';

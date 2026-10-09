@@ -9,7 +9,6 @@ import json
 import os
 import re
 import urllib.parse
-import email.parser
 from pathlib import Path
 from io import BytesIO
 import mimetypes
@@ -199,19 +198,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if not boundary_match:
             return None, None
         boundary = boundary_match.group(1).strip('"')
-        msg = email.parser.BytesParser().parsebytes(
-            b'Content-Type: multipart/form-data; boundary="' + boundary.encode() + b'"\r\n\r\n' + raw
-        )
-        filename = None
-        filedata = None
-        for part in msg.walk():
-            cd = part.get('Content-Disposition', '')
-            if 'filename=' in cd:
-                m = re.search(r'filename="?([^";\r\n]+)"?', cd)
-                if m:
-                    filename = m.group(1)
-                    filedata = part.get_payload(decode=True)
-                    break
+        # Browsers send the filename UTF-8 encoded inside Content-Disposition.
+        m = re.search(rb'filename="([^"]*)"', raw) or re.search(rb'filename=([^;\r\n]+)', raw)
+        if not m:
+            return None, None
+        filename = m.group(1).decode('utf-8', 'replace').strip().strip('"')
+        # File content: bytes between the first blank line after the filename
+        # header and the closing boundary delimiter.
+        header_end = raw.find(b'\r\n\r\n', m.end())
+        if header_end == -1:
+            return None, None
+        body_start = header_end + 4
+        delim = b'--' + boundary.encode('utf-8')
+        body_end = raw.find(delim, body_start)
+        filedata = raw[body_start:body_end] if body_end != -1 else raw[body_start:]
+        if filedata.endswith(b'\r\n'):
+            filedata = filedata[:-2]
         return filename, filedata
 
     def _regenerate_products(self):
@@ -220,6 +222,13 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             generate_products.main()
         except BaseException as e:
             print(f'[API] regenerate products failed: {e!r}')
+
+    def _regenerate_news(self):
+        try:
+            import generate_news
+            generate_news.main()
+        except BaseException as e:
+            print(f'[API] regenerate news failed: {e!r}')
 
     # ── GET API ──
     def handle_api_get(self, p):
@@ -379,6 +388,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 target.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
                 if fname == 'data/products.json':
                     self._regenerate_products()
+                elif fname == 'news/news-list.json':
+                    self._regenerate_news()
                 return self.json(200, {'ok': True, 'file': fname})
             except ValueError as e:
                 return self.json(403, {'error': str(e)})
