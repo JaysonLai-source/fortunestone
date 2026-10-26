@@ -37,12 +37,13 @@ def news_content_html(docx_rel):
 
 
 def _article_schema(item, url):
-    return {
+    date = item.get("date", "")
+    schema = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": item.get("title", ""),
         "description": item.get("summary", ""),
-        "datePublished": item.get("date", ""),
+        "datePublished": date,
         "articleSection": item.get("tag", "News"),
         "mainEntityOfPage": url,
         "author": {
@@ -54,7 +55,15 @@ def _article_schema(item, url):
             "name": "Guangdong Fortune Stone New Materials Co., Ltd",
             "url": BASE + "/",
         },
+        "copyrightHolder": {
+            "@type": "Organization",
+            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
+        },
+        "isAccessibleForFree": True,
     }
+    if date:
+        schema["copyrightYear"] = date[:4]
+    return schema
 
 
 def _breadcrumb_schema(item, url):
@@ -77,6 +86,7 @@ def page_html(item, content_html):
     tag = item.get("tag", "News")
     image = item.get("image", "")
     url = f"{BASE}/news/{nid}.html"
+    year = date[:4] if date else ""
 
     og_image = f"{BASE}/{image}" if image else f"{BASE}/images/logo-icon.png"
     img_tag = ""
@@ -159,6 +169,11 @@ def page_html(item, content_html):
       {img_tag}
       <div class="news-article">{body}</div>
     </article>
+
+    <div class="article-original-notice" style="margin-top:28px;padding:14px 16px;background:#f8fafc;border-left:3px solid #1e3a5f;border-radius:8px;color:#4a5568;font-size:0.9rem;line-height:1.7">
+      <strong>Original Content Notice</strong><br>
+      This article is original content written in-house by the Fortune Stone editorial team (Guangdong Fortune Stone New Materials Co., Ltd). Copyright &copy; {year} &mdash; all rights reserved. Unauthorized reproduction is prohibited.
+    </div>
 
     <div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap">
       <a href="../news.html" class="btn btn-outline-dark btn-lg">&larr; Back to News</a>
