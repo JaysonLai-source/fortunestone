@@ -27,6 +27,12 @@
 - Русский (Russian): https://www.fortuneflexiblestone.com/ru/index.html
 - 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/index.html
 
+## Language-specific llms.txt
+- English: https://www.fortuneflexiblestone.com/llms.txt
+- 中文 (Chinese): https://www.fortuneflexiblestone.com/zh/llms.txt
+- Русский (Russian): https://www.fortuneflexiblestone.com/ru/llms.txt
+- 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/llms.txt
+
 ## Core Advantages
 1. Factory-direct supply — no middlemen
 2. In-house R&D lab for custom texture development
