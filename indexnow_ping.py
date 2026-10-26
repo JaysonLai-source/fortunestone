@@ -57,9 +57,13 @@ def submit(urls):
             with urllib.request.urlopen(req, timeout=30) as resp:
                 print(f"  {ep} -> {resp.status}")
         except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", "ignore")[:200]
-            print(f"  {ep} -> HTTP {e.code} {body}")
-            # 202 means the key is being verified for the first time (still OK).
+            body = e.read().decode("utf-8", "ignore")
+            print(f"  {ep} -> HTTP {e.code} {body[:120]}")
+            # 200=accepted, 202=key verifying, 403+SiteVerificationNotCompleted=
+            # key file just went live but not yet verified (first deploy only).
+            if e.code == 403 and "SiteVerificationNotCompleted" in body:
+                print("    (key not yet verified — resolves on next deploy, or register the key in Bing Webmaster)")
+                continue
             ok = ok and e.code in (200, 202)
         except Exception as e:
             print(f"  {ep} -> ERROR {e!r}")
