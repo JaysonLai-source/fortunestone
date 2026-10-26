@@ -8,11 +8,33 @@ Output: product/{slug}.html for every product, plus a regenerated sitemap.xml.
 import json
 import re
 from datetime import datetime
+from functools import lru_cache
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).parent.resolve()
 BASE = "https://www.fortuneflexiblestone.com"
 ORG_ID = BASE + "/#organization"
+
+
+@lru_cache(maxsize=None)
+def _image_dims(rel_path):
+    """Return (width, height) for a local image, or None if unreadable."""
+    try:
+        with Image.open(ROOT / rel_path) as im:
+            return im.size
+    except Exception:
+        return None
+
+
+def _image_object(p):
+    """ImageObject with real dimensions so AI/vision models understand the image."""
+    url = BASE + "/" + p["image"]
+    dims = _image_dims(p["image"])
+    if dims:
+        return {"@type": "ImageObject", "url": url, "width": dims[0], "height": dims[1]}
+    return {"@type": "ImageObject", "url": url}
 
 SPEC_LABELS = {
     "size": "Size",
@@ -141,7 +163,7 @@ def product_schema(p, url):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p["name"],
-        "image": BASE + "/" + p["image"],
+        "image": _image_object(p),
         "description": p.get("description", ""),
         "brand": {"@type": "Brand", "name": "Fortune Stone"},
         "offers": {
@@ -183,7 +205,7 @@ def product_schema_zh(p, url):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p.get("nameZh") or p["name"],
-        "image": BASE + "/" + p["image"],
+        "image": _image_object(p),
         "description": p.get("descriptionZh") or p.get("description", ""),
         "brand": {"@type": "Brand", "name": "Fortune Stone"},
         "offers": {
@@ -225,7 +247,7 @@ def product_schema_ko(p, url):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p.get("nameKo") or p["name"],
-        "image": BASE + "/" + p["image"],
+        "image": _image_object(p),
         "description": p.get("descriptionKo") or p.get("description", ""),
         "brand": {"@type": "Brand", "name": "Fortune Stone"},
         "offers": {
@@ -267,7 +289,7 @@ def product_schema_ru(p, url):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p.get("nameRu") or p["name"],
-        "image": BASE + "/" + p["image"],
+        "image": _image_object(p),
         "description": p.get("descriptionRu") or p.get("description", ""),
         "brand": {"@type": "Brand", "name": "Fortune Stone"},
         "offers": {

@@ -52,8 +52,8 @@ def normalize_redirects(text):
 
 def main():
     files = sorted(ROOT.rglob("*.html")) + sorted(ROOT.rglob("*.xml"))
-    files += [ROOT / "llms.txt", ROOT / "zh" / "llms.txt",
-              ROOT / "ru" / "llms.txt", ROOT / "ko" / "llms.txt"]
+    files += [ROOT / "llms.txt", ROOT / "llms-full.txt",
+              ROOT / "zh" / "llms.txt", ROOT / "ru" / "llms.txt", ROOT / "ko" / "llms.txt"]
     changed = 0
     for f in files:
         if ".git" in f.parts or f.name == "admin.html":
