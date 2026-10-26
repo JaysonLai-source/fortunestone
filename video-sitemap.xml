@@ -12,7 +12,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/zh/index.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/zh/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-range-poster.jpg</video:thumbnail_loc>
       <video:title>浏览我们的纹理系列 — Fortune Stone</video:title>
@@ -23,7 +23,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ru/index.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ru/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-range-poster.jpg</video:thumbnail_loc>
       <video:title>Наша коллекция текстур — Fortune Stone</video:title>
@@ -34,7 +34,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ko/index.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ko/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-range-poster.jpg</video:thumbnail_loc>
       <video:title>다양한 텍스처를 만나보세요 — Fortune Stone</video:title>
@@ -45,7 +45,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/products.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/products</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-showcase-poster.jpg</video:thumbnail_loc>
       <video:title>Factory to Finished Interior — Fortune Stone</video:title>
@@ -72,7 +72,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/zh/products.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/zh/products</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-showcase-poster.jpg</video:thumbnail_loc>
       <video:title>从工厂到成品空间 — Fortune Stone</video:title>
@@ -99,7 +99,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ru/products.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ru/products</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-showcase-poster.jpg</video:thumbnail_loc>
       <video:title>От фабрики до готового интерьера — Fortune Stone</video:title>
@@ -126,7 +126,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ko/products.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ko/products</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/texture-showcase-poster.jpg</video:thumbnail_loc>
       <video:title>공장에서 완성된 인테리어까지 — Fortune Stone</video:title>
@@ -153,7 +153,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/factory.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/factory</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/factory-tour-poster.jpg</video:thumbnail_loc>
       <video:title>Factory Tour — Fortune Stone Flexible Stone Production</video:title>
@@ -164,7 +164,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/zh/factory.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/zh/factory</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/factory-tour-poster.jpg</video:thumbnail_loc>
       <video:title>工厂参观 — 鑫润石软瓷生产基地</video:title>
@@ -175,7 +175,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ru/factory.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ru/factory</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/factory-tour-poster.jpg</video:thumbnail_loc>
       <video:title>Экскурсия по фабрике — производство гибкого камня Fortune Stone</video:title>
@@ -186,7 +186,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://www.fortuneflexiblestone.com/ko/factory.html</loc>
+    <loc>https://www.fortuneflexiblestone.com/ko/factory</loc>
     <video:video>
       <video:thumbnail_loc>https://www.fortuneflexiblestone.com/videos/factory-tour-poster.jpg</video:thumbnail_loc>
       <video:title>공장 둘러보기 — 포춘 스톤 플렉시블 스톤 생산 기지</video:title>

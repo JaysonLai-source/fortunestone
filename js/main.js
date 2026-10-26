@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ── Current Page Active Nav ───────────────────────
-  const currentPath = location.pathname.split('/').pop() || 'index.html';
+  const currentPath = location.pathname.split('/').pop() || './';
   document.querySelectorAll('.nav-links a').forEach(link => {
     if (link.getAttribute('href') === currentPath) {
       link.classList.add('active');
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (path.startsWith('/ru/')) { cur = 'ru'; base = path.slice(3); }
     else if (path.startsWith('/zh/')) { cur = 'zh'; base = path.slice(3); }
     else if (path.startsWith('/ko/')) { cur = 'ko'; base = path.slice(3); }
-    if (base === '' || base === '/') base = '/index.html';
+    if (base === '' || base === '/') base = '/';
     const enUrl = base;
     const ruUrl = '/ru' + base;
     const zhUrl = '/zh' + base;
