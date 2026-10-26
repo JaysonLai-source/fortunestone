@@ -202,6 +202,53 @@ def page_html(item, content_html):
 """
 
 
+# ── News listing (news.html) static rendering ──────────────────
+
+NEWS_LANGS = {
+    "en": {"img_prefix": "", "link_prefix": "news/", "read_more": "Read More"},
+    "zh": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "阅读更多"},
+    "ru": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "Читать далее"},
+    "ko": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "더 읽기"},
+}
+
+
+def news_card_html(n, img_prefix, link_prefix, read_more):
+    image = n.get("image") or ""
+    title = n.get("title") or ""
+    summary = n.get("summary") or ""
+    date = n.get("date") or ""
+    tag = n.get("tag") or "News"
+    nid = n.get("id") or ""
+    if image:
+        img_tag = (
+            f'<img src="{img_prefix}{esc(image)}" alt="{esc(title)}" '
+            f'onerror="this.style.display=\'none\'" style="width:100%;height:100%;object-fit:cover">'
+        )
+    else:
+        img_tag = '<span style="font-size:2rem">📄</span>'
+    return (
+        f'<article class="blog-card">'
+        f'<div class="blog-img">{img_tag}</div>'
+        f'<div class="blog-body">'
+        f'<div class="blog-date">{esc(date)} · <span class="blog-tag">{esc(tag)}</span></div>'
+        f'<h3>{esc(title)}</h3>'
+        f'<p>{esc(summary)}</p>'
+        f'<a href="{link_prefix}{esc(nid)}.html" style="color:#00A0E9;font-weight:500;font-size:0.9rem">{esc(read_more)} →</a>'
+        f'</div>'
+        f'</article>'
+    )
+
+
+def render_news_listing(news_list):
+    for lang, cfg in NEWS_LANGS.items():
+        rel_dir = "" if lang == "en" else lang
+        path = ROOT / rel_dir / "news.html"
+        text = path.read_text(encoding="utf-8")
+        cards = "".join(news_card_html(n, **cfg) for n in news_list)
+        text = generate_products._fill_marker(text, "NEWS", cards)
+        path.write_text(text, encoding="utf-8")
+
+
 def main():
     news_list = json.loads((NEWS_DIR / "news-list.json").read_text(encoding="utf-8"))
     NEWS_DIR.mkdir(exist_ok=True)
@@ -209,11 +256,14 @@ def main():
         content_html = news_content_html(item.get("docx", ""))
         (NEWS_DIR / f"{item['id']}.html").write_text(page_html(item, content_html), encoding="utf-8")
 
+    render_news_listing(news_list)
+
     # Rebuild sitemap so news detail pages are included (generate_products.sitemap_xml reads news-list.json too).
     products = json.loads((ROOT / "data" / "products.json").read_text(encoding="utf-8"))
     (ROOT / "sitemap.xml").write_text(generate_products.sitemap_xml(products), encoding="utf-8")
 
     print(f"Generated {len(news_list)} news pages in news/ + regenerated sitemap.xml")
+    print(f"Static-rendered news cards into news.html (en/zh/ru/ko)")
 
 
 if __name__ == "__main__":

@@ -220,7 +220,7 @@
       <p class="section-subtitle">Our bestselling textures — trusted by architects and developers worldwide</p>
     </div>
     <div class="product-grid" id="hot-products">
-      <div style="text-align:center;padding:40px;color:#9CA3AF">Loading products...</div>
+      <!--HOT-START--><a href="product/limestone-mc01-gr01.html" class="product-card" data-category="limestone" data-featured="true"><div class="product-img"><img src="images/products/1.webp" alt="Limestone MC01 GR01" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">1.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Limestone MC01 GR01</h3><p>Bestseller Series — GR-01 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><a href="product/limestone-mc02-gr02.html" class="product-card" data-category="limestone" data-featured="true"><div class="product-img"><img src="images/products/2.webp" alt="Limestone MC02 GR02" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">2.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Limestone MC02 GR02</h3><p>Bestseller Series — GR-02 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><a href="product/limestone-mc03-gr03.html" class="product-card" data-category="limestone" data-featured="true"><div class="product-img"><img src="images/products/3.webp" alt="Limestone MC03 GR03" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">3.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Limestone MC03 GR03</h3><p>Bestseller Series — GR-03 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><a href="product/limestone-mc04-gr04.html" class="product-card" data-category="limestone" data-featured="true"><div class="product-img"><img src="images/products/4.webp" alt="Limestone MC04 GR04" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">4.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Limestone MC04 GR04</h3><p>Bestseller Series — GR-04 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><a href="product/litchi-fz-02gzmb-gr05.html" class="product-card" data-category="litchi" data-featured="true"><div class="product-img"><img src="images/products/5.webp" alt="Litchi FZ-02GZMB GR05" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">5.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Litchi FZ-02GZMB GR05</h3><p>Bestseller Series — GR-05 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><a href="product/litchi-fz-02-gr06.html" class="product-card" data-category="litchi" data-featured="true"><div class="product-img"><img src="images/products/6.webp" alt="Litchi FZ-02 GR06" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">6.webp</span><span class="price-tag">$5.38/m²</span></div><div class="product-info"><h3>Litchi FZ-02 GR06</h3><p>Bestseller Series — GR-06 flexible stone wall panel. Lightweight, durable, easy to install.</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">View Details →</span></div></div></a><!--HOT-END-->
     </div>
     <div class="text-center" style="margin-top:32px">
       <a href="products.html" class="btn btn-outline-dark">View All 90 Products →</a>
@@ -323,47 +323,5 @@
 </div>
 
 <script src="js/main.js?v=9" defer></script>
-<script>
-function slugify(name) {
-  let out = '';
-  for (const ch of (name || '').trim().toLowerCase()) {
-    out += (/[a-z0-9-]/.test(ch) ? ch : '-');
-  }
-  return out;
-}
-
-function priceTag(p, unit) {
-  const ps = (p.prices || []).map(x => parseFloat(x.price)).filter(x => !isNaN(x));
-  if (!ps.length) return '';
-  const m = Math.min(...ps);
-  return `<span class="price-tag">$${m.toFixed(2)}/${unit}</span>`;
-}
-document.addEventListener('DOMContentLoaded', () => {
-  fetch('data/products.json')
-    .then(r => r.json())
-    .then(products => {
-      const hot = products.filter(p => p.featured).slice(0, 6);
-      const grid = document.getElementById('hot-products');
-      grid.innerHTML = hot.map(p => `
-        <a href="product/${slugify(p.name)}.html" class="product-card">
-          <div class="product-img">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" style="width:100%;height:100%;object-fit:cover"><span class="product-img-name" style="display:none">${p.image.split('/').pop()}</span>
-            ${priceTag(p, 'm²')}
-          </div>
-          <div class="product-info">
-            <h3>${p.name}</h3>
-            <p>${p.description}</p>
-            <div class="product-actions">
-              <span class="btn btn-outline-dark btn-sm">View Details →</span>
-            </div>
-          </div>
-        </a>
-      `).join('');
-    })
-    .catch(() => {
-      document.getElementById('hot-products').innerHTML = '<div style="text-align:center;padding:40px;color:#9CA3AF">Product data will load when viewed through a web server.<br><small>Double-click start-preview.bat to preview.</small></div>';
-    });
-});
-</script>
 </body>
 </html>

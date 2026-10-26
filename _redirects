@@ -92,3 +92,10 @@
 
 # AI / LLM 发现文件（llms.txt 规范的回退路径）
 /.well-known/llms.txt /llms.txt 200
+
+# 404 修复：产品列表目录 + 双重语言路径
+/product/ /products.html 301
+/zh/ko/ /ko/ 301
+/zh/ko/* /ko/:splat 301
+/ru/ko/ /ko/ 301
+/ru/ko/* /ko/:splat 301

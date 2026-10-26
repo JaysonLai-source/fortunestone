@@ -1155,6 +1155,181 @@ def sitemap_xml(products):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
 
 
+# ─────────────────────────────────────────────────────────────
+# Listing pages (index.html / products.html) static rendering
+# Replaces the client-side fetch() rendering so crawlers/AI see
+# real <a href> URLs instead of `${slugify(p.name)}` template literals.
+# ─────────────────────────────────────────────────────────────
+
+LISTING_LANGS = {
+    "en": {"img_prefix": "", "suffix": "", "unit": "m²", "view": "View Details",
+           "read_more": "Read More", "tab_all": "All Series", "tab_star": "Bestseller",
+           "tab_travertine": "Travertine", "tab_texture": "Texture Collection",
+           "schema_name": "Flexible Stone Products", "heading_all": "All {n} Products",
+           "products_url": BASE + "/products.html", "product_url_prefix": "/product/"},
+    "zh": {"img_prefix": "../", "suffix": "Zh", "unit": "㎡", "view": "查看详情",
+           "read_more": "阅读更多", "tab_all": "全部系列", "tab_star": "热销",
+           "tab_travertine": "洞石", "tab_texture": "纹理合集",
+           "schema_name": "软瓷产品", "heading_all": "全部 {n} 款产品",
+           "products_url": BASE + "/zh/products.html", "product_url_prefix": "/zh/product/"},
+    "ru": {"img_prefix": "../", "suffix": "Ru", "unit": "м²", "view": "Подробнее",
+           "read_more": "Читать далее", "tab_all": "Все серии", "tab_star": "Хиты продаж",
+           "tab_travertine": "Травертин", "tab_texture": "Коллекция текстур",
+           "schema_name": "Продукция гибкого камня", "heading_all": "Все {n} продуктов",
+           "products_url": BASE + "/ru/products.html", "product_url_prefix": "/ru/product/"},
+    "ko": {"img_prefix": "../", "suffix": "Ko", "unit": "㎡", "view": "자세히 보기",
+           "read_more": "더 읽기", "tab_all": "전체 시리즈", "tab_star": "인기",
+           "tab_travertine": "트래버틴", "tab_texture": "텍스처 컬렉션",
+           "schema_name": "플렉시블 스톤 제품", "heading_all": "전체 {n}개 제품",
+           "products_url": BASE + "/ko/products.html", "product_url_prefix": "/ko/product/"},
+}
+
+
+def _loc(p, field, lang):
+    """Localized field with fallback to the English base field."""
+    suffix = LISTING_LANGS[lang]["suffix"]
+    if suffix:
+        return p.get(field + suffix) or p.get(field, "") or ""
+    return p.get(field, "") or ""
+
+
+def _min_price(p):
+    vals = [price for (_size, price) in product_prices(p)]
+    return min(vals) if vals else None
+
+
+def _price_tag(p, unit):
+    m = _min_price(p)
+    if m is None:
+        return ""
+    return f'<span class="price-tag">${m:.2f}/{unit}</span>'
+
+
+def _product_card(p, lang, with_hot):
+    cfg = LISTING_LANGS[lang]
+    slug = slugify(p.get("name", ""))
+    name = _loc(p, "name", lang)
+    desc = _loc(p, "description", lang)
+    image = p.get("image") or ""
+    img_base = image.split("/")[-1] if image else ""
+    featured = "true" if p.get("featured") else "false"
+    hot = '<span class="hot-tag">HOT</span>' if (with_hot and p.get("featured")) else ""
+    price = _price_tag(p, cfg["unit"])
+    return (
+        f'<a href="product/{slug}.html" class="product-card" data-category="{esc(p.get("category", ""))}" data-featured="{featured}">'
+        f'<div class="product-img">'
+        f'<img src="{cfg["img_prefix"]}{esc(image)}" alt="{esc(name)}" loading="lazy" decoding="async" '
+        f'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'" '
+        f'style="width:100%;height:100%;object-fit:cover">'
+        f'<span class="product-img-name" style="display:none">{esc(img_base)}</span>'
+        f'{hot}{price}'
+        f'</div>'
+        f'<div class="product-info">'
+        f'<h3>{esc(name)}</h3>'
+        f'<p>{esc(desc)}</p>'
+        f'<div class="product-actions">'
+        f'<span class="btn btn-outline-dark btn-sm">{esc(cfg["view"])} →</span>'
+        f'</div>'
+        f'</div>'
+        f'</a>'
+    )
+
+
+def _fill_marker(text, marker, content):
+    """Replace the content between <!--{marker}-START--> and <!--{marker}-END-->."""
+    start = f"<!--{marker}-START-->"
+    end = f"<!--{marker}-END-->"
+    pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
+    if not pattern.search(text):
+        raise SystemExit(f"Marker '{marker}' not found (expected {start} ... {end})")
+    return pattern.sub(lambda _m: start + content + end, text, count=1)
+
+
+def _itemlist_schema(products, lang):
+    cfg = LISTING_LANGS[lang]
+    items = []
+    for i, p in enumerate(products):
+        slug = slugify(p.get("name", ""))
+        item = {
+            "@type": "Product",
+            "@id": BASE + cfg["product_url_prefix"] + slug + ".html",
+            "name": _loc(p, "name", lang),
+            "description": _loc(p, "description", lang),
+            "image": BASE + "/" + (p.get("image") or ""),
+            "category": _loc(p, "categoryLabel", lang),
+        }
+        prices = product_prices(p)
+        if prices:
+            nums = [x[1] for x in prices]
+            item["offers"] = {
+                "@type": "AggregateOffer",
+                "priceCurrency": "USD",
+                "lowPrice": f"{min(nums):.2f}",
+                "highPrice": f"{max(nums):.2f}",
+                "offerCount": len(prices),
+                "availability": "https://schema.org/InStock",
+            }
+        items.append({
+            "@type": "ListItem",
+            "position": i + 1,
+            "url": BASE + cfg["product_url_prefix"] + slug + ".html",
+            "item": item,
+        })
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": cfg["schema_name"],
+        "url": cfg["products_url"],
+        "numberOfItems": len(products),
+        "itemListElement": items,
+    }
+    return json.dumps(schema, ensure_ascii=False, indent=2)
+
+
+def _replace_schema_block(text, json_str):
+    pattern = re.compile(
+        r'<script type="application/ld\+json" id="productlist-schema">.*?</script>',
+        re.DOTALL,
+    )
+    repl = f'<script type="application/ld+json" id="productlist-schema">\n{json_str}\n</script>'
+    return pattern.sub(repl, text, count=1)
+
+
+def _filter_tabs(products, lang):
+    cfg = LISTING_LANGS[lang]
+    n_star = sum(1 for p in products if p.get("featured"))
+    n_trav = sum(1 for p in products if p.get("category") == "travertine")
+    n_tex = sum(1 for p in products if p.get("category") == "texture")
+    tabs = [
+        ('<button class="filter-tab active" data-filter="all">{}</button>'.format(cfg["tab_all"])),
+        ('<button class="filter-tab" data-filter="star">{} ({})</button>'.format(cfg["tab_star"], n_star)),
+        ('<button class="filter-tab" data-filter="travertine">{} ({})</button>'.format(cfg["tab_travertine"], n_trav)),
+        ('<button class="filter-tab" data-filter="texture">{} ({})</button>'.format(cfg["tab_texture"], n_tex)),
+    ]
+    return "\n".join(tabs)
+
+
+def render_listing_pages(products):
+    """Static-render product cards + ItemList schema into index/products listing pages."""
+    featured = [p for p in products if p.get("featured")]
+    for lang in LISTING_LANGS:
+        rel_dir = "" if lang == "en" else lang
+        index_path = ROOT / rel_dir / "index.html"
+        products_path = ROOT / rel_dir / "products.html"
+
+        idx_text = index_path.read_text(encoding="utf-8")
+        idx_text = _fill_marker(idx_text, "HOT", "".join(_product_card(p, lang, with_hot=False) for p in featured[:6]))
+        index_path.write_text(idx_text, encoding="utf-8")
+
+        pr_text = products_path.read_text(encoding="utf-8")
+        pr_text = _fill_marker(pr_text, "HOT", "".join(_product_card(p, lang, with_hot=True) for p in featured))
+        pr_text = _fill_marker(pr_text, "ALL", "".join(_product_card(p, lang, with_hot=True) for p in products))
+        pr_text = _replace_schema_block(pr_text, _itemlist_schema(products, lang))
+        pr_text = _fill_marker(pr_text, "TABS", _filter_tabs(products, lang))
+        pr_text = _fill_marker(pr_text, "HEADING", LISTING_LANGS[lang]["heading_all"].format(n=len(products)))
+        products_path.write_text(pr_text, encoding="utf-8")
+
+
 def main():
     products = json.loads((ROOT / "data" / "products.json").read_text(encoding="utf-8"))
     out_dir = ROOT / "product"
@@ -1178,9 +1353,11 @@ def main():
         (ko_dir / f"{slug}.html").write_text(page_html_ko(p, products), encoding="utf-8")
 
     (ROOT / "sitemap.xml").write_text(sitemap_xml(products), encoding="utf-8")
+    render_listing_pages(products)
 
     print(f"Generated {len(products)} product pages in product/, zh/product/, ru/product/ and ko/product/")
     print(f"Regenerated sitemap.xml ({len(products)} product URLs + zh + ru + ko)")
+    print(f"Static-rendered product cards into index.html + products.html (en/zh/ru/ko)")
 
 
 if __name__ == "__main__":
