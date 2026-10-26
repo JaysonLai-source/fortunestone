@@ -105,5 +105,23 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
+User-agent: GrokBot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: GoogleOther-Image
+Allow: /
+
+User-agent: GoogleOther-Video
+Allow: /
+
+User-agent: ImagesiftBot
+Allow: /
+
 Sitemap: https://www.fortuneflexiblestone.com/sitemap.xml
 Sitemap: https://www.fortuneflexiblestone.com/video-sitemap.xml
