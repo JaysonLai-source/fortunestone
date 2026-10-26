@@ -10,7 +10,7 @@ echo ║   Fortune Stone - Deploy to Cloudflare       ║
 echo ╚══════════════════════════════════════════════╝
 echo.
 
-echo [1/6] Regenerating product pages...
+echo [1/7] Regenerating product pages...
 py generate_products.py
 if %errorlevel% neq 0 (
     echo [ERROR] Product page generation failed. Check that Python is installed.
@@ -18,7 +18,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [2/6] Regenerating news pages...
+echo [2/7] Regenerating news pages...
 py generate_news.py
 if %errorlevel% neq 0 (
     echo [ERROR] News page generation failed.
@@ -26,19 +26,27 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
+echo [3/7] Generating video sitemap...
+py generate_video_sitemap.py
+if %errorlevel% neq 0 (
+    echo [ERROR] Video sitemap generation failed.
+    pause
+    exit /b 1
+)
+
 echo.
-echo [3/6] Checking git status...
+echo [4/7] Checking git status...
 git status --short
 
 echo.
-echo [4/6] Committing changes...
+echo [5/7] Committing changes...
 set /p MSG="Enter commit message (or press Enter for default): "
 if "%MSG%"=="" set MSG=Update content
 git add -A
 git commit -m "%MSG%"
 
 echo.
-echo [5/6] Deploying to Cloudflare Pages...
+echo [6/7] Deploying to Cloudflare Pages...
 call "G:\nodejs\node.exe" "C:\Users\JAYSON\AppData\Roaming\npm\node_modules\wrangler\bin\wrangler.js" pages deploy --project-name dulizhan
 if %errorlevel% neq 0 (
     echo [ERROR] Cloudflare Pages deploy failed.
@@ -46,7 +54,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [6/6] Notifying Bing / Yandex via IndexNow...
+echo [7/7] Notifying Bing / Yandex via IndexNow...
 py indexnow_ping.py
 
 echo.

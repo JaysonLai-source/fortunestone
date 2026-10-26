@@ -106,3 +106,4 @@ User-agent: Diffbot
 Allow: /
 
 Sitemap: https://www.fortuneflexiblestone.com/sitemap.xml
+Sitemap: https://www.fortuneflexiblestone.com/video-sitemap.xml
