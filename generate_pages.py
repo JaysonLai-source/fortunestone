@@ -278,10 +278,11 @@ def header_html(lang, active=""):
     items = []
     for label, path in cfg["nav"]:
         cls = ' class="active"' if path == active else ""
-        items.append(f'        <li><a href="{rel}{path}"{cls}>{label}</a></li>')
+        href = path or "./"
+        items.append(f'        <li><a href="{href}"{cls}>{label}</a></li>')
     return f"""<header class="site-header">
   <div class="container">
-    <a href="{rel}./" class="logo"><img src="{rel}images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="./" class="logo"><img src="{rel}images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
 {chr(10).join(items)}
@@ -304,8 +305,8 @@ def footer_html(lang):
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col"><h4>{org_name}</h4><p>{cfg['footer_about']}</p></div>
-      <div class="footer-col"><h4>{cfg['footer_quick']}</h4><a href="{rel}products">{cfg['nav'][1][0]}</a><a href="{rel}applications">{cfg['nav'][3][0]}</a><a href="{rel}projects">{cfg['nav'][4][0]}</a><a href="{rel}factory">{cfg['nav'][5][0]}</a></div>
-      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="{rel}certificates">{cfg['nav'][2][0]}</a><a href="{rel}news">{cfg['nav'][6][0]}</a><a href="{rel}faq">{cfg['nav'][7][0]}</a><a href="{rel}about">{cfg['about_label']}</a><a href="{rel}privacy">{cfg['privacy_label']}</a></div>
+      <div class="footer-col"><h4>{cfg['footer_quick']}</h4><a href="products">{cfg['nav'][1][0]}</a><a href="applications">{cfg['nav'][3][0]}</a><a href="projects">{cfg['nav'][4][0]}</a><a href="factory">{cfg['nav'][5][0]}</a></div>
+      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][7][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
       <div class="footer-col"><h4>{cfg['footer_contact']}</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}</p></div>
     </div>
     <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span></div>
@@ -375,7 +376,7 @@ def certificates_page(lang):
 
 <div class="section" style="padding-top:20px">
   <div class="container">
-    <div class="breadcrumb"><a href="{rel}./">{cfg['nav'][0][0]}</a> / <span>{t['cert_h1']}</span></div>
+    <div class="breadcrumb"><a href="./">{cfg['nav'][0][0]}</a> / <span>{t['cert_h1']}</span></div>
 
     <p style="max-width:760px;margin-bottom:32px;font-size:1.05rem;color:#4A5568">{t['cert_note']}</p>
 
@@ -397,7 +398,7 @@ def certificates_page(lang):
   <div class="container">
     <h2>{t['cert_cta_h']}</h2>
     <p>{t['cert_cta_p']}</p>
-    <a href="{rel}contact" class="btn btn-primary btn-lg">{t['cert_cta_b']}</a>
+    <a href="contact" class="btn btn-primary btn-lg">{t['cert_cta_b']}</a>
   </div>
 </section>
 """
@@ -527,7 +528,7 @@ def about_page(lang):
 
 <div class="section" style="padding-top:20px">
   <div class="container">
-    <div class="breadcrumb"><a href="{rel}./">{cfg['nav'][0][0]}</a> / <span>{t['about_h1']}</span></div>
+    <div class="breadcrumb"><a href="./">{cfg['nav'][0][0]}</a> / <span>{t['about_h1']}</span></div>
 
     <div class="company-grid" style="margin-bottom:40px">
       <div class="company-text">
@@ -553,7 +554,7 @@ def about_page(lang):
   <div class="container">
     <h2>{cta_h}</h2>
     <p>{cta_p}</p>
-    <a href="{rel}contact" class="btn btn-primary btn-lg">{cta_b}</a>
+    <a href="contact" class="btn btn-primary btn-lg">{cta_b}</a>
   </div>
 </section>
 """
@@ -667,7 +668,7 @@ def privacy_page(lang):
 
 <div class="section" style="padding-top:20px">
   <div class="container" style="max-width:820px">
-    <div class="breadcrumb"><a href="{rel}./">{cfg['nav'][0][0]}</a> / <span>{t['privacy_h1']}</span></div>
+    <div class="breadcrumb"><a href="./">{cfg['nav'][0][0]}</a> / <span>{t['privacy_h1']}</span></div>
     <p style="color:#9CA3AF;font-size:0.9rem;margin-bottom:28px">{t['updated']}: {today}</p>
 {blocks}
     <p style="color:#4A5568;line-height:1.85">Guangdong Fortune Stone New Materials Co., Ltd · {ADDRESS_EN} · jaysonlai@fortuneflexiblestone.com</p>
