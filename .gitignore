@@ -15,3 +15,8 @@ _upload_tmp/
 
 # Admin panel — local only, not deployed
 admin.html
+
+# clean publish folder built by deploy.bat
+_deploy/
+data/products.backup-*.json
+
