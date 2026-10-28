@@ -238,12 +238,36 @@ def gen_index(lang):
     t = T[lang]
     rel = "../"
     org = "Guangdong Fortune Stone New Materials Co., Ltd"
+    langs7 = ["en", "zh", "ru", "ko", "fr", "es", "ar"]
     schema = json.dumps({
         "@context": "https://schema.org", "@graph": [
-            {"@type": "Organization", "@id": BASE + "/#organization", "name": org, "url": BASE,
-             "foundingDate": "2019", "email": "jaysonlai@fortuneflexiblestone.com", "telephone": "+8613927320985"},
+            {"@type": "Organization", "@id": BASE + "/#organization", "name": org,
+             "alternateName": "Fortune Stone", "url": BASE,
+             "logo": {"@type": "ImageObject", "url": BASE + "/images/logo-icon.png", "width": 403, "height": 561},
+             "email": "jaysonlai@fortuneflexiblestone.com", "telephone": "+8613927320985",
+             "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
+             "address": {"@type": "PostalAddress", "streetAddress": "Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "postalCode": "516100", "addressCountry": "CN"},
+             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985"],
+             "foundingDate": "2019",
+             "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 200},
+             "floorSize": {"@type": "QuantitativeValue", "value": 20000, "unitCode": "MTK"},
+             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "jaysonlai@fortuneflexiblestone.com", "telephone": "+8613927320985", "availableLanguage": langs7, "areaServed": "Worldwide"}],
+             "brand": {"@type": "Brand", "name": "Fortune Stone"},
+             "knowsLanguage": langs7,
+             "areaServed": [{"@type": "Continent", "name": "Asia"}, {"@type": "Continent", "name": "Europe"},
+                            {"@type": "Continent", "name": "North America"}, {"@type": "Continent", "name": "South America"},
+                            {"@type": "Continent", "name": "Africa"}, {"@type": "Continent", "name": "Oceania"},
+                            {"@type": "Continent", "name": "Middle East"}],
+             "hasCredential": [
+                 {"@type": "EducationalOccupationalCredential", "name": "ISO 9001:2015 Quality Management System Certification", "credentialCategory": "certification", "about": {"@type": "Organization", "name": org}},
+                 {"@type": "EducationalOccupationalCredential", "name": "ISO 14001:2015 Environmental Management System Certification", "credentialCategory": "certification", "about": {"@type": "Organization", "name": org}},
+                 {"@type": "EducationalOccupationalCredential", "name": "ISO 45001:2018 Occupational Health and Safety Management System Certification", "credentialCategory": "certification", "about": {"@type": "Organization", "name": org}},
+                 {"@type": "EducationalOccupationalCredential", "name": "CE Marking — European Conformity for Construction Products", "credentialCategory": "certification", "about": {"@type": "Product", "name": "Flexible stone wall panels"}},
+                 {"@type": "EducationalOccupationalCredential", "name": "China Green Product — Compound slab of extremely thin stone", "credentialCategory": "certification", "about": {"@type": "Product", "name": "Flexible stone wall panels"}},
+             ]},
             {"@type": "WebSite", "name": "Fortune Stone", "url": BASE, "inLanguage": GP.LANGS[lang]["html"],
-             "publisher": {"@id": BASE + "/#organization"}}]
+             "publisher": {"@id": BASE + "/#organization"},
+             "potentialAction": {"@type": "SearchAction", "target": BASE + "/" + lang + "/products?search={search_term_string}", "query-input": "required name=search_term_string"}}]
     }, ensure_ascii=False, indent=2)
     body = f"""
 <section class="hero">
@@ -368,6 +392,19 @@ def gen_index(lang):
     write(lang, "index.html", page(lang, body, t["idx_title"], t["idx_desc"], "", schema, active=""))
 
 
+def page_schema(lang, page_type, name, slug, extra=None):
+    """BreadcrumbList + page-type schema for the static pages."""
+    node = {"@type": page_type, "name": name, "url": BASE + "/" + lang + "/" + slug,
+            "inLanguage": GP.LANGS[lang]["html"]}
+    if extra:
+        node.update(extra)
+    return json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": GP.LANGS[lang]["nav"][0][0], "item": BASE + "/" + lang + "/"},
+            {"@type": "ListItem", "position": 2, "name": name, "item": BASE + "/" + lang + "/" + slug}]},
+        node]}, ensure_ascii=False)
+
+
 def gen_products(lang):
     t = T[lang]
     rel = "../"
@@ -391,9 +428,7 @@ def gen_products(lang):
   </div>
 </div>
 """
-    schema = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
-                         "name": L[1][0], "url": BASE + "/" + lang + "/products",
-                         "inLanguage": GP.LANGS[lang]["html"]}, ensure_ascii=False)
+    schema = page_schema(lang, "CollectionPage", L[1][0], "products")
     write(lang, "products.html", page(lang, body, L[1][0], t["idx_desc"], "products", schema, active="products"))
 
 
@@ -414,7 +449,7 @@ def gen_applications(lang):
 </div></div>
 <section class="cta-bar"><div class="container"><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p><a href="contact" class="btn btn-primary btn-lg">{t['cta_b']}</a></div></section>
 """
-    schema = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Applications", "url": BASE + "/" + lang + "/applications", "inLanguage": GP.LANGS[lang]["html"]}, ensure_ascii=False)
+    schema = page_schema(lang, "WebPage", L[3][0], "applications")
     write(lang, "applications.html", page(lang, body, "Applications", t["idx_desc"], "applications", schema, active="applications"))
 
 
@@ -433,7 +468,7 @@ def gen_projects(lang):
   <div class="project-grid" style="margin-top:24px">{cards}</div>
 </div></div>
 """
-    schema = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Projects", "url": BASE + "/" + lang + "/projects", "inLanguage": GP.LANGS[lang]["html"]}, ensure_ascii=False)
+    schema = page_schema(lang, "WebPage", L[4][0], "projects")
     write(lang, "projects.html", page(lang, body, "Projects", t["idx_desc"], "projects", schema, active="projects"))
 
 
@@ -453,7 +488,7 @@ def gen_factory(lang):
 </div></div>
 <section class="cta-bar"><div class="container"><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p><a href="contact" class="btn btn-primary btn-lg">{t['cta_b']}</a></div></section>
 """
-    schema = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Factory", "url": BASE + "/" + lang + "/factory", "inLanguage": GP.LANGS[lang]["html"]}, ensure_ascii=False)
+    schema = page_schema(lang, "WebPage", L[5][0], "factory")
     write(lang, "factory.html", page(lang, body, "Factory", t["idx_desc"], "factory", schema, active="factory"))
 
 
@@ -467,7 +502,7 @@ def gen_news(lang):
   <div class="blog-grid" style="margin-top:24px"><!--NEWS-START--><!--NEWS-END--></div>
 </div></div>
 """
-    schema = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "News", "url": BASE + "/" + lang + "/news", "inLanguage": GP.LANGS[lang]["html"]}, ensure_ascii=False)
+    schema = page_schema(lang, "WebPage", L[6][0], "news")
     write(lang, "news.html", page(lang, body, "News", t["idx_desc"], "news", schema, active="news"))
 
 
@@ -477,8 +512,12 @@ def gen_faq(lang):
     items = ""
     for i, (q, a) in enumerate(FAQ[lang], 1):
         items += f'<div class="faq-item"><button class="faq-q">Q{i}: {q}</button><div class="faq-a"><p>{a}</p></div></div>'
-    schema = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ[lang]]}, ensure_ascii=False)
+    schema = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": L[0][0], "item": BASE + "/" + lang + "/"},
+            {"@type": "ListItem", "position": 2, "name": L[7][0], "item": BASE + "/" + lang + "/faq"}]},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ[lang]]}]}, ensure_ascii=False)
     body = f"""
 <section class="page-header"><div class="container"><h1>{L[7][0]}</h1><p>{L[7][0]}</p></div></section>
 <div class="section" style="padding-top:20px"><div class="container">
@@ -498,7 +537,7 @@ def gen_contact(lang):
         "es": ["Tu nombre *", "Empresa", "Email *", "WhatsApp / Teléfono", "País / Región", "Me interesa", "Mensaje", "Enviar consulta →"],
         "ar": ["الاسم *", "الشركة", "البريد الإلكتروني *", "واتساب / هاتف", "الدولة / المنطقة", "أنا مهتم بـ", "الرسالة", "إرسال الاستفسار →"],
     }[lang]
-    schema = json.dumps({"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact", "url": BASE + "/" + lang + "/contact", "inLanguage": GP.LANGS[lang]["html"], "about": {"@id": BASE + "/#organization"}}, ensure_ascii=False)
+    schema = page_schema(lang, "ContactPage", L[8][0], "contact", {"about": {"@id": BASE + "/#organization"}})
     body = f"""
 <section class="page-header"><div class="container"><h1>{L[8][0]}</h1><p>{L[8][0]}</p></div></section>
 <div class="section" style="padding-top:20px"><div class="container">

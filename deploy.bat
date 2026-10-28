@@ -61,6 +61,7 @@ if %errorlevel% neq 0 (
 
 echo [7/12] Generating llms-full.txt catalog...
 py generate_llms_full.py
+py generate_llms_full_langs.py
 
 echo [8/12] Adding About / Privacy footer links...
 py inject_footer_links.py

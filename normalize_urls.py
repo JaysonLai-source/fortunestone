@@ -26,8 +26,8 @@ def _rel_index(m):
 def normalize_text(text):
     # 1. Absolute: root index.html -> /
     text = text.replace(f"{BASE}/index.html", f"{BASE}/")
-    # 2. Absolute: /zh|ru|ko/index.html -> /lang/
-    text = re.sub(rf"{B}/(zh|ru|ko)/index\.html", rf"{BASE}/\1/", text)
+    # 2. Absolute: /zh|ru|ko|fr|es|ar/index.html -> /lang/
+    text = re.sub(rf"{B}/(zh|ru|ko|fr|es|ar)/index\.html", rf"{BASE}/\1/", text)
     # 3. Absolute: general .html -> strip extension
     text = re.sub(rf"{B}/([^\"'\s<>]+)\.html", rf"{BASE}/\1", text)
     # 4. Relative: (../)*index.html -> ./ or ../
@@ -52,8 +52,9 @@ def normalize_redirects(text):
 
 def main():
     files = sorted(ROOT.rglob("*.html")) + sorted(ROOT.rglob("*.xml"))
-    files += [ROOT / "llms.txt", ROOT / "llms-full.txt",
-              ROOT / "zh" / "llms.txt", ROOT / "ru" / "llms.txt", ROOT / "ko" / "llms.txt"]
+    files += [ROOT / "llms.txt", ROOT / "llms-full.txt"]
+    for lang in ("zh", "ru", "ko", "fr", "es", "ar"):
+        files += [ROOT / lang / "llms.txt", ROOT / lang / "llms-full.txt"]
     changed = 0
     for f in files:
         if ".git" in f.parts or f.name == "admin.html":
