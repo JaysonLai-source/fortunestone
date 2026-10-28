@@ -72,6 +72,33 @@ SPEC_LABELS_RU = {
     "finish": "Отделка",
 }
 
+SPEC_LABELS_FR = {
+    "size": "Taille",
+    "thickness": "Épaisseur",
+    "weight": "Poids",
+    "fireRating": "Résistance au feu",
+    "color": "Couleur",
+    "finish": "Finition",
+}
+
+SPEC_LABELS_ES = {
+    "size": "Tamaño",
+    "thickness": "Espesor",
+    "weight": "Peso",
+    "fireRating": "Resistencia al fuego",
+    "color": "Color",
+    "finish": "Acabado",
+}
+
+SPEC_LABELS_AR = {
+    "size": "المقاس",
+    "thickness": "السماكة",
+    "weight": "الوزن",
+    "fireRating": "مقاومة الحريق",
+    "color": "اللون",
+    "finish": "التشطيب",
+}
+
 
 def slugify(name):
     out = []
@@ -479,6 +506,531 @@ def related_cards_ru(p, products):
     return "".join(cards)
 
 
+
+
+def spec_data_fr(specs):
+    rows, props = [], []
+    for key, val in (specs or {}).items():
+        label = SPEC_LABELS_FR.get(key, key)
+        rows.append(f'<div class="spec-row"><span class="spec-key">{esc(label)}</span><span class="spec-val">{esc(val)}</span></div>')
+        props.append({"@type": "PropertyValue", "name": label, "value": val})
+    return "".join(rows), props
+
+
+def spec_data_es(specs):
+    rows, props = [], []
+    for key, val in (specs or {}).items():
+        label = SPEC_LABELS_ES.get(key, key)
+        rows.append(f'<div class="spec-row"><span class="spec-key">{esc(label)}</span><span class="spec-val">{esc(val)}</span></div>')
+        props.append({"@type": "PropertyValue", "name": label, "value": val})
+    return "".join(rows), props
+
+
+def spec_data_ar(specs):
+    rows, props = [], []
+    for key, val in (specs or {}).items():
+        label = SPEC_LABELS_AR.get(key, key)
+        rows.append(f'<div class="spec-row"><span class="spec-key">{esc(label)}</span><span class="spec-val">{esc(val)}</span></div>')
+        props.append({"@type": "PropertyValue", "name": label, "value": val})
+    return "".join(rows), props
+
+
+def breadcrumb_schema_fr(p, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": BASE + "/fr/index.html"},
+        {"@type": "ListItem", "position": 2, "name": "Produits", "item": BASE + "/fr/products.html"},
+        {"@type": "ListItem", "position": 3, "name": p.get("nameFr") or p["name"], "item": url}]}
+
+
+def breadcrumb_schema_es(p, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/es/index.html"},
+        {"@type": "ListItem", "position": 2, "name": "Productos", "item": BASE + "/es/products.html"},
+        {"@type": "ListItem", "position": 3, "name": p.get("nameEs") or p["name"], "item": url}]}
+
+
+def breadcrumb_schema_ar(p, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": BASE + "/ar/index.html"},
+        {"@type": "ListItem", "position": 2, "name": "المنتجات", "item": BASE + "/ar/products.html"},
+        {"@type": "ListItem", "position": 3, "name": p.get("nameAr") or p["name"], "item": url}]}
+
+
+def product_schema_fr(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [{"@type": "Offer", "name": size, "price": fmt_price(price), "priceCurrency": "USD",
+               "availability": "https://schema.org/InStock", "url": url, "priceValidUntil": "2027-12-31"}
+              for size, price in prices]
+    low = min(x[1] for x in prices); high = max(x[1] for x in prices)
+    schema = {"@context": "https://schema.org", "@type": "Product",
+              "name": p.get("nameFr") or p["name"], "image": _image_object(p),
+              "description": p.get("descriptionFr") or p.get("description", ""),
+              "brand": {"@type": "Brand", "name": "Fortune Stone"},
+              "offers": {"@type": "AggregateOffer", "url": url, "priceCurrency": "USD",
+                         "lowPrice": fmt_price(low), "highPrice": fmt_price(high),
+                         "offerCount": len(prices), "availability": "https://schema.org/InStock", "offers": offers}}
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
+def product_schema_es(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [{"@type": "Offer", "name": size, "price": fmt_price(price), "priceCurrency": "USD",
+               "availability": "https://schema.org/InStock", "url": url, "priceValidUntil": "2027-12-31"}
+              for size, price in prices]
+    low = min(x[1] for x in prices); high = max(x[1] for x in prices)
+    schema = {"@context": "https://schema.org", "@type": "Product",
+              "name": p.get("nameEs") or p["name"], "image": _image_object(p),
+              "description": p.get("descriptionEs") or p.get("description", ""),
+              "brand": {"@type": "Brand", "name": "Fortune Stone"},
+              "offers": {"@type": "AggregateOffer", "url": url, "priceCurrency": "USD",
+                         "lowPrice": fmt_price(low), "highPrice": fmt_price(high),
+                         "offerCount": len(prices), "availability": "https://schema.org/InStock", "offers": offers}}
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
+def product_schema_ar(p, url):
+    prices = product_prices(p)
+    if not prices:
+        return None
+    offers = [{"@type": "Offer", "name": size, "price": fmt_price(price), "priceCurrency": "USD",
+               "availability": "https://schema.org/InStock", "url": url, "priceValidUntil": "2027-12-31"}
+              for size, price in prices]
+    low = min(x[1] for x in prices); high = max(x[1] for x in prices)
+    schema = {"@context": "https://schema.org", "@type": "Product",
+              "name": p.get("nameAr") or p["name"], "image": _image_object(p),
+              "description": p.get("descriptionAr") or p.get("description", ""),
+              "brand": {"@type": "Brand", "name": "Fortune Stone"},
+              "offers": {"@type": "AggregateOffer", "url": url, "priceCurrency": "USD",
+                         "lowPrice": fmt_price(low), "highPrice": fmt_price(high),
+                         "offerCount": len(prices), "availability": "https://schema.org/InStock", "offers": offers}}
+    sku = sku_of(p)
+    if sku:
+        schema["sku"] = sku
+    return schema
+
+
+def related_cards_fr(p, products):
+    same = [x for x in products if x.get("category") == p.get("category") and x["id"] != p["id"]]
+    cards = []
+    for r in same[:4]:
+        rs = slugify(r["name"]); rname = r.get("nameFr") or r["name"]; rdesc = r.get("descriptionFr") or r.get("description", "")
+        cards.append(f'<a href="{rs}.html" class="product-card"><div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "m²")}</div><div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">Voir détails &rarr;</span></div></div></a>')
+    if not cards:
+        return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">Consultez le catalogue complet.</div>'
+    return "".join(cards)
+
+
+def related_cards_es(p, products):
+    same = [x for x in products if x.get("category") == p.get("category") and x["id"] != p["id"]]
+    cards = []
+    for r in same[:4]:
+        rs = slugify(r["name"]); rname = r.get("nameEs") or r["name"]; rdesc = r.get("descriptionEs") or r.get("description", "")
+        cards.append(f'<a href="{rs}.html" class="product-card"><div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "m²")}</div><div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">Ver detalles &rarr;</span></div></div></a>')
+    if not cards:
+        return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">Consulta el catálogo completo.</div>'
+    return "".join(cards)
+
+
+def related_cards_ar(p, products):
+    same = [x for x in products if x.get("category") == p.get("category") and x["id"] != p["id"]]
+    cards = []
+    for r in same[:4]:
+        rs = slugify(r["name"]); rname = r.get("nameAr") or r["name"]; rdesc = r.get("descriptionAr") or r.get("description", "")
+        cards.append(f'<a href="{rs}.html" class="product-card"><div class="product-img"><img src="../../{esc(r["image"])}" alt="{esc(rname)}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">{cover_price_tag(r, "م²")}</div><div class="product-info"><h3>{esc(rname)}</h3><p>{esc(rdesc)}</p><div class="product-actions"><span class="btn btn-outline-dark btn-sm">عرض التفاصيل &rarr;</span></div></div></a>')
+    if not cards:
+        return '<div style="padding:20px;color:#9CA3AF;text-align:center;grid-column:1/-1">اطلع على الكتالوج الكامل.</div>'
+    return "".join(cards)
+
+
+def page_html_fr(p, products):
+    slug = slugify(p["name"])
+    en_url = f"{BASE}/product/{slug}.html"
+    fr_url = f"{BASE}/fr/product/{slug}.html"
+    specs_html, _ = spec_data_fr(p.get("specs"))
+    name = p.get("nameFr") or p["name"]
+    desc = p.get("descriptionFr") or p.get("description", "")
+    cat = p.get("categoryLabelFr") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="m²", from_label="À partir de")
+    prod_schema = product_schema_fr(p, fr_url)
+    prod_ld = f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>' if prod_schema else ""
+    hot = '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">PRODUIT PHARE</span>' if p.get("featured") else ""
+    bc_json = json.dumps(breadcrumb_schema_fr(p, fr_url), ensure_ascii=False, indent=2)
+    return f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(name)} | Panneau mural en pierre flexible – Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{fr_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="fr" href="{fr_url}">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
+<link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
+<link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="stylesheet" href="../../css/style.css?v=14">
+<meta property="og:title" content="{esc(name)} | Panneau mural en pierre flexible – Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/{p['image']}">
+<meta property="og:url" content="{fr_url}">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(name)} | Panneau mural en pierre flexible – Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/{p['image']}">
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
+</head>
+<body>
+<main class="page-main">
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../products.html" class="active">Produits</a></li>
+        <li><a href="../certificates.html">Certificats</a></li>
+        <li><a href="../applications.html">Applications</a></li>
+        <li><a href="../projects.html">Projets</a></li>
+        <li><a href="../factory.html">Usine</a></li>
+        <li><a href="../news.html">Actualités</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> / <a href="../products.html">Produits</a> / <span>{esc(name)}</span></div>
+    <div class="detail-grid">
+      <div class="detail-gallery"><div class="detail-main-img"><img src="../../{esc(p['image'])}" alt="{esc(name)}" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover"></div></div>
+      <div class="detail-info">
+        {hot}
+        <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
+        <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
+        <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
+        <h3 style="margin-bottom:12px;font-size:1rem">Spécifications</h3>
+        <div class="detail-specs">{specs_html}</div>
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+          <a href="../contact.html" class="btn btn-primary btn-lg">Obtenir un devis</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">Applications →</a>
+          <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Retour aux produits</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">Produits associés</h2>
+    <div class="product-grid">{related_cards_fr(p, products)}</div>
+  </div>
+</section>
+<section class="cta-bar">
+  <div class="container">
+    <h2>Intéressé par ce produit ?</h2>
+    <p>Obtenez le prix usine, demandez des échantillons ou consultez les spécifications techniques.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">Demander maintenant &rarr;</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.</p></div>
+      <div class="footer-col"><h4>Liens rapides</h4><a href="../products.html">Produits</a><a href="../applications.html">Applications</a><a href="../projects.html">Projets</a><a href="../factory.html">Usine</a></div>
+      <div class="footer-col"><h4>Ressources</h4><a href="../certificates.html">Certificats</a><a href="../news.html">Actualités</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Tous droits réservés.</span><span>ISO 9001 &middot; CE &middot; SGS certifié</span></div>
+  </div>
+</footer>
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>Discutez avec nous sur WhatsApp</h4>
+  <p>Réponses rapides sur les produits, prix et échantillons.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Démarrer la discussion &rarr;</a>
+</div>
+<script src="../../js/main.js?v=10" defer></script>
+{LIGHTBOX}
+</body>
+</html>
+"""
+
+
+def page_html_es(p, products):
+    slug = slugify(p["name"])
+    en_url = f"{BASE}/product/{slug}.html"
+    es_url = f"{BASE}/es/product/{slug}.html"
+    specs_html, _ = spec_data_es(p.get("specs"))
+    name = p.get("nameEs") or p["name"]
+    desc = p.get("descriptionEs") or p.get("description", "")
+    cat = p.get("categoryLabelEs") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="m²", from_label="Desde")
+    prod_schema = product_schema_es(p, es_url)
+    prod_ld = f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>' if prod_schema else ""
+    hot = '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">PRODUCTO DESTACADO</span>' if p.get("featured") else ""
+    bc_json = json.dumps(breadcrumb_schema_es(p, es_url), ensure_ascii=False, indent=2)
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(name)} | Panel de pared de piedra flexible – Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{es_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="es" href="{es_url}">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
+<link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
+<link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="stylesheet" href="../../css/style.css?v=14">
+<meta property="og:title" content="{esc(name)} | Panel de pared de piedra flexible – Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/{p['image']}">
+<meta property="og:url" content="{es_url}">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(name)} | Panel de pared de piedra flexible – Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/{p['image']}">
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
+</head>
+<body>
+<main class="page-main">
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../products.html" class="active">Productos</a></li>
+        <li><a href="../certificates.html">Certificados</a></li>
+        <li><a href="../applications.html">Aplicaciones</a></li>
+        <li><a href="../projects.html">Proyectos</a></li>
+        <li><a href="../factory.html">Fábrica</a></li>
+        <li><a href="../news.html">Noticias</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
+        <li><a href="../contact.html">Contacto</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Inicio</a> / <a href="../products.html">Productos</a> / <span>{esc(name)}</span></div>
+    <div class="detail-grid">
+      <div class="detail-gallery"><div class="detail-main-img"><img src="../../{esc(p['image'])}" alt="{esc(name)}" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover"></div></div>
+      <div class="detail-info">
+        {hot}
+        <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
+        <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
+        <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
+        <h3 style="margin-bottom:12px;font-size:1rem">Especificaciones</h3>
+        <div class="detail-specs">{specs_html}</div>
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+          <a href="../contact.html" class="btn btn-primary btn-lg">Solicitar cotización</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">Aplicaciones →</a>
+          <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Volver a productos</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">Productos relacionados</h2>
+    <div class="product-grid">{related_cards_es(p, products)}</div>
+  </div>
+</section>
+<section class="cta-bar">
+  <div class="container">
+    <h2>¿Interesado en este producto?</h2>
+    <p>Obtén el precio de fábrica, solicita muestras o consulta las especificaciones técnicas.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">Consultar ahora &rarr;</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
+      <div class="footer-col"><h4>Enlaces rápidos</h4><a href="../products.html">Productos</a><a href="../applications.html">Aplicaciones</a><a href="../projects.html">Proyectos</a><a href="../factory.html">Fábrica</a></div>
+      <div class="footer-col"><h4>Recursos</h4><a href="../certificates.html">Certificados</a><a href="../news.html">Noticias</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contacto</a></div>
+      <div class="footer-col"><h4>Contacto</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Todos los derechos reservados.</span><span>ISO 9001 &middot; CE &middot; SGS certificado</span></div>
+  </div>
+</footer>
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>Chatea con nosotros en WhatsApp</h4>
+  <p>Respuestas rápidas sobre productos, precios y muestras.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Iniciar chat &rarr;</a>
+</div>
+<script src="../../js/main.js?v=10" defer></script>
+{LIGHTBOX}
+</body>
+</html>
+"""
+
+
+def page_html_ar(p, products):
+    slug = slugify(p["name"])
+    en_url = f"{BASE}/product/{slug}.html"
+    ar_url = f"{BASE}/ar/product/{slug}.html"
+    specs_html, _ = spec_data_ar(p.get("specs"))
+    name = p.get("nameAr") or p["name"]
+    desc = p.get("descriptionAr") or p.get("description", "")
+    cat = p.get("categoryLabelAr") or p.get("categoryLabel", "")
+    price_html = price_block_html(p, unit="م²", from_label="يبدأ من")
+    prod_schema = product_schema_ar(p, ar_url)
+    prod_ld = f'\n<script type="application/ld+json">{json.dumps(prod_schema, ensure_ascii=False, indent=2)}</script>' if prod_schema else ""
+    hot = '<span class="hot-tag" style="display:inline-block;margin-bottom:8px">منتج مميز</span>' if p.get("featured") else ""
+    bc_json = json.dumps(breadcrumb_schema_ar(p, ar_url), ensure_ascii=False, indent=2)
+    return f"""<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{ar_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="ar" href="{ar_url}">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
+<link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
+<link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
+<link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="stylesheet" href="../../css/style.css?v=14">
+<meta property="og:title" content="{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/{p['image']}">
+<meta property="og:url" content="{ar_url}">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/{p['image']}">
+<script type="application/ld+json">{bc_json}</script>{prod_ld}
+</head>
+<body>
+<main class="page-main">
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="../products.html" class="active">المنتجات</a></li>
+        <li><a href="../certificates.html">الشهادات</a></li>
+        <li><a href="../applications.html">التطبيقات</a></li>
+        <li><a href="../projects.html">المشاريع</a></li>
+        <li><a href="../factory.html">المصنع</a></li>
+        <li><a href="../news.html">الأخبار</a></li>
+        <li><a href="../faq.html">الأسئلة الشائعة</a></li>
+        <li><a href="../contact.html">اتصل بنا</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="القائمة"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<div class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">الرئيسية</a> / <a href="../products.html">المنتجات</a> / <span>{esc(name)}</span></div>
+    <div class="detail-grid">
+      <div class="detail-gallery"><div class="detail-main-img"><img src="../../{esc(p['image'])}" alt="{esc(name)}" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:cover"></div></div>
+      <div class="detail-info">
+        {hot}
+        <h1 style="font-size:2rem;margin-bottom:8px">{esc(name)}</h1>
+        <p style="color:var(--c-primary);font-weight:600;margin-bottom:16px">{esc(cat)}</p>
+        <p style="color:#4A5568;font-size:1.05rem;line-height:1.8;margin-bottom:24px">{esc(desc)}</p>
+        {price_html}
+        <h3 style="margin-bottom:12px;font-size:1rem">المواصفات</h3>
+        <div class="detail-specs">{specs_html}</div>
+        <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+          <a href="../contact.html" class="btn btn-primary btn-lg">اطلب عرض سعر</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">التطبيقات →</a>
+          <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; العودة إلى المنتجات</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<section class="section section-bg">
+  <div class="container">
+    <h2 class="section-title text-center" style="margin-bottom:24px">منتجات ذات صلة</h2>
+    <div class="product-grid">{related_cards_ar(p, products)}</div>
+  </div>
+</section>
+<section class="cta-bar">
+  <div class="container">
+    <h2>مهتم بهذا المنتج؟</h2>
+    <p>احصل على سعر المصنع واطلب عينات أو استشر المواصفات الفنية.</p>
+    <a href="../contact.html" class="btn btn-primary btn-lg">استفسر الآن &rarr;</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.</p></div>
+      <div class="footer-col"><h4>روابط سريعة</h4><a href="../products.html">المنتجات</a><a href="../applications.html">التطبيقات</a><a href="../projects.html">المشاريع</a><a href="../factory.html">المصنع</a></div>
+      <div class="footer-col"><h4>الموارد</h4><a href="../certificates.html">الشهادات</a><a href="../news.html">الأخبار</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../contact.html">اتصل بنا</a></div>
+      <div class="footer-col"><h4>اتصل بنا</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. جميع الحقوق محفوظة.</span><span>ISO 9001 &middot; CE &middot; SGS معتمد</span></div>
+  </div>
+</footer>
+<div class="float-wa">&#x1F4AC;</div>
+<div class="float-wa-popup">
+  <h4>تحدث معنا على واتساب</h4>
+  <p>إجابات سريعة حول المنتجات والأسعار والعينات.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">ابدأ المحادثة &rarr;</a>
+</div>
+<script src="../../js/main.js?v=10" defer></script>
+{LIGHTBOX}
+</body>
+</html>
+"""
+
+
+
 LIGHTBOX = """<div class="lightbox" id="lightbox" style="display:none">
   <span class="lightbox-close">&times;</span>
   <img class="lightbox-img" id="lightbox-img" src="" alt="">
@@ -542,6 +1094,9 @@ def page_html(p, products):
 <link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="stylesheet" href="../css/style.css?v=8">
 
@@ -687,6 +1242,9 @@ def page_html_zh(p, products):
 <link rel="canonical" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
@@ -838,6 +1396,9 @@ def page_html_ko(p, products):
 <link rel="alternate" hreflang="zh" href="{zh_url}">
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{ko_url}">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
 <link rel="stylesheet" href="../../css/style.css?v=8">
 
@@ -987,6 +1548,9 @@ def page_html_ru(p, products):
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
 <link rel="alternate" hreflang="ru" href="{ru_url}">
+<link rel="alternate" hreflang="fr" href="{BASE}/fr/product/{slug}.html">
+<link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
+<link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{ko_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
 <link rel="stylesheet" href="../../css/style.css?v=8">
@@ -1155,6 +1719,39 @@ def sitemap_xml(products):
         ("ko/contact.html", "ko/contact.html", "monthly", "0.6"),
         ("ko/about.html", "ko/about.html", "monthly", "0.5"),
         ("ko/privacy.html", "ko/privacy.html", "monthly", "0.3"),
+        ("fr/index.html", "fr/index.html", "weekly", "0.9"),
+        ("fr/products.html", "fr/products.html", "weekly", "0.8"),
+        ("fr/certificates.html", "fr/certificates.html", "monthly", "0.7"),
+        ("fr/applications.html", "fr/applications.html", "monthly", "0.7"),
+        ("fr/projects.html", "fr/projects.html", "monthly", "0.7"),
+        ("fr/factory.html", "fr/factory.html", "monthly", "0.7"),
+        ("fr/news.html", "fr/news.html", "weekly", "0.6"),
+        ("fr/faq.html", "fr/faq.html", "monthly", "0.6"),
+        ("fr/contact.html", "fr/contact.html", "monthly", "0.6"),
+        ("fr/about.html", "fr/about.html", "monthly", "0.5"),
+        ("fr/privacy.html", "fr/privacy.html", "monthly", "0.3"),
+        ("es/index.html", "es/index.html", "weekly", "0.9"),
+        ("es/products.html", "es/products.html", "weekly", "0.8"),
+        ("es/certificates.html", "es/certificates.html", "monthly", "0.7"),
+        ("es/applications.html", "es/applications.html", "monthly", "0.7"),
+        ("es/projects.html", "es/projects.html", "monthly", "0.7"),
+        ("es/factory.html", "es/factory.html", "monthly", "0.7"),
+        ("es/news.html", "es/news.html", "weekly", "0.6"),
+        ("es/faq.html", "es/faq.html", "monthly", "0.6"),
+        ("es/contact.html", "es/contact.html", "monthly", "0.6"),
+        ("es/about.html", "es/about.html", "monthly", "0.5"),
+        ("es/privacy.html", "es/privacy.html", "monthly", "0.3"),
+        ("ar/index.html", "ar/index.html", "weekly", "0.9"),
+        ("ar/products.html", "ar/products.html", "weekly", "0.8"),
+        ("ar/certificates.html", "ar/certificates.html", "monthly", "0.7"),
+        ("ar/applications.html", "ar/applications.html", "monthly", "0.7"),
+        ("ar/projects.html", "ar/projects.html", "monthly", "0.7"),
+        ("ar/factory.html", "ar/factory.html", "monthly", "0.7"),
+        ("ar/news.html", "ar/news.html", "weekly", "0.6"),
+        ("ar/faq.html", "ar/faq.html", "monthly", "0.6"),
+        ("ar/contact.html", "ar/contact.html", "monthly", "0.6"),
+        ("ar/about.html", "ar/about.html", "monthly", "0.5"),
+        ("ar/privacy.html", "ar/privacy.html", "monthly", "0.3"),
     ]
     urls = []
     for file, path, freq, prio in static:
@@ -1173,6 +1770,12 @@ def sitemap_xml(products):
         urls.append(f"  <url><loc>{rloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
         kloc = f"{BASE}/ko/product/{slug}.html"
         urls.append(f"  <url><loc>{kloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+        frloc = f"{BASE}/fr/product/{slug}.html"
+        urls.append(f"  <url><loc>{frloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+        esloc = f"{BASE}/es/product/{slug}.html"
+        urls.append(f"  <url><loc>{esloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
+        arloc = f"{BASE}/ar/product/{slug}.html"
+        urls.append(f"  <url><loc>{arloc}</loc>{prod_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>")
     news_lm = _lastmod("news/news-list.json")
     news_tag = f"<lastmod>{news_lm}</lastmod>" if news_lm else ""
     try:
@@ -1216,6 +1819,21 @@ LISTING_LANGS = {
            "tab_travertine": "트래버틴", "tab_texture": "텍스처 컬렉션",
            "schema_name": "플렉시블 스톤 제품", "heading_all": "전체 {n}개 제품",
            "products_url": BASE + "/ko/products.html", "product_url_prefix": "/ko/product/"},
+    "fr": {"img_prefix": "../", "suffix": "Fr", "unit": "m²", "view": "Voir détails",
+           "read_more": "Lire la suite", "tab_all": "Toutes les séries", "tab_star": "Meilleures ventes",
+           "tab_travertine": "Travertin", "tab_texture": "Collection Textures",
+           "schema_name": "Produits pierre flexible", "heading_all": "Les {n} produits",
+           "products_url": BASE + "/fr/products.html", "product_url_prefix": "/fr/product/"},
+    "es": {"img_prefix": "../", "suffix": "Es", "unit": "m²", "view": "Ver detalles",
+           "read_more": "Leer más", "tab_all": "Todas las series", "tab_star": "Más vendidos",
+           "tab_travertine": "Travertino", "tab_texture": "Colección Texturas",
+           "schema_name": "Productos de piedra flexible", "heading_all": "Los {n} productos",
+           "products_url": BASE + "/es/products.html", "product_url_prefix": "/es/product/"},
+    "ar": {"img_prefix": "../", "suffix": "Ar", "unit": "م²", "view": "عرض التفاصيل",
+           "read_more": "اقرأ المزيد", "tab_all": "كل السلاسل", "tab_star": "الأكثر مبيعًا",
+           "tab_travertine": "ترافرتين", "tab_texture": "مجموعة الخامات",
+           "schema_name": "منتجات الحجر المرن", "heading_all": "كل المنتجات ({n})",
+           "products_url": BASE + "/ar/products.html", "product_url_prefix": "/ar/product/"},
 }
 
 
@@ -1338,6 +1956,12 @@ CAT_TABS = {
            "wood": "Дерево", "brick": "Кирпич"},
     "ko": {"limestone": "라임스톤", "litchi": "리치", "slate": "슬레이트",
            "wood": "우드", "brick": "브릭"},
+    "fr": {"limestone": "Calcaire", "litchi": "Litchi", "slate": "Ardoise",
+           "wood": "Bois", "brick": "Brique"},
+    "es": {"limestone": "Caliza", "litchi": "Lichi", "slate": "Pizarra",
+           "wood": "Madera", "brick": "Ladrillo"},
+    "ar": {"limestone": "حجر جيري", "litchi": "ليتشي", "slate": "أردواز",
+           "wood": "خشب", "brick": "طوب"},
 }
 
 
@@ -1392,6 +2016,12 @@ def main():
     ru_dir.mkdir(parents=True, exist_ok=True)
     ko_dir = ROOT / "ko" / "product"
     ko_dir.mkdir(parents=True, exist_ok=True)
+    fr_dir = ROOT / "fr" / "product"
+    fr_dir.mkdir(parents=True, exist_ok=True)
+    es_dir = ROOT / "es" / "product"
+    es_dir.mkdir(parents=True, exist_ok=True)
+    ar_dir = ROOT / "ar" / "product"
+    ar_dir.mkdir(parents=True, exist_ok=True)
 
     seen = {}
     for p in products:
@@ -1403,11 +2033,14 @@ def main():
         (zh_dir / f"{slug}.html").write_text(page_html_zh(p, products), encoding="utf-8")
         (ru_dir / f"{slug}.html").write_text(page_html_ru(p, products), encoding="utf-8")
         (ko_dir / f"{slug}.html").write_text(page_html_ko(p, products), encoding="utf-8")
+        (fr_dir / f"{slug}.html").write_text(page_html_fr(p, products), encoding="utf-8")
+        (es_dir / f"{slug}.html").write_text(page_html_es(p, products), encoding="utf-8")
+        (ar_dir / f"{slug}.html").write_text(page_html_ar(p, products), encoding="utf-8")
 
     (ROOT / "sitemap.xml").write_text(sitemap_xml(products), encoding="utf-8")
     render_listing_pages(products)
 
-    print(f"Generated {len(products)} product pages in product/, zh/product/, ru/product/ and ko/product/")
+    print(f"Generated {len(products)} product pages in product/, zh/product/, ru/product/, ko/product/, fr/product/, es/product/ and ar/product/")
     print(f"Regenerated sitemap.xml ({len(products)} product URLs + zh + ru + ko)")
     print(f"Static-rendered product cards into index.html + products.html (en/zh/ru/ko)")
 

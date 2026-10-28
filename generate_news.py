@@ -288,6 +288,9 @@ NEWS_LANGS = {
     "zh": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "阅读更多"},
     "ru": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "Читать далее"},
     "ko": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "더 읽기"},
+    "fr": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "Lire la suite"},
+    "es": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "Leer más"},
+    "ar": {"img_prefix": "../", "link_prefix": "../news/", "read_more": "اقرأ المزيد"},
 }
 
 

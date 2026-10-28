@@ -168,9 +168,157 @@ T = {
         "optional_title": "선택 사항",
         "optional": [("전체 사이트 콘텐츠 (markdown)", "")],
     },
+
+    "fr": {
+        "title": "Fortune Stone — Fabricant de pierre flexible",
+        "desc": "Fabricant B2B de panneaux muraux en pierre flexible MCM. Prix usine publiés par taille (3,85–12,31 $/m²), certifié ISO/CE/SGS, livraison dans plus de 50 pays.",
+        "quick_facts": [
+            ("Entreprise", "Guangdong Fortune Stone New Materials Co., Ltd"),
+            ("Lieu", "Huizhou, Guangdong, Chine"),
+            ("Création", "2019"),
+            ("Produits", "90 textures de pierre flexible, 7 séries"),
+            ("Certifications", "ISO 9001, ISO 14001, ISO 45001, CE, China Green Product, SGS"),
+            ("Export", "Plus de 50 pays, plus de 500 projets réalisés"),
+            ("Contact", "jaysonlai@fortuneflexiblestone.com | +86 13927320985 (WhatsApp)"),
+        ],
+        "site_structure": [
+            ("Accueil", "présentation, avantages, produits phares, projets mondiaux"),
+            ("Produits", "90 panneaux en pierre flexible, 7 séries de textures"),
+            ("Certificats", "certifications ISO 9001, CE, SGS et résultats d'essais"),
+            ("Applications", "usages résidentiels, commerciaux et extérieurs"),
+            ("Projets", "références d'application (concept-visualisations)"),
+            ("Usine", "visite virtuelle, lignes de production, laboratoire QC"),
+            ("Actualités", "certifications et série sur la rénovation de façades"),
+            ("FAQ", "spécifications, pose, prix, commande"),
+            ("Contact", "formulaire, WhatsApp, email"),
+            ("À propos", "profil, capacités, certifications, adresse"),
+            ("Confidentialité", "traitement des données des demandes"),
+        ],
+        "langs_title": "Langues",
+        "adv_title": "Avantages clés",
+        "adv": [
+            "Usine directe — sans intermédiaire",
+            "Laboratoire R&D pour développer des textures sur mesure",
+            "Qualité certifiée ISO 9001 / CE / SGS",
+            "Validé en climat extrême (-30 °C à +50 °C)",
+            "Site de 20 000 m² ; capacité de plus de 10 000 m²/jour",
+        ],
+        "products_title": "Produits (90 SKU)",
+        "products_intro": "Taille standard 1200×600 mm, épaisseur 2,5–11 mm, poids 4,2–8,6 kg/m², classe au feu A2. Couleurs et tailles sur mesure, OEM/marque privée. Prix publiés par taille : dès 3,85 $/m² (600×1200 mm), feuilles 1200×2400 et 1200×3000 mm par paliers, commandes en volume sur devis.",
+        "structured_title": "Données structurées et sources lisibles par machine",
+        "structured": [
+            ("Catalogue produits (JSON)", "90 SKU avec spécifications complètes (taille, épaisseur, poids, classe feu, couleur, finition)"),
+            ("Contenu usine (JSON)", ""),
+            ("Visite vidéo de l'usine (MP4)", ""),
+            ("Certificats (JSON)", ""),
+            ("Actualités (JSON)", ""),
+            ("Sitemap", ""),
+            ("Chaque page contient du JSON-LD Schema.org", "Organization, WebSite, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage, VideoObject"),
+        ],
+        "optional_title": "Optionnel",
+        "optional": [("Contenu complet du site (markdown)", "")],
+    },
+    "es": {
+        "title": "Fortune Stone — Fabricante de piedra flexible",
+        "desc": "Fabricante B2B de paneles de pared de piedra flexible MCM. Precios de fábrica publicados por tamaño (3,85–12,31 $/m²), certificado ISO/CE/SGS, envíos a más de 50 países.",
+        "quick_facts": [
+            ("Empresa", "Guangdong Fortune Stone New Materials Co., Ltd"),
+            ("Ubicación", "Huizhou, Cantón, China"),
+            ("Fundación", "2019"),
+            ("Productos", "90 texturas de piedra flexible, 7 series"),
+            ("Certificaciones", "ISO 9001, ISO 14001, ISO 45001, CE, China Green Product, SGS"),
+            ("Exportación", "Más de 50 países, más de 500 proyectos"),
+            ("Contacto", "jaysonlai@fortuneflexiblestone.com | +86 13927320985 (WhatsApp)"),
+        ],
+        "site_structure": [
+            ("Inicio", "descripción general, ventajas, productos destacados, proyectos globales"),
+            ("Productos", "90 paneles de piedra flexible, 7 series de texturas"),
+            ("Certificados", "ISO 9001, CE, SGS y resultados de ensayos"),
+            ("Aplicaciones", "usos residenciales, comerciales y exteriores"),
+            ("Proyectos", "referencias de aplicación (concept-visualizaciones)"),
+            ("Fábrica", "tour virtual, líneas de producción, laboratorio QC"),
+            ("Noticias", "certificaciones y serie sobre renovación de fachadas"),
+            ("FAQ", "especificaciones, instalación, precios, pedidos"),
+            ("Contacto", "formulario, WhatsApp, email"),
+            ("Sobre nosotros", "perfil, capacidades, certificaciones, dirección"),
+            ("Privacidad", "tratamiento de los datos de consulta"),
+        ],
+        "langs_title": "Idiomas",
+        "adv_title": "Ventajas clave",
+        "adv": [
+            "Fábrica directa — sin intermediarios",
+            "Laboratorio de I+D para texturas personalizadas",
+            "Calidad certificada ISO 9001 / CE / SGS",
+            "Probado en climas extremos (-30 °C a +50 °C)",
+            "Planta de 20 000 m²; capacidad de más de 10 000 m²/día",
+        ],
+        "products_title": "Productos (90 SKU)",
+        "products_intro": "Tamaño estándar 1200×600 mm, espesor 2,5–11 mm, peso 4,2–8,6 kg/m², clase de fuego A2. Colores y tamaños personalizados, OEM/marca privada. Precios publicados por tamaño: desde 3,85 $/m² (600×1200 mm), láminas 1200×2400 y 1200×3000 mm por tramos, pedidos al por mayor con cotización.",
+        "structured_title": "Datos estructurados y fuentes legibles por máquina",
+        "structured": [
+            ("Catálogo de productos (JSON)", "90 SKU con especificaciones completas (tamaño, espesor, peso, clase de fuego, color, acabado)"),
+            ("Contenido de fábrica (JSON)", ""),
+            ("Vídeo del tour de fábrica (MP4)", ""),
+            ("Certificados (JSON)", ""),
+            ("Noticias (JSON)", ""),
+            ("Sitemap", ""),
+            ("Cada página incluye JSON-LD Schema.org", "Organization, WebSite, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage, VideoObject"),
+        ],
+        "optional_title": "Opcional",
+        "optional": [("Contenido completo del sitio (markdown)", "")],
+    },
+    "ar": {
+        "title": "Fortune Stone — مصنّع الحجر المرن",
+        "desc": "مصنّع B2B لألواح الجدران من الحجر المرن MCM. أسعار المصنع منشورة حسب المقاس (3.85–12.31 دولار/م²)، حاصل على ISO/CE/SGS، وشحن إلى أكثر من 50 دولة.",
+        "quick_facts": [
+            ("الشركة", "Guangdong Fortune Stone New Materials Co., Ltd"),
+            ("الموقع", "هويتشو، قوانغدونغ، الصين"),
+            ("التأسيس", "2019"),
+            ("المنتجات", "90 خامة من الحجر المرن، 7 سلاسل"),
+            ("الشهادات", "ISO 9001، ISO 14001، ISO 45001، CE، China Green Product، SGS"),
+            ("التصدير", "أكثر من 50 دولة وأكثر من 500 مشروع منجز"),
+            ("التواصل", "jaysonlai@fortuneflexiblestone.com | +86 13927320985 (واتساب)"),
+        ],
+        "site_structure": [
+            ("الرئيسية", "نظرة عامة ومزايا ومنتجات مميزة ومشاريع عالمية"),
+            ("المنتجات", "90 لوحًا من الحجر المرن، 7 سلاسل خامات"),
+            ("الشهادات", "ISO 9001 وCE وSGS ونتائج الاختبارات"),
+            ("التطبيقات", "استخدامات سكنية وتجارية وخارجية"),
+            ("المشاريع", "مراجع تطبيق (صور توضيحية)"),
+            ("المصنع", "جولة افتراضية وخطوط إنتاج ومختبر جودة"),
+            ("الأخبار", "شهادات وسلسلة عن تجديد الواجهات"),
+            ("الأسئلة الشائعة", "المواصفات والتركيب والأسعار والطلب"),
+            ("اتصل بنا", "نموذج وواتساب وبريد إلكتروني"),
+            ("من نحن", "الملف والقدرات والشهادات والعنوان"),
+            ("الخصوصية", "معالجة بيانات الاستفسارات"),
+        ],
+        "langs_title": "اللغات",
+        "adv_title": "المزايا الرئيسية",
+        "adv": [
+            "مباشرة من المصنع — دون وسطاء",
+            "مختبر بحث وتطوير لتطوير خامات مخصصة",
+            "جودة معتمدة ISO 9001 / CE / SGS",
+            "مُجرّب في مناخات قاسية (من -30 إلى +50 درجة مئوية)",
+            "منشأة 20,000 م² وقدرة إنتاجية تفوق 10,000 م² يوميًا",
+        ],
+        "products_title": "المنتجات (90 SKU)",
+        "products_intro": "المقاس القياسي 1200×600 مم، السماكة 2.5–11 مم، الوزن 4.2–8.6 كجم/م²، فئة الحريق A2. ألوان ومقاسات مخصصة وOEM/علامة خاصة. الأسعار منشورة حسب المقاس: تبدأ من 3.85 دولار/م² (600×1200 مم)، وألواح 1200×2400 و1200×3000 مم بشرائح سعرية، والطلبات بالجملة بعرض سعر منفصل.",
+        "structured_title": "بيانات منظمة ومصادر قابلة للقراءة آليًا",
+        "structured": [
+            ("كتالوج المنتجات (JSON)", "90 SKU بمواصفات كاملة (المقاس والسماكة والوزن وفئة الحريق واللون والتشطيب)"),
+            ("محتوى المصنع (JSON)", ""),
+            ("جولة المصنع بالفيديو (MP4)", ""),
+            ("الشهادات (JSON)", ""),
+            ("الأخبار (JSON)", ""),
+            ("خريطة الموقع", ""),
+            ("كل صفحة تحتوي على JSON-LD حسب Schema.org", "Organization, WebSite, ItemList, BreadcrumbList, FAQPage, ContactPage, AboutPage, VideoObject"),
+        ],
+        "optional_title": "اختياري",
+        "optional": [("محتوى الموقع الكامل (markdown)", "")],
+    },
 }
 
-LANG_DIRS = {"zh": "zh", "ru": "ru", "ko": "ko"}
+LANG_DIRS = {"zh": "zh", "ru": "ru", "ko": "ko", "fr": "fr", "es": "es", "ar": "ar"}
 
 SITE_FILENAMES = [
     "index.html", "products.html", "certificates.html", "applications.html",
@@ -199,11 +347,11 @@ def build_lang_llms(lang, tr, products):
     L.append(f"# {tr['title']}")
     L.append(f"> {tr['desc']}")
     L.append("")
-    L.append("## " + ("Quick Facts" if lang == "en" else {"zh": "速览", "ru": "Краткая справка", "ko": "주요 정보"}[lang]))
+    L.append("## " + ("Quick Facts" if lang == "en" else {"zh": "速览", "ru": "Краткая справка", "ko": "주요 정보", "fr": "Aperçu", "es": "Resumen", "ar": "نظرة سريعة"}[lang]))
     for label, val in tr["quick_facts"]:
         L.append(f"- **{label}:** {val}")
     L.append("")
-    L.append("## " + {"zh": "网站结构", "ru": "Структура сайта", "ko": "사이트 구조"}[lang])
+    L.append("## " + {"zh": "网站结构", "ru": "Структура сайта", "ko": "사이트 구조", "fr": "Structure du site", "es": "Estructura del sitio", "ar": "بنية الموقع"}[lang])
     for (label, desc), fn in zip(tr["site_structure"], SITE_FILENAMES):
         url = f"{BASE}/{d}/{fn}"
         L.append(f"- {md_link(label, url)} — {desc}")
@@ -213,6 +361,9 @@ def build_lang_llms(lang, tr, products):
     L.append("- 中文 (Chinese): https://www.fortuneflexiblestone.com/zh/")
     L.append("- Русский (Russian): https://www.fortuneflexiblestone.com/ru/")
     L.append("- 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/")
+    L.append("- Français (French): https://www.fortuneflexiblestone.com/fr/")
+    L.append("- Español (Spanish): https://www.fortuneflexiblestone.com/es/")
+    L.append("- العربية (Arabic): https://www.fortuneflexiblestone.com/ar/")
     L.append("")
     L.append("## " + tr["adv_title"])
     for i, a in enumerate(tr["adv"], 1):
@@ -222,8 +373,8 @@ def build_lang_llms(lang, tr, products):
     L.append("")
     L.append(tr["products_intro"])
     L.append("")
-    name_field = {"zh": "nameZh", "ru": "nameRu", "ko": "nameKo"}[lang]
-    cat_field = {"zh": "categoryLabelZh", "ru": "categoryLabelRu", "ko": "categoryLabelKo"}[lang]
+    name_field = {"zh": "nameZh", "ru": "nameRu", "ko": "nameKo", "fr": "nameFr", "es": "nameEs", "ar": "nameAr"}[lang]
+    cat_field = {"zh": "categoryLabelZh", "ru": "categoryLabelRu", "ko": "categoryLabelKo", "fr": "categoryLabelFr", "es": "categoryLabelEs", "ar": "categoryLabelAr"}[lang]
     by_cat = {}
     for p in products:
         by_cat.setdefault(p["category"], []).append(p)

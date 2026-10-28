@@ -28,6 +28,9 @@
 - 中文 (Chinese): https://www.fortuneflexiblestone.com/zh/
 - Русский (Russian): https://www.fortuneflexiblestone.com/ru/
 - 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/
+- Français (French): https://www.fortuneflexiblestone.com/fr/
+- Español (Spanish): https://www.fortuneflexiblestone.com/es/
+- العربية (Arabic): https://www.fortuneflexiblestone.com/ar/
 
 ## Ключевые преимущества
 1. Прямые поставки с завода — без посредников

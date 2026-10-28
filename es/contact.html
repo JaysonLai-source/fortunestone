@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact</title>
+<link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
+<meta name="description" content="Fabricante profesional de piedra flexible MCM. Venta directa de fábrica, calidad certificada ISO/CE/SGS, envíos globales.">
+<link rel="canonical" href="https://www.fortuneflexiblestone.com/es/contact">
+<link rel="alternate" hreflang="en" href="https://www.fortuneflexiblestone.com/contact">
+<link rel="alternate" hreflang="zh" href="https://www.fortuneflexiblestone.com/zh/contact">
+<link rel="alternate" hreflang="ru" href="https://www.fortuneflexiblestone.com/ru/contact">
+<link rel="alternate" hreflang="ko" href="https://www.fortuneflexiblestone.com/ko/contact">
+<link rel="alternate" hreflang="fr" href="https://www.fortuneflexiblestone.com/fr/contact">
+<link rel="alternate" hreflang="es" href="https://www.fortuneflexiblestone.com/es/contact">
+<link rel="alternate" hreflang="ar" href="https://www.fortuneflexiblestone.com/ar/contact">
+<link rel="alternate" hreflang="x-default" href="https://www.fortuneflexiblestone.com/contact">
+<link rel="stylesheet" href="../css/style.css?v=14">
+<meta property="og:title" content="Contact">
+<meta property="og:description" content="Fabricante profesional de piedra flexible MCM. Venta directa de fábrica, calidad certificada ISO/CE/SGS, envíos globales.">
+<meta property="og:image" content="https://www.fortuneflexiblestone.com/images/logo-icon.png">
+<meta property="og:url" content="https://www.fortuneflexiblestone.com/es/contact">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact", "url": "https://www.fortuneflexiblestone.com/es/contact", "inLanguage": "es", "about": {"@id": "https://www.fortuneflexiblestone.com/#organization"}}</script>
+</head>
+<body>
+<main class="page-main">
+<header class="site-header">
+  <div class="container">
+    <a href="./" class="logo"><img src="../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="./" class="active">Inicio</a></li>
+        <li><a href="products">Productos</a></li>
+        <li><a href="certificates">Certificados</a></li>
+        <li><a href="applications">Aplicaciones</a></li>
+        <li><a href="projects">Proyectos</a></li>
+        <li><a href="factory">Fábrica</a></li>
+        <li><a href="news">Noticias</a></li>
+        <li><a href="faq">FAQ</a></li>
+        <li><a href="contact">Contacto</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+
+<section class="page-header"><div class="container"><h1>Contacto</h1><p>Contacto</p></div></section>
+<div class="section" style="padding-top:20px"><div class="container">
+  <div class="breadcrumb"><a href="./">Inicio</a> / <span>Contacto</span></div>
+  <div class="contact-grid" style="margin-top:24px">
+    <div class="contact-info">
+      <h2>¿Listo para comprar piedra flexible?</h2>
+      <div class="contact-methods">
+        <div class="contact-method"><div class="contact-method-icon">📧</div><div><div class="label">Email</div><div class="value">jaysonlai@fortuneflexiblestone.com</div></div></div>
+        <div class="contact-method"><div class="contact-method-icon">📱</div><div><div class="label">WhatsApp / Phone</div><div class="value">+86 13927320985</div></div></div>
+        <div class="contact-method"><div class="contact-method-icon">🏭</div><div><div class="label">Factory</div><div class="value">Group Xiaodenglong, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou, Guangdong, 516100, China</div></div></div>
+      </div>
+      <div style="margin-top:24px"><a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp btn-lg">WhatsApp</a></div>
+    </div>
+    <div class="contact-form">
+      <h3 style="margin-bottom:20px">Cotización gratis</h3>
+      <form id="contact-form" onsubmit="return false">
+        <div class="form-group"><label>Tu nombre *</label><input type="text" name="name" required></div>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <div class="form-group"><label>Empresa</label><input type="text" name="company"></div>
+        <div class="form-group"><label>Email *</label><input type="email" name="email" required></div>
+        <div class="form-group"><label>WhatsApp / Teléfono</label><input type="text" name="phone"></div>
+        <div class="form-group"><label>País / Región</label><input type="text" name="country"></div>
+        <div class="form-group"><label>Me interesa</label><select name="interest" style="width:100%;padding:12px;border:1px solid #E5E7EB;border-radius:6px"><option>Product Inquiry</option><option>Sample Kit</option><option>OEM / Private Label</option></select></div>
+        <div class="form-group"><label>Mensaje</label><textarea name="message"></textarea></div>
+        <button type="submit" class="btn btn-primary" id="submit-btn" style="width:100%;justify-content:center" onclick="handleSubmit()">Enviar consulta →</button>
+      </form>
+      <div id="form-msg" style="text-align:center;margin-top:16px;display:none"></div>
+      <script>
+      async function handleSubmit() {
+        var form = document.getElementById('contact-form');
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        var btn = document.getElementById('submit-btn'); var msg = document.getElementById('form-msg');
+        btn.disabled = true; msg.style.display = 'none';
+        try {
+          var res = await fetch('https://formsubmit.co/ajax/jaysonlai@fortuneflexiblestone.com', {method:'POST',body:new FormData(form)});
+          if (res.ok) { form.reset(); msg.style.display='block'; msg.style.color='#059669'; msg.innerHTML='Thank you!'; }
+          else throw new Error();
+        } catch(e) { msg.style.display='block'; msg.style.color='#DC2626'; msg.innerHTML='Submission failed. Email jaysonlai@fortuneflexiblestone.com'; }
+        btn.disabled = false;
+      }
+      </script>
+    </div>
+  </div>
+</div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
+      <div class="footer-col"><h4>Enlaces rápidos</h4><a href="products">Productos</a><a href="applications">Aplicaciones</a><a href="projects">Proyectos</a><a href="factory">Fábrica</a></div>
+      <div class="footer-col"><h4>Recursos</h4><a href="certificates">Certificados</a><a href="news">Noticias</a><a href="faq">FAQ</a><a href="about">Sobre nosotros</a><a href="privacy">Privacidad</a></div>
+      <div class="footer-col"><h4>Contacto</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd · Todos los derechos reservados.</span><span>ISO 9001 · CE · SGS</span></div>
+  </div>
+</footer>
+
+<div class="float-wa">💬</div>
+<div class="float-wa-popup">
+  <h4>Chatea con nosotros en WhatsApp</h4>
+  <p>Respuestas rápidas sobre productos, precios y muestras.</p>
+  <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Iniciar chat →</a>
+</div>
+
+<script src="../js/main.js?v=10" defer></script>
+</body>
+</html>

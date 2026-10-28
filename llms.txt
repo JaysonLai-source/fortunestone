@@ -28,12 +28,18 @@
 - 中文 (Chinese): https://www.fortuneflexiblestone.com/zh/
 - Русский (Russian): https://www.fortuneflexiblestone.com/ru/
 - 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/
+- Français (French): https://www.fortuneflexiblestone.com/fr/
+- Español (Spanish): https://www.fortuneflexiblestone.com/es/
+- العربية (Arabic): https://www.fortuneflexiblestone.com/ar/
 
 ## Language-specific llms.txt
 - English: https://www.fortuneflexiblestone.com/llms.txt
 - 中文 (Chinese): https://www.fortuneflexiblestone.com/zh/llms.txt
 - Русский (Russian): https://www.fortuneflexiblestone.com/ru/llms.txt
 - 한국어 (Korean): https://www.fortuneflexiblestone.com/ko/llms.txt
+- Français (French): https://www.fortuneflexiblestone.com/fr/llms.txt
+- Español (Spanish): https://www.fortuneflexiblestone.com/es/llms.txt
+- العربية (Arabic): https://www.fortuneflexiblestone.com/ar/llms.txt
 
 ## Core Advantages
 1. Factory-direct supply — no middlemen

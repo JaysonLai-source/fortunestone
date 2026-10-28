@@ -659,3 +659,12 @@ img{content-visibility:auto;contain-intrinsic-size:auto 400px}
 .product-card,.project-card,.factory-card,.blog-card,.cert-card{contain:layout style paint}
 .hero-bg img,.hero-overlay,.page-header{contain:layout style paint}
 
+
+/* ── RTL (Arabic) ─────────────────────────────────────── */
+html[dir=""rtl""] body { direction: rtl; text-align: right; }
+html[dir=""rtl""] .nav-links, html[dir=""rtl""] .breadcrumb { direction: rtl; }
+html[dir=""rtl""] .detail-grid, html[dir=""rtl""] .contact-grid,
+html[dir=""rtl""] .company-grid, html[dir=""rtl""] .footer-grid,
+html[dir=""rtl""] .detail-info { direction: rtl; }
+html[dir=""rtl""] .product-card, html[dir=""rtl""] .app-card,
+html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }

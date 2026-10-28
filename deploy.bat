@@ -11,7 +11,15 @@ echo ║   Fortune Stone - Deploy to Cloudflare       ║
 echo ╚══════════════════════════════════════════════╝
 echo.
 
-echo [1/11] Regenerating product pages...
+echo [1/12] Generating fr/es/ar static pages...
+py generate_static_pages.py
+if %errorlevel% neq 0 (
+    echo [ERROR] Static page generation failed.
+    pause
+    exit /b 1
+)
+
+echo [2/12] Regenerating product pages...
 py generate_products.py
 if %errorlevel% neq 0 (
     echo [ERROR] Product page generation failed. Check that Python is installed.
@@ -19,7 +27,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [2/11] Regenerating news pages...
+echo [3/12] Regenerating news pages...
 py generate_news.py
 if %errorlevel% neq 0 (
     echo [ERROR] News page generation failed.
@@ -27,7 +35,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [3/11] Regenerating certificates / about / privacy pages...
+echo [4/12] Regenerating certificates / about / privacy pages...
 py generate_pages.py
 if %errorlevel% neq 0 (
     echo [ERROR] Static page generation failed.
@@ -35,7 +43,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [4/11] Generating video sitemap...
+echo [5/12] Generating video sitemap...
 py generate_video_sitemap.py
 if %errorlevel% neq 0 (
     echo [ERROR] Video sitemap generation failed.
@@ -43,7 +51,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [5/11] Generating language llms.txt...
+echo [6/12] Generating language llms.txt...
 py generate_llms.py
 if %errorlevel% neq 0 (
     echo [ERROR] llms.txt generation failed.
@@ -51,21 +59,21 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [6/11] Generating llms-full.txt catalog...
+echo [7/12] Generating llms-full.txt catalog...
 py generate_llms_full.py
 
-echo [7/11] Adding About / Privacy footer links...
+echo [8/12] Adding About / Privacy footer links...
 py inject_footer_links.py
 
-echo [8/11] Normalizing URLs to extensionless form...
+echo [9/12] Normalizing URLs to extensionless form...
 py normalize_urls.py
 
 echo.
-echo [9/11] Checking git status...
+echo [10/12] Checking git status...
 git status --short
 
 echo.
-echo [10/11] Building clean publish folder + deploying to Cloudflare Pages...
+echo [11/12] Building clean publish folder + deploying to Cloudflare Pages...
 if exist "_deploy" rmdir /s /q "_deploy"
 mkdir "_deploy"
 robocopy . "_deploy" /E /NFL /NDL /NJH /NJS /NP ^
@@ -83,7 +91,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [11/11] Notifying Bing / Yandex via IndexNow...
+echo [12/12] Notifying Bing / Yandex via IndexNow...
 py indexnow_ping.py
 
 echo.

@@ -18,6 +18,9 @@ HEADS = {
     "zh": (("资源",), "关于我们", "隐私政策"),
     "ru": (("Материалы", "Ресурсы"), "О компании", "Политика конфиденциальности"),
     "ko": (("자료실", "자료"), "회사 소개", "개인정보 처리방침"),
+    "fr": (("Ressources",), "À propos", "Confidentialité"),
+    "es": (("Recursos",), "Sobre nosotros", "Privacidad"),
+    "ar": (("الموارد",), "من نحن", "الخصوصية"),
 }
 SKIP = {"admin.html", "404.html", "thanks.html", "product-detail.html"}
 
@@ -34,6 +37,12 @@ def lang_of(path, text):
         return "ru"
     if "<html lang=\"ko" in text:
         return "ko"
+    if "<html lang=\"fr" in text:
+        return "fr"
+    if "<html lang=\"es" in text:
+        return "es"
+    if "<html lang=\"ar" in text:
+        return "ar"
     return "en"
 
 

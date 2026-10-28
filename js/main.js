@@ -76,21 +76,31 @@ document.addEventListener('DOMContentLoaded', () => {
     if (path.startsWith('/ru/')) { cur = 'ru'; base = path.slice(3); }
     else if (path.startsWith('/zh/')) { cur = 'zh'; base = path.slice(3); }
     else if (path.startsWith('/ko/')) { cur = 'ko'; base = path.slice(3); }
+    else if (path.startsWith('/fr/')) { cur = 'fr'; base = path.slice(3); }
+    else if (path.startsWith('/es/')) { cur = 'es'; base = path.slice(3); }
+    else if (path.startsWith('/ar/')) { cur = 'ar'; base = path.slice(3); }
     if (base === '' || base === '/') base = '/';
     const enUrl = base;
     const ruUrl = '/ru' + base;
     const zhUrl = '/zh' + base;
     const koUrl = '/ko' + base;
+    const frUrl = '/fr' + base;
+    const esUrl = '/es' + base;
+    const arUrl = '/ar' + base;
     const langs = [
       { code: 'EN', url: enUrl, active: cur === 'en' },
-      { code: 'RU', url: ruUrl, active: cur === 'ru' },
       { code: '中文', url: zhUrl, active: cur === 'zh' },
-      { code: '한국어', url: koUrl, active: cur === 'ko' }
+      { code: 'RU', url: ruUrl, active: cur === 'ru' },
+      { code: '한국어', url: koUrl, active: cur === 'ko' },
+      { code: 'FR', url: frUrl, active: cur === 'fr' },
+      { code: 'ES', url: esUrl, active: cur === 'es' },
+      { code: 'العربية', url: arUrl, active: cur === 'ar' }
     ];
+    const curLabel = { en: 'EN', zh: '中文', ru: 'RU', ko: '한국어', fr: 'FR', es: 'ES', ar: 'العربية' }[cur] || 'EN';
     const li = document.createElement('li');
     li.className = 'lang-switch-wrap';
-    li.innerHTML = '<button class="lang-btn" type="button" aria-label="언어 변경">🌐 <span>' +
-      (cur === 'en' ? 'EN' : cur === 'ru' ? 'RU' : cur === 'zh' ? '中文' : '한국어') + '</span></button>' +
+    li.innerHTML = '<button class="lang-btn" type="button" aria-label="Language">🌐 <span>' +
+      curLabel + '</span></button>' +
       '<ul class="lang-dropdown">' +
       langs.map(l => '<li><a href="' + l.url + '"' + (l.active ? ' class="active"' : '') + '>' + l.code + '</a></li>').join('') +
       '</ul>';
