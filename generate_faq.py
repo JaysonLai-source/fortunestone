@@ -392,6 +392,10 @@ QA = {
 }
 
 
+def esc(s):
+    return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
 def faq_schema(lang):
     main = []
     for cat, qas in QA[lang]:
@@ -408,9 +412,9 @@ def build(lang):
         f'<div class="breadcrumb"><a href="./">{GP.LANGS[lang]["nav"][0][0]}</a> / <span>{GP.LANGS[lang]["nav"][7][0]}</span></div>',
     ]
     for cat, qas in QA[lang]:
-        body_parts.append(f'<h2 class="section-title" style="margin:36px 0 16px">{cat}</h2><div class="faq-list">')
+        body_parts.append(f'<h2 class="section-title" style="margin:36px 0 16px">{esc(cat)}</h2><div class="faq-list">')
         for i, (q, a) in enumerate(qas, 1):
-            body_parts.append(f'<div class="faq-item"><button class="faq-q">Q{i}: {q}</button><div class="faq-a"><p>{a}</p></div></div>')
+            body_parts.append(f'<div class="faq-item"><button class="faq-q">Q{i}: {esc(q)}</button><div class="faq-a"><p>{esc(a)}</p></div></div>')
         body_parts.append("</div>")
     body_parts.append('</div></div>')
     body_parts.append(f'<section class="cta-bar"><div class="container"><h2>{GP.ABOUT_CTA[lang][0]}</h2><p>{GP.ABOUT_CTA[lang][1]}</p><a href="contact" class="btn btn-primary btn-lg">{GP.ABOUT_CTA[lang][2]}</a></div></section>')
@@ -419,11 +423,15 @@ def build(lang):
     return GP.head_html(lang, GP.LANGS[lang]["nav"][7][0], desc, "faq", faq_schema(lang)) + body + GP.footer_html(lang)
 
 
+DIRS = {"en": "", "zh": "zh", "ru": "ru", "ko": "ko", "fr": "fr", "es": "es", "ar": "ar"}
+
+
 def main():
     for lang in QA:
-        (ROOT / lang).mkdir(exist_ok=True)
-        (ROOT / lang / "faq.html").write_text(build(lang), encoding="utf-8")
-        print(f"Generated {lang}/faq.html ({sum(len(q) for _, q in QA[lang])} Q&A)")
+        d = DIRS[lang]
+        out = ROOT / d / "faq.html" if d else ROOT / "faq.html"
+        out.write_text(build(lang), encoding="utf-8")
+        print(f"Generated {d + '/' if d else ''}faq.html ({sum(len(q) for _, q in QA[lang])} Q&A)")
 
 
 if __name__ == "__main__":
