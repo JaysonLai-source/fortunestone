@@ -1994,7 +1994,7 @@ def render_listing_pages(products):
         products_path = ROOT / rel_dir / "products.html"
 
         idx_text = index_path.read_text(encoding="utf-8")
-        idx_text = _fill_marker(idx_text, "HOT", "".join(_product_card(p, lang, with_hot=False) for p in featured[:6]))
+        idx_text = _fill_marker(idx_text, "HOT", "".join(_product_card(p, lang, with_hot=False) for p in featured[:8]))
         index_path.write_text(idx_text, encoding="utf-8")
 
         pr_text = products_path.read_text(encoding="utf-8")
