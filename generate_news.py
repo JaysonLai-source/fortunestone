@@ -101,7 +101,46 @@ def _breadcrumb_schema(item, url):
     }
 
 
-def page_html(item, content_html):
+def _roman(n):
+    return {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII"}[n]
+
+
+def _series_nav(item, news_list):
+    """In-series navigation for the 'Reshaping Facades' multi-part series."""
+    series = [n for n in news_list if n.get("tag") == "Insights"]
+    if len(series) < 2 or item.get("tag") != "Insights":
+        return ""
+    idx = next((i for i, n in enumerate(series) if n["id"] == item["id"]), None)
+    if idx is None:
+        return ""
+    parts = []
+    for i, n in enumerate(series):
+        label = f"Part {_roman(i + 1)}"
+        if i == idx:
+            parts.append(
+                '<span style="display:inline-block;padding:6px 12px;border-radius:6px;'
+                'background:#1e3a5f;color:#fff;font-size:0.85rem">' + label + "</span>"
+            )
+        else:
+            parts.append(
+                f'<a href="{n["id"]}.html" style="display:inline-block;padding:6px 12px;'
+                f'border:1px solid #cbd5e1;border-radius:6px;font-size:0.85rem;color:#1e3a5f">{label}</a>'
+            )
+    prev_html = next_html = ""
+    if idx > 0:
+        prev_html = f'<a href="{series[idx - 1]["id"]}.html" style="color:#1e3a5f;font-weight:500">← Part {_roman(idx)}</a>'
+    if idx < len(series) - 1:
+        next_html = f'<a href="{series[idx + 1]["id"]}.html" style="color:#1e3a5f;font-weight:500">Part {_roman(idx + 2)} →</a>'
+    return (
+        '<div style="margin-top:28px;padding:16px;background:#f8fafc;border:1px solid #e5e7eb;border-radius:8px">'
+        '<div style="font-weight:600;color:#1e3a5f;margin-bottom:10px">Reshaping Facades — a seven-part series by Fortune Stone</div>'
+        '<div style="display:flex;flex-wrap:wrap;gap:8px">' + "".join(parts) + "</div>"
+        '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:0.9rem">'
+        + prev_html + "<span></span>" + next_html + "</div></div>"
+    )
+
+
+def page_html(item, content_html, series_html=""):
     nid = item["id"]
     title = item.get("title", "")
     date = item.get("date", "")
@@ -202,6 +241,8 @@ def page_html(item, content_html):
       <a href="../news.html" class="btn btn-outline-dark btn-lg">&larr; Back to News</a>
       <a href="../contact.html" class="btn btn-primary btn-lg">Contact Us</a>
     </div>
+
+    {series_html}
   </div>
 </div>
 
@@ -292,7 +333,8 @@ def main():
     NEWS_DIR.mkdir(exist_ok=True)
     for item in news_list:
         content_html = news_content_html(item.get("docx", ""))
-        (NEWS_DIR / f"{item['id']}.html").write_text(page_html(item, content_html), encoding="utf-8")
+        series_html = _series_nav(item, news_list)
+        (NEWS_DIR / f"{item['id']}.html").write_text(page_html(item, content_html, series_html), encoding="utf-8")
 
     render_news_listing(news_list)
 

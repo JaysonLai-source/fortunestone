@@ -603,6 +603,7 @@ def page_html(p, products):
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a href="../contact.html" class="btn btn-primary btn-lg">Get Quote</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">Applications →</a>
           <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Back to Products</a>
         </div>
       </div>
@@ -750,6 +751,7 @@ def page_html_zh(p, products):
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a href="../contact.html" class="btn btn-primary btn-lg">获取报价</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">应用场景 →</a>
           <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; 返回产品</a>
         </div>
       </div>
@@ -898,6 +900,7 @@ def page_html_ko(p, products):
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a href="../contact.html" class="btn btn-primary btn-lg">견적 문의</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">적용 사례 →</a>
           <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; 제품 목록으로</a>
         </div>
       </div>
@@ -1047,6 +1050,7 @@ def page_html_ru(p, products):
         <div class="detail-specs">{specs_html}</div>
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
           <a href="../contact.html" class="btn btn-primary btn-lg">Получить расчёт</a>
+          <a href="../applications.html" class="btn btn-outline-dark btn-lg">Применение →</a>
           <a href="../products.html" class="btn btn-outline-dark btn-lg">&larr; Назад к продукции</a>
         </div>
       </div>
