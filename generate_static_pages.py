@@ -40,7 +40,7 @@ T = {
         "hot_label": "Produits phares", "hot_h2": "Textures de pierre flexible populaires",
         "apps_h2": "Où la pierre flexible excelle", "app_res": "Résidentiel", "app_com": "Commercial", "app_ext": "Extérieur",
         "proj_label": "Références", "proj_h2": "Textures en contexte réel",
-        "proj1": "Hall d'hôtel — travertin", "proj2": "Résidence — ardoise", "proj3": "Tour de bureaux — calcaire",
+        "proj1": "Hall d'hôtel — travertin", "proj2": "Résidence — ardoise", "proj3": "Tour de bureaux — calcaire", "proj4": "Chaîne de restaurants — bois",
         "expo_h2": "Salons et export mondial",
         "expo1": "Salon de la décoration du bâtiment (Canton)", "expo2": "Salon des matériaux de construction", "expo3": "Salon régional de Foshan",
         "cert_label": "Qualité certifiée", "cert_h2": "Certifications et rapports d'essais",
@@ -76,7 +76,7 @@ T = {
         "hot_label": "Productos destacados", "hot_h2": "Texturas populares de piedra flexible",
         "apps_h2": "Donde destaca la piedra flexible", "app_res": "Residencial", "app_com": "Comercial", "app_ext": "Exterior",
         "proj_label": "Referencias", "proj_h2": "Texturas en contextos reales",
-        "proj1": "Lobby de hotel — travertino", "proj2": "Residencia — pizarra", "proj3": "Torre de oficinas — caliza",
+        "proj1": "Lobby de hotel — travertino", "proj2": "Residencia — pizarra", "proj3": "Torre de oficinas — caliza", "proj4": "Cadena de restaurantes — madera",
         "expo_h2": "Ferias y exportación global",
         "expo1": "Feria de decoración de edificios (Cantón)", "expo2": "Feria de materiales de construcción", "expo3": "Feria regional de Foshan",
         "cert_label": "Calidad certificada", "cert_h2": "Certificaciones e informes de ensayo",
@@ -112,7 +112,7 @@ T = {
         "hot_label": "منتجات مميزة", "hot_h2": "خامات الحجر المرن الأكثر رواجًا",
         "apps_h2": "أين يتألق الحجر المرن", "app_res": "سكني", "app_com": "تجاري", "app_ext": "خارجي",
         "proj_label": "مراجع", "proj_h2": "الخامات في سياقات حقيقية",
-        "proj1": "ردهة فندق — ترافرتين", "proj2": "مبنى سكني — أردواز", "proj3": "برج مكاتب — حجر جيري",
+        "proj1": "ردهة فندق — ترافرتين", "proj2": "مبنى سكني — أردواز", "proj3": "برج مكاتب — حجر جيري", "proj4": "سلسلة مطاعم — خشب",
         "expo_h2": "المعارض والتصدير العالمي",
         "expo1": "معرض ديكور المباني (قوانغتشو)", "expo2": "معرض مواد البناء", "expo3": "معرض فوشان الإقليمي",
         "cert_label": "جودة معتمدة", "cert_h2": "الشهادات وتقارير الاختبار",
@@ -338,6 +338,7 @@ def gen_index(lang):
       <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-01.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj1']}</h3></div></div>
       <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-02.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj2']}</h3></div></div>
       <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-03.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj3']}</h3></div></div>
+      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-04.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj4']}</h3></div></div>
     </div>
   </div>
 </section>
