@@ -66,7 +66,7 @@ def main():
     check = "--check" in sys.argv
     stats = {"ok": 0, "skip": 0, "nofooter": 0}
     for path in sorted(ROOT.rglob("*.html")):
-        if any(part.startswith(".") for part in path.parts):
+        if any(part.startswith((".", "_")) for part in path.relative_to(ROOT).parts):
             continue
         if path.name in SKIP:
             continue

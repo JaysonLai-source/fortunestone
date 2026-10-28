@@ -31,6 +31,7 @@ LANGS = {
         "footer_about": "Professional flexible stone manufacturer & architectural surface solution provider.",
         "footer_quick": "Quick Links", "footer_res": "Resources", "footer_contact": "Contact",
         "footer_copy": "All rights reserved.", "footer_certs": "ISO 9001 · CE · SGS Certified",
+        "about_label": "About", "privacy_label": "Privacy",
         "wa_title": "Chat with us on WhatsApp",
         "wa_text": "Get quick answers about products, pricing, and samples.",
         "wa_btn": "Start Chat →",
@@ -44,6 +45,7 @@ LANGS = {
         "footer_about": "专业软瓷制造商和建筑饰面解决方案供应商。",
         "footer_quick": "快捷链接", "footer_res": "资源", "footer_contact": "联系方式",
         "footer_copy": "版权所有。", "footer_certs": "ISO 9001 · CE · SGS 认证",
+        "about_label": "关于我们", "privacy_label": "隐私政策",
         "wa_title": "WhatsApp 在线咨询",
         "wa_text": "产品、价格、样品问题，随时问我们。",
         "wa_btn": "开始对话 →",
@@ -57,6 +59,7 @@ LANGS = {
         "footer_about": "Производитель гибкого камня и поставщик архитектурных решений.",
         "footer_quick": "Быстрые ссылки", "footer_res": "Материалы", "footer_contact": "Контакты",
         "footer_copy": "Все права защищены.", "footer_certs": "ISO 9001 · CE · SGS",
+        "about_label": "О компании", "privacy_label": "Политика конфиденциальности",
         "wa_title": "Напишите нам в WhatsApp",
         "wa_text": "Ответим на вопросы о продукте, цене и образцах.",
         "wa_btn": "Начать чат →",
@@ -70,6 +73,7 @@ LANGS = {
         "footer_about": "플렉시블 스톤 제조사이자 건축 마감재 솔루션 공급 기업입니다.",
         "footer_quick": "바로가기", "footer_res": "자료실", "footer_contact": "연락처",
         "footer_copy": "모든 권리 보유.", "footer_certs": "ISO 9001 · CE · SGS 인증",
+        "about_label": "회사 소개", "privacy_label": "개인정보 처리방침",
         "wa_title": "WhatsApp 상담",
         "wa_text": "제품·가격·샘플 관련 문의에 빠르게 답변해 드립니다.",
         "wa_btn": "상담 시작하기 →",
@@ -165,6 +169,7 @@ HEAD = {
            "cert_sub": "Quality certifications and independently verified SGS test results for our MCM flexible stone panels.",
            "cert_note": "All certificates and SGS reports listed here are issued to Guangdong Fortune Stone New Materials Co., Ltd. Scanned copies of each certificate image can be opened below; full PDF reports are available on request.",
            "tbl_item": "Test item", "tbl_std": "Standard", "tbl_res": "Result",
+           "tbl_title": "Key SGS test results",
            "cert_cta_h": "Need the full test report?",
            "cert_cta_p": "We send the complete SGS PDF reports and certificates for your compliance file on request.",
            "cert_cta_b": "Request documentation →",
@@ -180,6 +185,7 @@ HEAD = {
            "cert_sub": "软瓷（MCM 柔性石材）墙板的质量认证与 SGS 第三方检测结果。",
            "cert_note": "以下证书与 SGS 报告均归属于广东鑫润石新材料有限公司。可点击下方图片查看证书原件；完整 PDF 报告可向我们索取。",
            "tbl_item": "检测项目", "tbl_std": "执行标准", "tbl_res": "检测结果",
+           "tbl_title": "关键 SGS 检测结果",
            "cert_cta_h": "需要完整检测报告？",
            "cert_cta_p": "可提供完整 SGS 报告与证书 PDF，用于您的合规备案。",
            "cert_cta_b": "索取资料 →",
@@ -195,6 +201,7 @@ HEAD = {
            "cert_sub": "Сертификаты качества и независимые результаты испытаний SGS для панелей гибкого камня.",
            "cert_note": "Все сертификаты и отчёты SGS выданы компании Guangdong Fortune Stone New Materials Co., Ltd. Скан-копии открываются ниже, полные PDF-отчёты — по запросу.",
            "tbl_item": "Показатель", "tbl_std": "Стандарт", "tbl_res": "Результат",
+           "tbl_title": "Ключевые результаты испытаний SGS",
            "cert_cta_h": "Нужен полный протокол испытаний?",
            "cert_cta_p": "По запросу отправляем полные PDF-отчёты SGS и сертификаты для вашего комплаенс-досье.",
            "cert_cta_b": "Запросить документы →",
@@ -210,6 +217,7 @@ HEAD = {
            "cert_sub": "플렉시블 스톤 벽재의 품질 인증과 SGS 제3자 시험 결과입니다.",
            "cert_note": "아래 인증서와 SGS 성적서는 모두 Guangdong Fortune Stone New Materials Co., Ltd. 명의로 발급되었습니다. 인증서 원본 이미지는 아래에서 확인하실 수 있으며, 전체 PDF 성적서는 요청 시 제공해 드립니다.",
            "tbl_item": "시험 항목", "tbl_std": "기준", "tbl_res": "결과",
+           "tbl_title": "주요 SGS 시험 결과",
            "cert_cta_h": "전체 시험 성적서가 필요하신가요?",
            "cert_cta_p": "컴플라이언스 자료용 SGS 성적서와 인증서 PDF를 요청 시 보내드립니다.",
            "cert_cta_b": "자료 요청 →",
@@ -297,10 +305,10 @@ def footer_html(lang):
     <div class="footer-grid">
       <div class="footer-col"><h4>{org_name}</h4><p>{cfg['footer_about']}</p></div>
       <div class="footer-col"><h4>{cfg['footer_quick']}</h4><a href="{rel}products">{cfg['nav'][1][0]}</a><a href="{rel}applications">{cfg['nav'][3][0]}</a><a href="{rel}projects">{cfg['nav'][4][0]}</a><a href="{rel}factory">{cfg['nav'][5][0]}</a></div>
-      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="{rel}certificates">{cfg['nav'][2][0]}</a><a href="{rel}news">{cfg['nav'][6][0]}</a><a href="{rel}faq">{cfg['nav'][7][0]}</a><a href="{rel}about">About</a><a href="{rel}privacy">Privacy</a></div>
+      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="{rel}certificates">{cfg['nav'][2][0]}</a><a href="{rel}news">{cfg['nav'][6][0]}</a><a href="{rel}faq">{cfg['nav'][7][0]}</a><a href="{rel}about">{cfg['about_label']}</a><a href="{rel}privacy">{cfg['privacy_label']}</a></div>
       <div class="footer-col"><h4>{cfg['footer_contact']}</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}</p></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 {org_name} {copy}</span><span>{cfg['footer_certs']}</span></div>
+    <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span></div>
   </div>
 </footer>
 
@@ -375,7 +383,7 @@ def certificates_page(lang):
 {chr(10).join(cards)}
     </div>
 
-    <h2 class="section-title" style="margin:56px 0 20px">{t['tbl_item']}</h2>
+    <h2 class="section-title" style="margin:56px 0 20px">{t['tbl_title']}</h2>
     <div class="report-table-wrap">
       <table class="report-table">
         <thead><tr><th>{t['tbl_item']}</th><th>{t['tbl_std']}</th><th>{t['tbl_res']}</th></tr></thead>
