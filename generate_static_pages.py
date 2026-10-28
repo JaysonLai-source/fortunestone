@@ -49,6 +49,8 @@ T = {
         "cta_b": "Devis et kit d'échantillons gratuits →",
         "tbl_item": "Essai", "tbl_std": "Norme", "tbl_res": "Résultat",
         "all_prods": "Voir les 90 produits →",
+        "prodadv_label": "Avantages produit",
+        "view_certs": "Voir les certificats →",
         "contact_cta": "Nous contacter →",
     },
     "es": {
@@ -83,6 +85,8 @@ T = {
         "cta_b": "Cotización y kit de muestras gratis →",
         "tbl_item": "Ensayo", "tbl_std": "Norma", "tbl_res": "Resultado",
         "all_prods": "Ver los 90 productos →",
+        "prodadv_label": "Ventajas del producto",
+        "view_certs": "Ver certificados →",
         "contact_cta": "Contáctanos →",
     },
     "ar": {
@@ -117,6 +121,8 @@ T = {
         "cta_b": "عرض سعر ومجموعة عينات مجانية →",
         "tbl_item": "الاختبار", "tbl_std": "المعيار", "tbl_res": "النتيجة",
         "all_prods": "عرض 90 منتجًا →",
+        "prodadv_label": "مزايا المنتج",
+        "view_certs": "عرض الشهادات →",
         "contact_cta": "اتصل بنا →",
     },
 }
@@ -288,7 +294,7 @@ def gen_index(lang):
 
 <section class="section">
   <div class="container">
-    <div class="text-center"><span class="section-label">{t['who_label']}</span><h2 class="section-title">{t['prodadv_h2']}</h2></div>
+    <div class="text-center"><span class="section-label">{t['prodadv_label']}</span><h2 class="section-title">{t['prodadv_h2']}</h2></div>
     <div class="adv-grid">
       <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/flexible-curved-surface.webp" alt="" loading="lazy"></div><h3>{t['prodadv1_h']}</h3><p>{t['prodadv1_p']}</p></div>
       <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/lightweight-transport.webp" alt="" loading="lazy"></div><h3>{t['prodadv2_h']}</h3><p>{t['prodadv2_p']}</p></div>
@@ -347,7 +353,7 @@ def gen_index(lang):
       <div class="cert-badge"><strong>China Green Product</strong><span>Certified</span></div>
     </div>
     {cert_table(lang)}
-    <div class="text-center" style="margin-top:32px"><a href="certificates" class="btn btn-outline-dark">{t['contact_cta']}</a></div>
+    <div class="text-center" style="margin-top:32px"><a href="certificates" class="btn btn-outline-dark">{t['view_certs']}</a></div>
   </div>
 </section>
 
