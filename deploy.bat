@@ -35,10 +35,16 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [4/12] Regenerating certificates / about / privacy pages...
+echo [4/12] Regenerating certificates / about / privacy / faq pages...
 py generate_pages.py
 if %errorlevel% neq 0 (
     echo [ERROR] Static page generation failed.
+    pause
+    exit /b 1
+)
+py generate_faq.py
+if %errorlevel% neq 0 (
+    echo [ERROR] FAQ page generation failed.
     pause
     exit /b 1
 )
