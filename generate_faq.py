@@ -392,6 +392,16 @@ QA = {
 }
 
 
+# merge the extra 5 Q&A per category (faq_extra.py) into the base 5
+try:
+    import faq_extra
+    for _lang, _cats in faq_extra.EXTRA.items():
+        for _i, _extra in enumerate(_cats):
+            QA[_lang][_i][1].extend(_extra)
+except ImportError:
+    pass
+
+
 def esc(s):
     return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
