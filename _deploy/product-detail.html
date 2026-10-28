@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Redirecting… | Fortune Stone</title>
+<link rel="canonical" href="https://www.fortuneflexiblestone.com/products">
+<meta name="robots" content="noindex,follow">
+<script>
+(function () {
+  var id = new URLSearchParams(window.location.search).get('id');
+  function go(url) { window.location.replace(url); }
+  function slugify(name) {
+    var out = '';
+    var s = (name || '').trim().toLowerCase();
+    for (var i = 0; i < s.length; i++) {
+      var ch = s[i];
+      out += (/[a-z0-9-]/.test(ch) ? ch : '-');
+    }
+    return out;
+  }
+  if (!id) { go('products.html'); return; }
+  fetch('data/products.json')
+    .then(function (r) { return r.json(); })
+    .then(function (products) {
+      var p = products.find(function (x) { return x.id === id; });
+      go(p ? 'product/' + slugify(p.name) + '.html' : 'products.html');
+    })
+    .catch(function () { go('products.html'); });
+})();
+</script>
+</head>
+<body style="font-family:sans-serif;max-width:640px;margin:80px auto;text-align:center;color:#4A5568">
+<p>Redirecting…</p>
+<p style="margin-top:16px"><a href="products">View all products &rarr;</a></p>
+</body>
+</html>

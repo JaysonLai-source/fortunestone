@@ -778,8 +778,8 @@ def page_html_zh(p, products):
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col"><h4>广东鑫润石新材料有限公司</h4><p>专业软瓷制造商和建筑饰面解决方案供应商。</p></div>
-      <div class="footer-col"><h4>快速链接</h4><a href="../products.html">产品</a><a href="../../applications.html">应用场景</a><a href="../../projects.html">项目案例</a><a href="../factory.html">工厂参观</a></div>
-      <div class="footer-col"><h4>资源</h4><a href="../../certificates.html">证书</a><a href="../../news.html">新闻</a><a href="../../faq.html">常见问题</a><a href="../contact.html">联系我们</a></div>
+      <div class="footer-col"><h4>快速链接</h4><a href="../products.html">产品</a><a href="../applications.html">应用场景</a><a href="../projects.html">项目案例</a><a href="../factory.html">工厂参观</a></div>
+      <div class="footer-col"><h4>资源</h4><a href="../certificates.html">证书</a><a href="../news.html">新闻</a><a href="../faq.html">常见问题</a><a href="../contact.html">联系我们</a></div>
       <div class="footer-col"><h4>联系方式</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 广东省惠州市博罗县罗阳街道黎村村委会小登龙、大巷、新屋及杨沟</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 广东鑫润石新材料有限公司 版权所有</span><span>ISO 9001 &middot; CE &middot; SGS 认证</span></div>
@@ -1116,6 +1116,8 @@ def sitemap_xml(products):
         ("news.html", "news.html", "weekly", "0.7"),
         ("faq.html", "faq.html", "monthly", "0.7"),
         ("contact.html", "contact.html", "monthly", "0.6"),
+        ("about.html", "about.html", "monthly", "0.6"),
+        ("privacy.html", "privacy.html", "monthly", "0.3"),
         ("ru/index.html", "ru/index.html", "weekly", "0.9"),
         ("ru/products.html", "ru/products.html", "weekly", "0.8"),
         ("ru/certificates.html", "ru/certificates.html", "monthly", "0.7"),
@@ -1125,6 +1127,8 @@ def sitemap_xml(products):
         ("ru/news.html", "ru/news.html", "weekly", "0.6"),
         ("ru/faq.html", "ru/faq.html", "monthly", "0.6"),
         ("ru/contact.html", "ru/contact.html", "monthly", "0.6"),
+        ("ru/about.html", "ru/about.html", "monthly", "0.5"),
+        ("ru/privacy.html", "ru/privacy.html", "monthly", "0.3"),
         ("zh/index.html", "zh/index.html", "weekly", "0.9"),
         ("zh/products.html", "zh/products.html", "weekly", "0.8"),
         ("zh/certificates.html", "zh/certificates.html", "monthly", "0.7"),
@@ -1134,6 +1138,8 @@ def sitemap_xml(products):
         ("zh/news.html", "zh/news.html", "weekly", "0.6"),
         ("zh/faq.html", "zh/faq.html", "monthly", "0.6"),
         ("zh/contact.html", "zh/contact.html", "monthly", "0.6"),
+        ("zh/about.html", "zh/about.html", "monthly", "0.5"),
+        ("zh/privacy.html", "zh/privacy.html", "monthly", "0.3"),
         ("ko/index.html", "ko/index.html", "weekly", "0.9"),
         ("ko/products.html", "ko/products.html", "weekly", "0.8"),
         ("ko/certificates.html", "ko/certificates.html", "monthly", "0.7"),
@@ -1143,6 +1149,8 @@ def sitemap_xml(products):
         ("ko/news.html", "ko/news.html", "weekly", "0.6"),
         ("ko/faq.html", "ko/faq.html", "monthly", "0.6"),
         ("ko/contact.html", "ko/contact.html", "monthly", "0.6"),
+        ("ko/about.html", "ko/about.html", "monthly", "0.5"),
+        ("ko/privacy.html", "ko/privacy.html", "monthly", "0.3"),
     ]
     urls = []
     for file, path, freq, prio in static:
@@ -1317,17 +1325,35 @@ def _replace_schema_block(text, json_str):
     return pattern.sub(repl, text, count=1)
 
 
+CAT_TABS = {
+    "en": {"limestone": "Limestone", "litchi": "Litchi", "slate": "Slate",
+           "wood": "Wood", "brick": "Brick"},
+    "zh": {"limestone": "莱姆石", "litchi": "荔枝面", "slate": "板岩",
+           "wood": "木纹", "brick": "砖纹"},
+    "ru": {"limestone": "Известняк", "litchi": "Личи", "slate": "Сланец",
+           "wood": "Дерево", "brick": "Кирпич"},
+    "ko": {"limestone": "라임스톤", "litchi": "리치", "slate": "슬레이트",
+           "wood": "우드", "brick": "브릭"},
+}
+
+
 def _filter_tabs(products, lang):
     cfg = LISTING_LANGS[lang]
+    labels = CAT_TABS[lang]
     n_star = sum(1 for p in products if p.get("featured"))
-    n_trav = sum(1 for p in products if p.get("category") == "travertine")
-    n_tex = sum(1 for p in products if p.get("category") == "texture")
+    counts = {}
+    for p in products:
+        counts[p.get("category")] = counts.get(p.get("category"), 0) + 1
     tabs = [
         ('<button class="filter-tab active" data-filter="all">{}</button>'.format(cfg["tab_all"])),
         ('<button class="filter-tab" data-filter="star">{} ({})</button>'.format(cfg["tab_star"], n_star)),
-        ('<button class="filter-tab" data-filter="travertine">{} ({})</button>'.format(cfg["tab_travertine"], n_trav)),
-        ('<button class="filter-tab" data-filter="texture">{} ({})</button>'.format(cfg["tab_texture"], n_tex)),
+        ('<button class="filter-tab" data-filter="travertine">{} ({})</button>'.format(cfg["tab_travertine"], counts.get("travertine", 0))),
+        ('<button class="filter-tab" data-filter="texture">{} ({})</button>'.format(cfg["tab_texture"], counts.get("texture", 0))),
     ]
+    for cat in ("limestone", "litchi", "slate", "wood", "brick"):
+        if counts.get(cat):
+            tabs.append('<button class="filter-tab" data-filter="{c}">{l} ({n})</button>'.format(
+                c=cat, l=labels[cat], n=counts[cat]))
     return "\n".join(tabs)
 
 

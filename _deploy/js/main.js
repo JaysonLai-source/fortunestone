@@ -1,0 +1,168 @@
+/* ============================================================
+   MCM Flexible Stone - Main JavaScript
+   Shared functionality across all pages
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', () => {
+
+  // ── Mobile Menu Toggle ────────────────────────────
+  const toggle = document.querySelector('.mobile-toggle');
+  const nav = document.querySelector('.nav-links');
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => nav.classList.remove('open'));
+    });
+  }
+
+  // ── FAQ Accordion ─────────────────────────────────
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // ── Floating WhatsApp ─────────────────────────────
+  const waBtn = document.querySelector('.float-wa');
+  const waPopup = document.querySelector('.float-wa-popup');
+  if (waBtn && waPopup) {
+    waBtn.addEventListener('click', () => waPopup.classList.toggle('show'));
+    document.addEventListener('click', (e) => {
+      if (!waBtn.contains(e.target) && !waPopup.contains(e.target)) {
+        waPopup.classList.remove('show');
+      }
+    });
+  }
+
+  // ── Lazy Loading Images ───────────────────────────
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const img = entry.target;
+          const src = img.dataset.src;
+          if (src) { img.src = src; img.removeAttribute('data-src'); }
+          observer.unobserve(img);
+        }
+      });
+    }, { rootMargin: '200px' });
+    document.querySelectorAll('img[data-src]').forEach(img => observer.observe(img));
+  }
+
+  // ── Current Page Active Nav ───────────────────────
+  const currentPath = location.pathname.split('/').pop() || './';
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    if (link.getAttribute('href') === currentPath) {
+      link.classList.add('active');
+    }
+  });
+
+  // ── Smooth Scroll for Anchor Links ────────────────
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+
+  // ── Language Switcher (single dropdown) ────────────
+  const navLinks = document.querySelector('.nav-links');
+  if (navLinks) {
+    let path = location.pathname;
+    let cur = 'en';
+    let base = path;
+    if (path.startsWith('/ru/')) { cur = 'ru'; base = path.slice(3); }
+    else if (path.startsWith('/zh/')) { cur = 'zh'; base = path.slice(3); }
+    else if (path.startsWith('/ko/')) { cur = 'ko'; base = path.slice(3); }
+    if (base === '' || base === '/') base = '/';
+    const enUrl = base;
+    const ruUrl = '/ru' + base;
+    const zhUrl = '/zh' + base;
+    const koUrl = '/ko' + base;
+    const langs = [
+      { code: 'EN', url: enUrl, active: cur === 'en' },
+      { code: 'RU', url: ruUrl, active: cur === 'ru' },
+      { code: '中文', url: zhUrl, active: cur === 'zh' },
+      { code: '한국어', url: koUrl, active: cur === 'ko' }
+    ];
+    const li = document.createElement('li');
+    li.className = 'lang-switch-wrap';
+    li.innerHTML = '<button class="lang-btn" type="button" aria-label="언어 변경">🌐 <span>' +
+      (cur === 'en' ? 'EN' : cur === 'ru' ? 'RU' : cur === 'zh' ? '中文' : '한국어') + '</span></button>' +
+      '<ul class="lang-dropdown">' +
+      langs.map(l => '<li><a href="' + l.url + '"' + (l.active ? ' class="active"' : '') + '>' + l.code + '</a></li>').join('') +
+      '</ul>';
+    navLinks.appendChild(li);
+    li.querySelector('.lang-btn').addEventListener('click', function(e) {
+      e.stopPropagation();
+      li.classList.toggle('open');
+    });
+    document.addEventListener('click', function() { li.classList.remove('open'); });
+  }
+
+  // ── 3D Tilt Hover for Product Cards ────────────────
+  (function() {
+    let raf = null;
+    document.addEventListener('mousemove', function(e) {
+      const card = e.target.closest ? e.target.closest('.product-card') : null;
+      if (!card) return;
+      if (raf) cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function() {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'perspective(900px) rotateX(' + (-y * 10).toFixed(1) + 'deg) rotateY(' + (x * 10).toFixed(1) + 'deg) translateY(-4px)';
+      });
+    });
+    document.addEventListener('mouseout', function(e) {
+      const card = e.target.closest ? e.target.closest('.product-card') : null;
+      if (card && (!e.relatedTarget || !card.contains(e.relatedTarget))) {
+        card.style.transform = '';
+      }
+    });
+  })();
+
+  // ── Split Text Reveal (all pages, except image captions) ──
+  (function() {
+    const skip = '.product-card, .project-card, .app-card, .blog-card, .cert-card, .factory-card, .site-footer, .site-header, .float-wa-popup, .faq-item';
+    const els = [];
+    document.querySelectorAll('h1, h2, h3, .section-label, .section-subtitle, p').forEach(function(el) {
+      if (el.closest(skip)) return;
+      els.push(el);
+    });
+    if (!els.length) return;
+    els.forEach(function(el) {
+      const text = el.textContent;
+      el.classList.add('split-text');
+      el.setAttribute('aria-label', text);
+      el.textContent = '';
+      const byWord = el.tagName === 'P';
+      const delay = el.dataset.splitDelay ? parseFloat(el.dataset.splitDelay) : (byWord ? 0.06 : 0.025);
+      const units = byWord ? text.split(/\s+/).filter(Boolean) : [...text];
+      units.forEach(function(u, i) {
+        const span = document.createElement('span');
+        span.className = 'char';
+        span.textContent = (byWord || u !== ' ') ? u : '\u00a0';
+        span.style.transitionDelay = (i * delay).toFixed(3) + 's';
+        el.appendChild(span);
+        if (byWord) el.appendChild(document.createTextNode('\u00a0'));
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      els.forEach(function(el) { io.observe(el); });
+    } else {
+      els.forEach(function(el) { el.classList.add('in-view'); });
+    }
+  })();
+
+});

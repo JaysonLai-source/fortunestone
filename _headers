@@ -27,3 +27,8 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Cache-Control: no-cache
+
+# The local admin UI is never published (excluded from the deploy folder);
+# this header is a safety net for any stale copy.
+/admin*
+  X-Robots-Tag: noindex, nofollow

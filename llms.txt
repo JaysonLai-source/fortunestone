@@ -6,20 +6,22 @@
 - **Location:** Huizhou City, Guangdong Province, China
 - **Established:** 2019
 - **Products:** 90 flexible stone textures across 7 series
-- **Certifications:** ISO 9001, CE Marking, SGS Tested
+- **Certifications:** ISO 9001, ISO 14001, ISO 45001, CE Marking, China Green Product, SGS Tested
 - **Export:** 50+ countries, 500+ completed projects
 - **Contact:** jaysonlai@fortuneflexiblestone.com | +86 13927320985 (WhatsApp)
 
 ## Site Structure
 - [Home](https://www.fortuneflexiblestone.com/) — Company overview, advantages, hot products, global projects
-- [Products](https://www.fortuneflexiblestone.com/products) — 90 flexible stone wall panels, 8 texture series
-- [Certificates](https://www.fortuneflexiblestone.com/certificates) — ISO 9001, CE, SGS certifications
+- [Products](https://www.fortuneflexiblestone.com/products) — 90 flexible stone wall panels, 7 texture series
+- [Certificates](https://www.fortuneflexiblestone.com/certificates) — ISO 9001, CE, SGS certifications and test results
 - [Applications](https://www.fortuneflexiblestone.com/applications) — Residential, commercial, exterior use cases
-- [Projects](https://www.fortuneflexiblestone.com/projects) — Global installation cases
+- [Projects](https://www.fortuneflexiblestone.com/projects) — Application references (concept visualisations)
 - [Factory](https://www.fortuneflexiblestone.com/factory) — Virtual factory tour, production lines, QC lab
-- [News](https://www.fortuneflexiblestone.com/news) — Industry insights, installation guides
+- [News](https://www.fortuneflexiblestone.com/news) — Certification news and a 7-part facade renovation series
 - [FAQ](https://www.fortuneflexiblestone.com/faq) — Material specs, installation, pricing, ordering
 - [Contact](https://www.fortuneflexiblestone.com/contact) — Inquiry form, WhatsApp, email
+- [About](https://www.fortuneflexiblestone.com/about) — Company profile, capacity, certifications, factory address
+- [Privacy](https://www.fortuneflexiblestone.com/privacy) — How inquiry data is handled
 
 ## Languages
 - English: https://www.fortuneflexiblestone.com/
@@ -40,9 +42,36 @@
 4. Proven in extreme climates (-30°C to +50°C)
 5. 20,000m² facility; 10,000m²+ daily production capacity
 
+## Certifications & Test Reports
+All certifications and test reports are independently verified by SGS-CSTC (Guangzhou Branch). Sample: Flexible stone / MCM flexible stone wall panels.
+
+Management & product certifications:
+- ISO 9001:2015 — Quality Management System
+- ISO 14001:2015 — Environmental Management System
+- ISO 45001:2018 — Occupational Health & Safety Management
+- CE Marking — European Conformity for Construction Products
+- China Green Product — Compound slab of extremely thin stone
+
+SGS performance test reports (test item — standard — result):
+- Reaction to Fire Classification — GB 8624-2012 — Class A (A2-s1, d0)
+- EU RoHS (10 restricted substances) — EU RoHS Directive (EU) 2015/863 — Pass (all ND)
+- Antibacterial Rate — HG/T 3950-2007 — >99.9% (E. coli, S. aureus)
+- Antiviral Activity Rate — ISO 21702:2019 — 99.93% (Influenza A H1N1)
+- Radioactivity — GB 6566-2010 — Class A decorative material
+- Surface Density — GB/T 29059-2012 — 3.96 kg/m²
+- Water Absorption — GB/T 9966.3-2020 — 11.3%
+- Flexibility — JG/T 311-2011 — Pass (no cracking, 200 mm mandrel)
+- Residual Indentation — GB/T 4085-2015 — 0.17 mm (Pass)
+- Dimensional Stability After Heat — GB/T 4085-2015 — X 0.06% / Y 0.03% (≤0.25%)
+- Dirt Pickup Resistance & Stain Removal — GB/T 9780-2013 — 12% (exterior)
+- Resistance to Artificial Weather Aging — JG/T 24-2018 & GB/T 1865-2009 — Pass (1500 h)
+- Temperature Change Resistance — JG/T 25-2017 — Pass (no powdering/crack/peeling)
+- Thermal Conductivity / Resistance — GB/T 10294-2008 — 0.171 W/(m·K)
+- Safety Data Sheet (SDS) — GB/T 17519-2013 & GB/T 16483-2008 — Non-hazardous (GHS)
+
 ## Products (90 SKUs)
 
-Standard size 1200×600mm, thickness 2-4mm, weight 3-5 kg/m², fire rating A2. Custom colors/sizes, OEM/private label available. Pricing is factory-direct and quoted on request (via contact form or WhatsApp).
+Standard size 1200×600 mm, thickness 2.5–11 mm, weight 4.2–8.6 kg/m², fire rating A2. Custom colours/sizes, OEM and private label available. Prices are published per size: 600×1200 mm from US$3.85/m², larger sheets quoted per series (US$4.62–12.31/m²). Volume orders are quoted separately.
 
 ### Limestone Texture (6)
 - [Limestone MC01 GR01](https://www.fortuneflexiblestone.com/product/limestone-mc01-gr01)

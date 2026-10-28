@@ -5,6 +5,7 @@ The article body (converted from .docx via mammoth) is embedded directly in the
 HTML so search engines and AI crawlers can read it.
 """
 import json
+import re
 from pathlib import Path
 
 import mammoth
@@ -15,6 +16,28 @@ ROOT = Path(__file__).parent.resolve()
 BASE = generate_products.BASE
 esc = generate_products.esc
 NEWS_DIR = ROOT / "news"
+
+# The source .docx files were written under the company's Chinese name
+# (鑫润石 / Xinrun Stone). The website entity is Fortune Stone, so normalise the
+# English name in the rendered body — three different names for one company
+# confuses both buyers and search/AI engines.
+BRAND_FIXES = [
+    ("Guangdong Xinrun Stone New Materials Co., Ltd.", "Guangdong Fortune Stone New Materials Co., Ltd."),
+    ("Guangdong Xinrun Stone New Materials Co., Ltd", "Guangdong Fortune Stone New Materials Co., Ltd"),
+    ("Xinrun Stone New Materials Co., Ltd.", "Fortune Stone New Materials Co., Ltd."),
+    ("Xinrun Stone", "Fortune Stone"),
+    ("XINRUN", "FORTUNE STONE"),
+    ("Xinrun", "Fortune Stone"),
+]
+
+
+def _clean_article(html):
+    """Normalise brand naming and demote in-body <h1> to <h2> (the page owns the H1)."""
+    for old, new in BRAND_FIXES:
+        html = html.replace(old, new)
+    html = re.sub(r"<h1(\s[^>]*)?>", lambda m: f"<h2{m.group(1) or ''}>", html)
+    html = html.replace("</h1>", "</h2>")
+    return html
 
 
 def news_content_html(docx_rel):
@@ -30,7 +53,7 @@ def news_content_html(docx_rel):
     try:
         with open(docx_path, "rb") as f:
             result = mammoth.convert_to_html(f)
-        return result.value
+        return _clean_article(result.value)
     except Exception as e:
         print(f"[news] mammoth failed for {docx_rel}: {e!r}")
         return ""

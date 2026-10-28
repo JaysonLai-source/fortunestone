@@ -3,6 +3,7 @@ chcp 65001 >nul
 title Fortune Stone - Deploy to Cloudflare
 cd /d "%~dp0"
 set PATH=G:\nodejs;%PATH%
+set WRANGLER=C:\Users\JAYSON\AppData\Roaming\npm\node_modules\wrangler\bin\wrangler.js
 
 echo.
 echo ╔══════════════════════════════════════════════╗
@@ -10,7 +11,7 @@ echo ║   Fortune Stone - Deploy to Cloudflare       ║
 echo ╚══════════════════════════════════════════════╝
 echo.
 
-echo [1/10] Regenerating product pages...
+echo [1/11] Regenerating product pages...
 py generate_products.py
 if %errorlevel% neq 0 (
     echo [ERROR] Product page generation failed. Check that Python is installed.
@@ -18,7 +19,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [2/10] Regenerating news pages...
+echo [2/11] Regenerating news pages...
 py generate_news.py
 if %errorlevel% neq 0 (
     echo [ERROR] News page generation failed.
@@ -26,7 +27,15 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [3/10] Generating video sitemap...
+echo [3/11] Regenerating certificates / about / privacy pages...
+py generate_pages.py
+if %errorlevel% neq 0 (
+    echo [ERROR] Static page generation failed.
+    pause
+    exit /b 1
+)
+
+echo [4/11] Generating video sitemap...
 py generate_video_sitemap.py
 if %errorlevel% neq 0 (
     echo [ERROR] Video sitemap generation failed.
@@ -34,7 +43,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [4/10] Generating language llms.txt...
+echo [5/11] Generating language llms.txt...
 py generate_llms.py
 if %errorlevel% neq 0 (
     echo [ERROR] llms.txt generation failed.
@@ -42,33 +51,39 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-echo [5/10] Generating llms-full.txt catalog...
+echo [6/11] Generating llms-full.txt catalog...
 py generate_llms_full.py
 
-echo [6/10] Normalizing URLs to extensionless form...
+echo [7/11] Adding About / Privacy footer links...
+py inject_footer_links.py
+
+echo [8/11] Normalizing URLs to extensionless form...
 py normalize_urls.py
 
 echo.
-echo [7/10] Checking git status...
+echo [9/11] Checking git status...
 git status --short
 
 echo.
-echo [8/10] Committing changes...
-set /p MSG="Enter commit message (or press Enter for default): "
-if "%MSG%"=="" set MSG=Update content
-git add -A
-git commit -m "%MSG%"
-
-echo.
-echo [9/10] Deploying to Cloudflare Pages...
-call "G:\nodejs\node.exe" "C:\Users\JAYSON\AppData\Roaming\npm\node_modules\wrangler\bin\wrangler.js" pages deploy --project-name dulizhan
+echo [10/11] Building clean publish folder + deploying to Cloudflare Pages...
+if exist "_deploy" rmdir /s /q "_deploy"
+mkdir "_deploy"
+robocopy . "_deploy" /E /NFL /NDL /NJH /NJS /NP ^
+  /XD .git .claude __pycache__ "_deploy" ".agents" "news\docx" ^
+  /XF admin.html *.py *.bat *.jsonc .gitignore *.md products.backup-*.json >nul
+if %errorlevel% geq 8 (
+    echo [ERROR] robocopy failed to build the publish folder.
+    pause
+    exit /b 1
+)
+call "G:\nodejs\node.exe" "%WRANGLER%" pages deploy "_deploy" --project-name dulizhan --commit-dirty=true
 if %errorlevel% neq 0 (
     echo [ERROR] Cloudflare Pages deploy failed.
     pause
     exit /b 1
 )
 
-echo [10/10] Notifying Bing / Yandex via IndexNow...
+echo [11/11] Notifying Bing / Yandex via IndexNow...
 py indexnow_ping.py
 
 echo.

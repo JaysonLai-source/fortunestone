@@ -1,25 +1,27 @@
 # Fortune Stone — Производитель гибкого камня
-> B2B-производитель гибких каменных стеновых панелей MCM. Прямые заводские цены (по запросу), сертификация ISO/CE/SGS, доставка в 50+ стран.
+> B2B-производитель гибких каменных панелей MCM. Заводские цены опубликованы (от $3.85 до $12.31/м² в зависимости от размера), сертификация ISO/CE/SGS, поставки в 50+ стран.
 
 ## Краткая справка
 - **Компания:** Guangdong Fortune Stone New Materials Co., Ltd
 - **Расположение:** Хуэйчжоу, провинция Гуандун, Китай
 - **Основана:** 2019
 - **Продукция:** 90 текстур гибкого камня, 7 серий
-- **Сертификаты:** ISO 9001, CE, SGS
+- **Сертификаты:** ISO 9001, ISO 14001, ISO 45001, CE, China Green Product, SGS
 - **Экспорт:** 50+ стран, 500+ реализованных проектов
 - **Контакт:** jaysonlai@fortuneflexiblestone.com | +86 13927320985 (WhatsApp)
 
 ## Структура сайта
 - [Главная](https://www.fortuneflexiblestone.com/ru/) — обзор компании, преимущества, популярные товары, мировые проекты
-- [Продукция](https://www.fortuneflexiblestone.com/ru/products) — 90 панелей гибкого камня, 8 серий текстур
-- [Сертификаты](https://www.fortuneflexiblestone.com/ru/certificates) — ISO 9001, CE, SGS
+- [Продукция](https://www.fortuneflexiblestone.com/ru/products) — 90 панелей гибкого камня, 7 серий текстур
+- [Сертификаты](https://www.fortuneflexiblestone.com/ru/certificates) — ISO 9001, CE, SGS и результаты испытаний
 - [Применение](https://www.fortuneflexiblestone.com/ru/applications) — жилые, коммерческие, наружные объекты
-- [Проекты](https://www.fortuneflexiblestone.com/ru/projects) — мировые примеры монтажа
+- [Проекты](https://www.fortuneflexiblestone.com/ru/projects) — референсы применения (концепт-визуализации и реальные объекты)
 - [Фабрика](https://www.fortuneflexiblestone.com/ru/factory) — виртуальный тур, производственные линии, лаборатория ОТК
-- [Новости](https://www.fortuneflexiblestone.com/ru/news) — отраслевые обзоры, инструкции по монтажу
+- [Новости](https://www.fortuneflexiblestone.com/ru/news) — отраслевые обзоры, инструкции по монтажу, сертификация
 - [FAQ](https://www.fortuneflexiblestone.com/ru/faq) — характеристики, монтаж, цены, заказ
 - [Контакты](https://www.fortuneflexiblestone.com/ru/contact) — форма запроса, WhatsApp, email
+- [О компании](https://www.fortuneflexiblestone.com/ru/about) — профиль, мощности, сертификаты и адрес завода
+- [Политика конфиденциальности](https://www.fortuneflexiblestone.com/ru/privacy) — как обрабатываются данные запросов
 
 ## Языки
 - English: https://www.fortuneflexiblestone.com/
@@ -36,7 +38,7 @@
 
 ## Продукция (90 SKU)
 
-Стандартный размер 1200×600 мм, толщина 2-4 мм, вес 3-5 кг/м², огнестойкость A2. Возможны индивидуальные цвета/размеры, OEM/private label. Цены — напрямую с завода, по запросу (через форму или WhatsApp).
+Стандартный размер 1200×600 мм, толщина 2,5–11 мм, вес 4,2–8,6 кг/м², класс A2. Возможны индивидуальные цвета и размеры, OEM/private label. Цены опубликованы и зависят от размера: от $3.85/м² (600×1200 мм), листы 1200×2400 и 1200×3000 мм — по отдельным тарифам; объёмные заказы обсуждаются отдельно.
 
 ### Текстура известняка (6)
 - [Известняк MC01 GR01](https://www.fortuneflexiblestone.com/ru/product/limestone-mc01-gr01)
