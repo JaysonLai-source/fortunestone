@@ -652,6 +652,35 @@ def related_cards_ar(p, products):
     return "".join(cards)
 
 
+
+GENERIC_KW = {
+    "en": "flexible stone veneer, MCM flexible stone, soft stone wall panel, flexible stone cladding, lightweight stone panel",
+    "zh": "软瓷, 柔性石材, MCM软瓷, 软瓷墙板, 轻质石材, 柔性饰面砖",
+    "ru": "гибкий камень, гибкий камень MCM, гибкая каменная панель, облицовка гибким камнем, лёгкий камень",
+    "ko": "플렉시블 스톤, MCM 플렉시블 스톤, 플렉시블 스톤 벽재, 경량 석재",
+    "fr": "pierre flexible, pierre flexible MCM, placage pierre flexible, revêtement pierre flexible, pierre légère",
+    "es": "piedra flexible, piedra flexible MCM, revestimiento de piedra flexible, panel de piedra flexible",
+    "ar": "حجر مرن, حجر مرن MCM, كسوة حجر مرن, لوح حجر مرن",
+}
+
+SERIES_KW = {
+    "limestone": "limestone flexible stone, flexible limestone veneer, limestone wall panel",
+    "litchi": "litchi flexible stone, flexible litchi veneer, litchi wall panel",
+    "slate": "slate flexible stone, flexible slate veneer, slate wall cladding",
+    "travertine": "travertine flexible stone, flexible travertine veneer, travertine wall panel",
+    "wood": "wood texture flexible stone, wood grain wall panel, wood look stone panel",
+    "brick": "brick flexible stone, brick veneer wall panel, brick look stone panel",
+    "texture": "textured flexible stone, 3D flexible wall panel, decorative stone veneer",
+}
+
+
+def seo_keywords(p, lang):
+    series = SERIES_KW.get(p.get("category", "texture"), "")
+    generic = GENERIC_KW.get(lang, GENERIC_KW["en"])
+    return series + ", " + generic
+
+
+
 def page_html_fr(p, products):
     slug = slugify(p["name"])
     en_url = f"{BASE}/product/{slug}.html"
@@ -674,6 +703,7 @@ def page_html_fr(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'fr'))}">
 <link rel="canonical" href="{fr_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="fr" href="{fr_url}">
@@ -800,6 +830,7 @@ def page_html_es(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'es'))}">
 <link rel="canonical" href="{es_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="es" href="{es_url}">
@@ -926,6 +957,7 @@ def page_html_ar(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'ar'))}">
 <link rel="canonical" href="{ar_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="ar" href="{ar_url}">
@@ -1089,6 +1121,7 @@ def page_html(p, products):
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
 <meta name="description" content="{esc(p.get('description', ''))}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'en'))}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="zh" href="{BASE}/zh/product/{slug}.html">
@@ -1239,6 +1272,7 @@ def page_html_zh(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'zh'))}">
 <link rel="canonical" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
@@ -1391,6 +1425,7 @@ def page_html_ko(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'ko'))}">
 <link rel="canonical" href="{ko_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">
@@ -1544,6 +1579,7 @@ def page_html_ru(p, products):
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="{esc(seo_keywords(p, 'ru'))}">
 <link rel="canonical" href="{ru_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="zh" href="{zh_url}">

@@ -178,6 +178,7 @@ def page_html(item, content_html, series_html=""):
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
 <meta name="description" content="{esc(summary)}">
+<meta name="keywords" content="flexible stone, MCM flexible stone, flexible stone veneer, soft stone, stone cladding, flexible stone certification, flexible stone news, facade renovation">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">

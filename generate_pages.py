@@ -378,6 +378,17 @@ def rel_link(cfg, path):
     return f"{cfg['rel']}{path}" if path else cfg["rel"] or "./"
 
 
+
+SITE_KEYWORDS = {
+    "en": "flexible stone veneer, MCM flexible stone, soft stone wall panel, flexible stone cladding, soft porcelain, flexible stone tile, lightweight stone panel, stone veneer, flexible stone manufacturer, faux stone panel",
+    "zh": "软瓷, 柔性石材, MCM软瓷, 软瓷墙板, 柔性饰面砖, 轻质石材, 软瓷厂家, 软瓷外墙, 软瓷贴片",
+    "ru": "гибкий камень, гибкий камень MCM, мягкий камень, гибкая каменная панель, облицовка гибким камнем, лёгкий камень, гибкий камень для фасада",
+    "ko": "플렉시블 스톤, MCM 플렉시블 스톤, 소프트 스톤, 플렉시블 스톤 벽재, 경량 석재, 플렉시블 스톤 클래딩",
+    "fr": "pierre flexible, pierre flexible MCM, pierre souple, placage pierre flexible, revêtement pierre flexible, pierre légère, parement pierre flexible",
+    "es": "piedra flexible, piedra flexible MCM, piedra blanda, revestimiento de piedra flexible, piedra ligera, panel de piedra flexible",
+    "ar": "حجر مرن, حجر مرن MCM, حجر ناعم, كسوة حجر مرن, حجر خفيف, لوح حجر مرن",
+}
+
 def head_html(lang, title, desc, canon, schema):
     cfg = LANGS[lang]
     rel = cfg["rel"]
@@ -396,6 +407,7 @@ def head_html(lang, title, desc, canon, schema):
 <link rel="icon" type="image/x-icon" href="{rel}images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="{rel}images/logo-icon.png">
 <meta name="description" content="{desc}">
+<meta name="keywords" content="{SITE_KEYWORDS[lang]}">
 <link rel="canonical" href="{BASE}{"/" + cfg["dir"] if cfg["dir"] else ""}/{canon}">
 {chr(10).join(alts)}
 <link rel="stylesheet" href="{rel}css/style.css?v=14">
