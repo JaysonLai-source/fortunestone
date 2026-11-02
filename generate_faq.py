@@ -55,7 +55,7 @@ QA = {
             ("What temperature and curing are required?", "Best between 5°C and 35°C. Keep dry for 24 hours after installation, cure for 3–7 days, and full adhesive cure takes about 14 days."),
         ]),
         ("Pricing & Ordering", [
-            ("How much does it cost per square metre?", "Factory prices are published by size, from US$3.85/m² (600×1200 mm); larger sheets are priced per series, and volume orders are quoted separately."),
+            ("How much does it cost per square metre?", "Factory prices are quoted by size and series; volume orders are priced separately — contact us for a current quote."),
             ("What is the minimum order quantity?", "Standard is 500 m² per texture/colour for new clients; smaller quantities are available for samples and trial orders. Export stock starts from one carton."),
             ("Can I get samples?", "Yes — we provide a free sample kit (texture panels, catalogue and specification sheets). The first shipment may involve freight cost."),
             ("What are the lead time and shipping?", "Stock products ship in 3–7 days; custom or large orders take 15–30 days. We support FOB and CIF export."),
@@ -106,7 +106,7 @@ QA = {
             ("施工气温和养护要求？", "5℃–35℃ 为宜；贴完 24 小时内避雨，养护 3–7 天，粘结剂完全固化约 14 天。"),
         ]),
         ("价格与订购", [
-            ("多少钱一平米？", "出厂价按尺寸分档公开（600×1200mm 起 US$3.85/㎡），大板按系列分档，批量订单面谈。"),
+            ("多少钱一平米？", "出厂价按尺寸和系列分档，批量订单面谈——具体价格请联系我们获取报价。"),
             ("最小起订量是多少？", "新客户标准 500㎡/纹理/色，样品和试单可更小；出口常规款 1 箱起发。"),
             ("能拿样品吗？", "可以，提供免费样品包（纹理样块+画册+规格书），首次寄样可能产生运费。"),
             ("发货周期和物流？", "常规款 3–7 天，定制/大批量 15–30 天；支持 FOB/CIF 出口。"),
@@ -157,7 +157,7 @@ QA = {
             ("Какая температура и выдержка нужны?", "Лучше 5–35°C. Не мочить 24 часа после монтажа, выдержка 3–7 дней, полное отверждение клея около 14 дней."),
         ]),
         ("Цены и заказ", [
-            ("Сколько стоит за квадратный метр?", "Заводские цены публикуются по размеру — от 3,85 $/м² (600×1200 мм); листы крупнее тарифицируются по сериям, объёмные заказы считаются отдельно."),
+            ("Сколько стоит за квадратный метр?", "Заводские цены рассчитываются по размеру и серии; объёмные заказы считаются отдельно — свяжитесь с нами для актуальной цены."),
             ("Какой минимальный объём заказа?", "Стандарт — 500 м² на текстуру/цвет для новых клиентов; для образцов и проб — меньше. Экспорт со склада — от одной коробки."),
             ("Можно получить образцы?", "Да, бесплатный набор образцов (панели текстур, каталог, спецификации). Первая отправка может включать стоимость доставки."),
             ("Сроки производства и доставка?", "Со склада — 3–7 дней; кастом/крупные заказы — 15–30 дней. Поддерживаем отгрузку FOB и CIF."),
@@ -208,7 +208,7 @@ QA = {
             ("시공 온도와 양생 조건은?", "5°C–35°C가 적합합니다. 시공 후 24시간 우수 노출을 피하고 3–7일 양생, 접착제 완전 경화는 약 14일입니다."),
         ]),
         ("가격 및 주문", [
-            ("㎡당 가격은 얼마인가요?", "공장 가격은 규격별로 공개되어 있습니다(600×1200mm 기준 ㎡당 US$3.85부터). 대형 시트는 시리즈별 단가이며, 대량 주문은 별도 협의합니다."),
+            ("㎡당 가격은 얼마인가요?", "공장 가격은 규격·시리즈별로 산정되며, 대량 주문은 별도 협의합니다. 정확한 가격은 문의해 주세요."),
             ("최소 주문 수량은 얼마인가요?", "신규 고객 기준 텍스처/색상당 500㎡이며, 샘플·시험 주문은 더 적게 가능합니다. 수출 재고는 1박스부터 출하합니다."),
             ("샘플을 받을 수 있나요?", "네, 무료 샘플 키트(텍스처 샘플·카탈로그·규격서)를 제공합니다. 첫 배송은 운임이 발생할 수 있습니다."),
             ("생산 기간과 배송은?", "재고 제품은 3–7일, 맞춤·대량 주문은 15–30일입니다. FOB/CIF 수출을 지원합니다."),
@@ -259,7 +259,7 @@ QA = {
             ("Température et séchage requis ?", "Idéalement 5–35°C. Éviter l'eau 24 h après pose, séchage 3–7 jours, prise complète de la colle ~14 jours."),
         ]),
         ("Prix & commande", [
-            ("Combien coûte le mètre carré ?", "Les prix usine sont publiés par taille, dès 3,85 $/m² (600×1200 mm) ; les grandes feuilles sont tarifées par série, les commandes en volume sur devis."),
+            ("Combien coûte le mètre carré ?", "Les prix usine sont établis par taille et par série ; les commandes en volume font l'objet d'un devis — contactez-nous pour un tarif à jour."),
             ("Quelle est la quantité minimum ?", "500 m² par texture/couleur pour les nouveaux clients ; moins pour échantillons et essais. Export du stock dès un carton."),
             ("Puis-je recevoir des échantillons ?", "Oui — kit d'échantillons gratuit (panneaux, catalogue, fiches techniques). Le premier envoi peut entraîner un coût de transport."),
             ("Délais de production et livraison ?", "Stock : 3–7 jours ; sur-mesure/grandes séries : 15–30 jours. Export FOB et CIF."),
@@ -310,7 +310,7 @@ QA = {
             ("¿Qué temperatura y curado se necesitan?", "Lo ideal es 5–35°C. Evitar agua 24 h tras instalar, curar 3–7 días; el curado total del adhesivo toma ~14 días."),
         ]),
         ("Precios y pedidos", [
-            ("¿Cuánto cuesta el metro cuadrado?", "Los precios de fábrica se publican por tamaño, desde US$3,85/m² (600×1200 mm); láminas mayores por serie, y pedidos al por mayor con cotización."),
+            ("¿Cuánto cuesta el metro cuadrado?", "Los precios de fábrica se establecen por tamaño y serie; los pedidos al por mayor se cotizan aparte — contáctenos para una tarifa actualizada."),
             ("¿Cuál es el pedido mínimo?", "500 m² por textura/color para clientes nuevos; menos para muestras y pruebas. Exportación desde una caja."),
             ("¿Puedo recibir muestras?", "Sí: kit de muestras gratis (paneles, catálogo y fichas técnicas). El primer envío puede implicar flete."),
             ("¿Plazos de producción y envío?", "Stock: 3–7 días; personalizado/grandes: 15–30 días. Soportamos FOB y CIF."),
@@ -361,7 +361,7 @@ QA = {
             ("ما درجة الحرارة والمعالجة المطلوبة؟", "الأفضل 5–35 درجة مئوية. تجنّب الماء 24 ساعة بعد التركيب، والمعالجة 3–7 أيام، والتصلب الكامل للاصق نحو 14 يومًا."),
         ]),
         ("الأسعار والطلب", [
-            ("كم سعر المتر المربع؟", "أسعار المصنع منشورة حسب المقاس بدءًا من 3.85 دولار/م² (600×1200 مم)؛ الألواح الأكبر تُسعّر حسب السلسلة، والطلبات بالجملة بعرض سعر منفصل."),
+            ("كم سعر المتر المربع؟", "تُحتسب أسعار المصنع حسب المقاس والسلسلة؛ وتُسعّر الطلبات بالجملة بعرض سعر منفصل — تواصل معنا للحصول على سعر محدّث."),
             ("ما الحد الأدنى للطلب؟", "500 م² لكل خامة/لون للعملاء الجدد؛ وأقل للعينات والتجارب. التصدير من المخزون يبدأ من صندوق واحد."),
             ("هل يمكنني الحصول على عينات؟", "نعم — مجموعة عينات مجانية (ألواح خامات وكتالوج وأوراق مواصفات). الشحنة الأولى قد تتضمن تكلفة الشحن."),
             ("ما مهلة الإنتاج والشحن؟", "من المخزون 3–7 أيام؛ الطلبات المخصصة/الكبيرة 15–30 يومًا. ندعم التصدير FOB وCIF."),

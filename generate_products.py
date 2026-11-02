@@ -142,30 +142,13 @@ def sku_of(p):
 
 
 def cover_price_tag(p, unit="m²"):
-    prices = product_prices(p)
-    if not prices:
-        return ""
-    low = min(x[1] for x in prices)
-    return f'<span class="price-tag">${fmt_price(low)}/{unit}</span>'
+    # Price is intentionally hidden from customers (kept only in JSON-LD + llms.txt for AI/crawlers).
+    return ""
 
 
 def price_block_html(p, unit="m²", from_label="From"):
-    prices = product_prices(p)
-    if not prices:
-        return ""
-    low = min(x[1] for x in prices)
-    rows = "".join(
-        f'<div class="price-row"><span class="price-size">{esc(size)}</span>'
-        f'<span class="price-amount">${fmt_price(price)}<span class="price-unit"> /{unit}</span></span></div>'
-        for size, price in prices
-    )
-    return (
-        f'<div class="price-section">'
-        f'<div class="price-from">{esc(from_label)} <span class="price-amount">${fmt_price(low)}</span>'
-        f'<span class="price-unit"> /{unit}</span></div>'
-        f'<div class="detail-prices">{rows}</div>'
-        f'</div>'
-    )
+    # Price is intentionally hidden from customers (kept only in JSON-LD + llms.txt for AI/crawlers).
+    return ""
 
 
 def product_schema(p, url):
@@ -1887,10 +1870,8 @@ def _min_price(p):
 
 
 def _price_tag(p, unit):
-    m = _min_price(p)
-    if m is None:
-        return ""
-    return f'<span class="price-tag">${m:.2f}/{unit}</span>'
+    # Price is intentionally hidden from customers (kept only in JSON-LD + llms.txt for AI/crawlers).
+    return ""
 
 
 def _product_card(p, lang, with_hot):
