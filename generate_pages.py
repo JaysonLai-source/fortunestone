@@ -402,6 +402,13 @@ def head_html(lang, title, desc, canon, schema):
 <html lang="{cfg['html']}"{rtl}>
 <head>
 <meta charset="UTF-8">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){{
+        c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    }})(window, document, "clarity", "script", "zczxg9nx82");
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QSE77ZYD3T"></script>
 <script>
