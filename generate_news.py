@@ -173,6 +173,7 @@ def page_html(item, content_html, series_html=""):
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(title)} | Fortune Stone News</title>
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">

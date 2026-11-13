@@ -681,6 +681,7 @@ def page_html_fr(p, products):
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | Panneau mural en pierre flexible – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
@@ -808,6 +809,7 @@ def page_html_es(p, products):
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | Panel de pared de piedra flexible – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
@@ -935,6 +937,7 @@ def page_html_ar(p, products):
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
@@ -1099,6 +1102,7 @@ def page_html(p, products):
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(p['name'])} | Flexible Stone Wall Panel – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
@@ -1250,6 +1254,7 @@ def page_html_zh(p, products):
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | 软瓷墙板 – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
@@ -1403,6 +1408,7 @@ def page_html_ko(p, products):
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
@@ -1557,6 +1563,7 @@ def page_html_ru(p, products):
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
