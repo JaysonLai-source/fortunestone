@@ -402,6 +402,14 @@ def head_html(lang, title, desc, canon, schema):
 <html lang="{cfg['html']}"{rtl}>
 <head>
 <meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QSE77ZYD3T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-QSE77ZYD3T');
+</script>
 <meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>{title}</title>
