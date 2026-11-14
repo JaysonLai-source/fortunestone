@@ -1,3 +1,6 @@
+# Google Search Console 验证文件：绕过 .html -> 无后缀的 308 跳转
+/googled5470e1884c1a2bf.html /googled5470e1884c1a2bf 200
+
 /product/gr-01.html /product/limestone-mc01-gr01 301
 /product/gr-02.html /product/limestone-mc02-gr02 301
 /product/gr-03.html /product/limestone-mc03-gr03 301
