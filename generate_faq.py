@@ -429,8 +429,19 @@ def build(lang):
     body_parts.append('</div></div>')
     body_parts.append(f'<section class="cta-bar"><div class="container"><h2>{GP.ABOUT_CTA[lang][0]}</h2><p>{GP.ABOUT_CTA[lang][1]}</p><a href="contact" class="btn btn-primary btn-lg">{GP.ABOUT_CTA[lang][2]}</a></div></section>')
     body = "\n".join(body_parts)
-    desc = GP.HEAD[lang]["privacy_sub"]
+    desc = FAQ_DESC[lang]
     return GP.head_html(lang, GP.LANGS[lang]["nav"][7][0], desc, "faq", faq_schema(lang)) + body + GP.footer_html(lang)
+
+
+FAQ_DESC = {
+    "en": "Answers about flexible stone (MCM) \u2014 material, specifications, installation, pricing, certifications and warranty. 70 questions across 7 categories, answered by the manufacturer.",
+    "zh": "软瓷（MCM 柔性石材）常见问题解答：材质、规格参数、施工安装、价格与订购、认证质保、应用对比。7 大类共 70 个问答，厂家直答，帮您快速了解软瓷墙板。",
+    "ru": "Ответы о гибком камне (MCM): материал, характеристики, монтаж, цены, сертификаты и гарантия. 70 вопросов в 7 категориях — от производителя.",
+    "ko": "플렉시블 스톤(MCM)에 대한 답변 — 소재, 사양, 시공, 가격, 인증 및 보증. 7개 카테고리 70개 질문, 제조사가 직접 답변합니다.",
+    "fr": "Réponses sur la pierre flexible (MCM) — matériau, spécifications, pose, prix, certifications et garantie. 70 questions en 7 catégories, par le fabricant.",
+    "es": "Respuestas sobre la piedra flexible (MCM) — material, especificaciones, instalación, precios, certificaciones y garantía. 70 preguntas en 7 categorías, del fabricante.",
+    "ar": "إجابات عن الحجر المرن (MCM) — الخامة والمواصفات والتركيب والأسعار والشهادات والضمان. 70 سؤالًا في 7 فئات، يجيب عنها المصنع مباشرة.",
+}
 
 
 DIRS = {"en": "", "zh": "zh", "ru": "ru", "ko": "ko", "fr": "fr", "es": "es", "ar": "ar"}

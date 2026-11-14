@@ -664,6 +664,35 @@ def seo_keywords(p, lang):
 
 
 
+
+META_FIELD = {"en": "description", "zh": "descriptionZh", "ru": "descriptionRu",
+              "ko": "descriptionKo", "fr": "descriptionFr", "es": "descriptionEs",
+              "ar": "descriptionAr"}
+
+META_TAIL = {
+    "en": "Factory direct. ISO/CE/SGS certified. Global shipping.",
+    "zh": "软瓷工厂直供，ISO/CE/SGS 认证，支持定制纹理与尺寸、OEM/贴牌，全球发货。",
+    "ru": "Прямые поставки с завода. Сертификация ISO/CE/SGS. Доставка по всему миру.",
+    "ko": "공장 직거래, ISO/CE/SGS 인증, 전 세계 배송.",
+    "fr": "Vente directe d'usine. Certifié ISO/CE/SGS. Livraison mondiale.",
+    "es": "Venta directa de fábrica. Certificado ISO/CE/SGS. Envío mundial.",
+    "ar": "بيع مباشر من المصنع، معتمد ISO/CE/SGS، شحن عالمي.",
+}
+
+
+def meta_desc(p, lang):
+    desc = (p.get(META_FIELD[lang]) or p.get("description") or "").strip()
+    if len(desc) > 155:
+        cut = desc[:152]
+        if " " in cut:
+            cut = cut.rsplit(" ", 1)[0]
+        return cut.rstrip(",;.，。 ") + "..."
+    if len(desc) < 100:
+        return desc + " " + META_TAIL[lang]
+    return desc
+
+
+
 def page_html_fr(p, products):
     slug = slugify(p["name"])
     en_url = f"{BASE}/product/{slug}.html"
@@ -701,7 +730,7 @@ def page_html_fr(p, products):
 <title>{esc(name)} | Panneau mural en pierre flexible – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'fr'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'fr'))}">
 <link rel="canonical" href="{fr_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -844,7 +873,7 @@ def page_html_es(p, products):
 <title>{esc(name)} | Panel de pared de piedra flexible – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'es'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'es'))}">
 <link rel="canonical" href="{es_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -987,7 +1016,7 @@ def page_html_ar(p, products):
 <title>{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'ar'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'ar'))}">
 <link rel="canonical" href="{ar_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -1167,7 +1196,7 @@ def page_html(p, products):
 <title>{esc(p['name'])} | Flexible Stone Wall Panel – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
-<meta name="description" content="{esc(p.get('description', ''))}">
+<meta name="description" content="{esc(meta_desc(p, 'en'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'en'))}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
@@ -1334,7 +1363,7 @@ def page_html_zh(p, products):
 <title>{esc(name)} | 软瓷墙板 – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'zh'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'zh'))}">
 <link rel="canonical" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -1503,7 +1532,7 @@ def page_html_ko(p, products):
 <title>{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'ko'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'ko'))}">
 <link rel="canonical" href="{ko_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -1673,7 +1702,7 @@ def page_html_ru(p, products):
 <title>{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone</title>
 <link rel="icon" type="image/x-icon" href="../../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../../images/logo-icon.png">
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(p, 'ru'))}">
 <meta name="keywords" content="{esc(seo_keywords(p, 'ru'))}">
 <link rel="canonical" href="{ru_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
