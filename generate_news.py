@@ -220,7 +220,7 @@ def page_html(item, content_html, series_html=""):
 
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">Home</a></li>

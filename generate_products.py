@@ -730,7 +730,7 @@ def page_html_fr(p, products):
 <main class="page-main">
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">Accueil</a></li>
@@ -873,7 +873,7 @@ def page_html_es(p, products):
 <main class="page-main">
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">Inicio</a></li>
@@ -1016,7 +1016,7 @@ def page_html_ar(p, products):
 <main class="page-main">
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">الرئيسية</a></li>
@@ -1200,7 +1200,7 @@ def page_html(p, products):
 
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">Home</a></li>
@@ -1367,7 +1367,7 @@ def page_html_zh(p, products):
 
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">首页</a></li>
@@ -1536,7 +1536,7 @@ def page_html_ko(p, products):
 
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">홈</a></li>
@@ -1706,7 +1706,7 @@ def page_html_ru(p, products):
 
 <header class="site-header">
   <div class="container">
-    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="" class="logo-icon">Fortune<span>Stone</span></a>
+    <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="../index.html">Главная</a></li>
