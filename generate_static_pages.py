@@ -271,7 +271,7 @@ def gen_index(lang):
     }, ensure_ascii=False, indent=2)
     body = f"""
 <section class="hero">
-  <div class="hero-bg"><img src="{rel}images/bg/hero-bg.jpg" alt="" width="1920" height="1080" fetchpriority="high" onerror="this.style.display='none'"></div>
+  <div class="hero-bg"><img src="{rel}images/bg/hero-bg.jpg" alt="{org}" width="1920" height="1080" fetchpriority="high" onerror="this.style.display='none'"></div>
   <div class="hero-overlay"></div>
   <div class="container">
     <div class="hero-content">
@@ -320,9 +320,9 @@ def gen_index(lang):
   <div class="container">
     <div class="text-center"><span class="section-label">{t['prodadv_label']}</span><h2 class="section-title">{t['prodadv_h2']}</h2></div>
     <div class="adv-grid">
-      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/flexible-curved-surface.webp" alt="" loading="lazy"></div><h3>{t['prodadv1_h']}</h3><p>{t['prodadv1_p']}</p></div>
-      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/lightweight-transport.webp" alt="" loading="lazy"></div><h3>{t['prodadv2_h']}</h3><p>{t['prodadv2_p']}</p></div>
-      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/easy-installation.webp" alt="" loading="lazy"></div><h3>{t['prodadv3_h']}</h3><p>{t['prodadv3_p']}</p></div>
+      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/flexible-curved-surface.webp" alt="{t['prodadv1_h']}" loading="lazy"></div><h3>{t['prodadv1_h']}</h3><p>{t['prodadv1_p']}</p></div>
+      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/lightweight-transport.webp" alt="{t['prodadv2_h']}" loading="lazy"></div><h3>{t['prodadv2_h']}</h3><p>{t['prodadv2_p']}</p></div>
+      <div class="adv-item"><div class="adv-img"><img src="{rel}images/advantages/easy-installation.webp" alt="{t['prodadv3_h']}" loading="lazy"></div><h3>{t['prodadv3_h']}</h3><p>{t['prodadv3_p']}</p></div>
     </div>
   </div>
 </section>
@@ -348,9 +348,9 @@ def gen_index(lang):
   <div class="container">
     <div class="text-center"><h2 class="section-title">{t['apps_h2']}</h2></div>
     <div class="app-grid">
-      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-residential-1.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_res']}</h3></div></a>
-      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-commercial-1.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_com']}</h3></div></a>
-      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-exterior-1.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_ext']}</h3></div></a>
+      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-residential-1.jpg" alt="{t['app_res']}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_res']}</h3></div></a>
+      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-commercial-1.jpg" alt="{t['app_com']}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_com']}</h3></div></a>
+      <a href="applications" class="app-card"><div class="app-img-placeholder"><img src="{rel}images/apps/app-exterior-1.jpg" alt="{t['app_ext']}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="app-overlay"><h3>{t['app_ext']}</h3></div></a>
     </div>
   </div>
 </section>
@@ -359,10 +359,10 @@ def gen_index(lang):
   <div class="container">
     <div class="text-center"><span class="section-label">{t['proj_label']}</span><h2 class="section-title">{t['proj_h2']}</h2></div>
     <div class="project-grid">
-      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-01.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj1']}</h3></div></div>
-      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-02.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj2']}</h3></div></div>
-      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-03.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj3']}</h3></div></div>
-      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-04.jpg" alt="" loading="lazy"></div><div class="project-info"><h3>{t['proj4']}</h3></div></div>
+      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-01.jpg" alt="{t['proj1']}" loading="lazy"></div><div class="project-info"><h3>{t['proj1']}</h3></div></div>
+      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-02.jpg" alt="{t['proj2']}" loading="lazy"></div><div class="project-info"><h3>{t['proj2']}</h3></div></div>
+      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-03.jpg" alt="{t['proj3']}" loading="lazy"></div><div class="project-info"><h3>{t['proj3']}</h3></div></div>
+      <div class="project-card"><div class="project-img"><img src="{rel}images/projects/project-04.jpg" alt="{t['proj4']}" loading="lazy"></div><div class="project-info"><h3>{t['proj4']}</h3></div></div>
     </div>
   </div>
 </section>
