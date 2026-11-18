@@ -339,11 +339,13 @@ def news_card_html(n, img_prefix, link_prefix, read_more):
 
 
 def render_news_listing(news_list):
+    # show newest first in the listing (keep the fixed news-XX ids/slugs unchanged)
+    sorted_list = sorted(news_list, key=lambda n: n.get("date", ""), reverse=True)
     for lang, cfg in NEWS_LANGS.items():
         rel_dir = "" if lang == "en" else lang
         path = ROOT / rel_dir / "news.html"
         text = path.read_text(encoding="utf-8")
-        cards = "".join(news_card_html(n, **cfg) for n in news_list)
+        cards = "".join(news_card_html(n, **cfg) for n in sorted_list)
         text = generate_products._fill_marker(text, "NEWS", cards)
         path.write_text(text, encoding="utf-8")
 
