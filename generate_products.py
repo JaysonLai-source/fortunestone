@@ -1945,6 +1945,19 @@ def sitemap_xml(products):
     for n in news_list:
         loc = f"{BASE}/news/{n.get('id', '')}.html"
         urls.append(f'  <url><loc>{loc}</loc>{news_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>')
+    # resources (知库) hub + categories + articles
+    try:
+        res_data = json.loads((ROOT / "data" / "resources.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        res_data = {"categories": [], "articles": []}
+    res_lm = _lastmod("data/resources.json")
+    res_tag = f"<lastmod>{res_lm}</lastmod>" if res_lm else ""
+    for lang_dir in ("", "zh/", "ru/", "ko/", "fr/", "es/", "ar/"):
+        urls.append(f'  <url><loc>{BASE}/{lang_dir}resources.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.6</priority></url>')
+    for c in res_data.get("categories", []):
+        urls.append(f'  <url><loc>{BASE}/resources/{c["id"]}.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.6</priority></url>')
+    for a in res_data.get("articles", []):
+        urls.append(f'  <url><loc>{BASE}/resources/{a["id"]}.html</loc>{res_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>')
     for f in ("llms.txt", "llms-full.txt"):
         lm = _lastmod(f)
         lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
