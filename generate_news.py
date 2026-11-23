@@ -230,6 +230,7 @@ def page_html(item, content_html, series_html=""):
         <li><a href="../projects.html">Projects</a></li>
         <li><a href="../factory.html">Factory</a></li>
         <li><a href="../news.html" class="active">News</a></li>
+        <li><a href="../resources.html">Resources</a></li>
         <li><a href="../faq.html">FAQ</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>

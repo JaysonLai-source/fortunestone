@@ -7,7 +7,8 @@ Structure (URL):
   /resources/{cat}            -> category listing (English, one level under resources/)
   /resources/{slug}           -> article (English, one level under resources/)
 
-Articles are English-only (same pattern as news). Hub pages are localized.
+Hub uses GP.head_html (root-level, correct rel). Category/article pages are one
+level deep, so they use a full custom page with "../" prefixes (same as news).
 """
 import json
 from pathlib import Path
@@ -21,14 +22,62 @@ esc = GPROD.esc
 
 LANGS7 = ("en", "zh", "ru", "ko", "fr", "es", "ar")
 
-# --- English-only header/footer for pages one level under resources/ (rel = "../") ---
-
 EN_NAV = [("Home", ""), ("Products", "products"), ("Certificates", "certificates"),
           ("Applications", "applications"), ("Projects", "projects"), ("Factory", "factory"),
           ("News", "news"), ("Resources", "resources"), ("FAQ", "faq"), ("Contact", "contact")]
 
 
-def _en_header(active=""):
+def _sub_head(title, desc, canon, schema):
+    """Full <head> for pages one level under /resources/ (rel = "../")."""
+    url = BASE + "/" + canon
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){{
+        c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    }})(window, document, "clarity", "script", "zczxg9nx82");
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QSE77ZYD3T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-QSE77ZYD3T');
+</script>
+<meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{esc(title)} | Fortune Stone</title>
+<link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
+<link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
+<meta name="description" content="{esc(desc)}">
+<meta name="keywords" content="flexible stone, MCM flexible stone, flexible stone veneer, soft stone, stone cladding, facade renovation, flexible stone installation">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
+<link rel="stylesheet" href="../css/style.css?v=8">
+<meta property="og:title" content="{esc(title)} | Fortune Stone">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{BASE}/images/logo-icon.png">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fortune Stone">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)} | Fortune Stone">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/images/logo-icon.png">
+<script type="application/ld+json">{schema}</script>
+</head>
+<body>
+"""
+
+
+def _en_header(active="resources"):
     items = []
     for label, path in EN_NAV:
         cls = ' class="active"' if path == active else ""
@@ -56,7 +105,7 @@ def _en_footer():
     <div class="footer-grid">
       <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
       <div class="footer-col"><h4>Quick Links</h4><a href="../products">Products</a><a href="../applications">Applications</a><a href="../projects">Projects</a><a href="../factory">Factory</a></div>
-      <div class="footer-col"><h4>Resources</h4><a href="../certificates">Certificates</a><a href="../news">News</a><a href="../resources">Resources</a><a href="../faq">FAQ</a><a href="../about">About</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="../resources">Resources</a><a href="../certificates">Certificates</a><a href="../news">News</a><a href="../faq">FAQ</a></div>
       <div class="footer-col"><h4>Contact</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985</p></div>
     </div>
     <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd · All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
@@ -89,12 +138,11 @@ def _breadcrumb(cat, article=None):
 
 
 def build_article(article, cat):
-    """English article page at resources/{slug}.html"""
+    """English article page at resources/{slug}.html (one level deep -> ../)."""
     title = article["title"]
     canon = f"resources/{article['id']}"
     url = BASE + "/" + canon
-    head = GP.head_html("en", f"{title} | Fortune Stone", article.get("summary", ""),
-                        canon, _article_schema(article, url))
+    head = _sub_head(title, article.get("summary", ""), canon, _article_schema(article, url))
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
@@ -112,7 +160,7 @@ def build_article(article, cat):
 
 
 def build_category(cat, articles):
-    """English category listing page at resources/{cat}.html"""
+    """English category listing page at resources/{cat}.html."""
     canon = f"resources/{cat['id']}"
     cards = []
     for a in articles:
@@ -122,8 +170,7 @@ def build_category(cat, articles):
             f'<p style="color:#718096;font-size:13px;margin:6px 0">{a.get("date","")}</p>'
             f'<p>{esc(a.get("summary",""))}</p></div></div>')
     cards_html = "\n".join(cards) or "<p>Content coming soon.</p>"
-    head = GP.head_html("en", f"{cat['name']['en']} | Fortune Stone", cat.get("desc", {}).get("en", ""),
-                        canon, "{}")
+    head = _sub_head(cat["name"]["en"], cat.get("desc", {}).get("en", ""), canon, "{}")
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(cat['name']['en'])}</h1>
@@ -140,7 +187,7 @@ def build_category(cat, articles):
 
 
 def build_hub(lang, cats):
-    """Localized hub page (7 languages) at resources.html (root) or {lang}/resources.html"""
+    """Localized hub page (7 languages) at resources.html (root)."""
     cfg = GP.LANGS[lang]
     canon = "resources" if lang == "en" else f"{lang}/resources"
     title = cfg["nav"][7][0]
@@ -148,19 +195,19 @@ def build_hub(lang, cats):
     for c in cats:
         name = c["name"].get(lang, c["name"]["en"])
         desc = c.get("desc", {}).get(lang, c.get("desc", {}).get("en", ""))
-        # category pages are English-only at /resources/{id}; localized hub links back to them
         href = f"resources/{c['id']}" if lang == "en" else f"../resources/{c['id']}"
         cards.append(
             f'<div class="project-card"><div class="project-info">'
             f'<h3><a href="{href}">{esc(name)}</a></h3>'
             f'<p>{esc(desc)}</p></div></div>')
     cards_html = "\n".join(cards)
-    head = GP.head_html(lang, f"{title} | Fortune Stone", "Knowledge base for flexible stone: facade retrofit, installation, technology and project case studies.",
+    head = GP.head_html(lang, f"{title} | Fortune Stone",
+                        "Knowledge base for flexible stone: facade retrofit, installation, technology, project case studies and global market solutions.",
                         canon, "{}")
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
-  <p style="max-width:760px;color:#4A5568">{esc(cfg.get('resources_sub', 'Flexible stone knowledge base: facade retrofit, installation guides, technology and project case studies.'))}</p>
+  <p style="max-width:760px;color:#4A5568">{esc(cfg.get('resources_sub', 'Flexible stone knowledge base: facade retrofit, installation guides, technology, project case studies and global market solutions.'))}</p>
 </div></section>
 <div class="section"><div class="container">
   <div class="project-grid">
@@ -168,7 +215,8 @@ def build_hub(lang, cats):
   </div>
 </div></div>
 """
-    return head + "<main class=\"page-main\">" + GP.header_html(lang, "resources") + body + GP.footer_html(lang)
+    # head already includes <main> + header_html; footer_html closes </main>
+    return head + body + GP.footer_html(lang)
 
 
 def main():
@@ -179,19 +227,16 @@ def main():
     for c in cats:
         by_cat[c["id"]] = [a for a in articles if a.get("category") == c["id"]]
 
-    # hub (7 languages)
     for lang in LANGS7:
         rel_dir = "" if lang == "en" else lang
         out = ROOT / rel_dir / "resources.html"
         out.write_text(build_hub(lang, cats), encoding="utf-8")
 
-    # category pages (English only, at resources/{id}.html)
     for c in cats:
         out_c = ROOT / "resources" / f"{c['id']}.html"
         out_c.parent.mkdir(parents=True, exist_ok=True)
         out_c.write_text(build_category(c, by_cat[c["id"]]), encoding="utf-8")
 
-    # articles (English only)
     for a in articles:
         cat = next(c for c in cats if c["id"] == a["category"])
         out = ROOT / "resources" / f"{a['id']}.html"
