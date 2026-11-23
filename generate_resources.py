@@ -59,7 +59,7 @@ def _sub_head(title, desc, canon, schema):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=8">
+<link rel="stylesheet" href="../css/style.css?v=15">
 <meta property="og:title" content="{esc(title)} | Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/images/logo-icon.png">

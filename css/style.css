@@ -471,6 +471,8 @@ h4{font-size:1.1rem;font-weight:600}
 }
 .breadcrumb a{color:#00A0E9}
 .breadcrumb span{color:#9CA3AF}
+.article-body a,.news-article a{color:#00A0E9;text-decoration:underline;text-underline-offset:3px}
+.article-body a:hover,.news-article a:hover{color:#D96500}
 
 /* ── Page Header ──────────────────────────────────── */
 .page-header{
