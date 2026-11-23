@@ -26,7 +26,7 @@ LANGS = {
         "dir": "", "html": "en", "rel": "", "locale": "en_US",
         "nav": [("Home", ""), ("Products", "products"), ("Certificates", "certificates"),
                 ("Applications", "applications"), ("Projects", "projects"), ("Factory", "factory"),
-                ("News", "news"), ("FAQ", "faq"), ("Contact", "contact")],
+                ("News", "news"), ("Resources", "resources"), ("FAQ", "faq"), ("Contact", "contact")],
         "quote": "Get Free Quote",
         "footer_about": "Professional flexible stone manufacturer & architectural surface solution provider.",
         "footer_quick": "Quick Links", "footer_res": "Resources", "footer_contact": "Contact",
@@ -40,7 +40,7 @@ LANGS = {
         "dir": "zh", "html": "zh-CN", "rel": "../", "locale": "zh_CN",
         "nav": [("首页", ""), ("产品", "products"), ("证书", "certificates"),
                 ("应用场景", "applications"), ("项目案例", "projects"), ("工厂", "factory"),
-                ("新闻", "news"), ("常见问题", "faq"), ("联系我们", "contact")],
+                ("新闻", "news"), ("知库", "resources"), ("常见问题", "faq"), ("联系我们", "contact")],
         "quote": "免费获取报价",
         "footer_about": "专业软瓷制造商和建筑饰面解决方案供应商。",
         "footer_quick": "快捷链接", "footer_res": "资源", "footer_contact": "联系方式",
@@ -54,7 +54,7 @@ LANGS = {
         "dir": "ru", "html": "ru", "rel": "../", "locale": "ru_RU",
         "nav": [("Главная", ""), ("Продукция", "products"), ("Сертификаты", "certificates"),
                 ("Применение", "applications"), ("Проекты", "projects"), ("Производство", "factory"),
-                ("Новости", "news"), ("Вопросы", "faq"), ("Контакты", "contact")],
+                ("Новости", "news"), ("База знаний", "resources"), ("Вопросы", "faq"), ("Контакты", "contact")],
         "quote": "Получить расчёт",
         "footer_about": "Производитель гибкого камня и поставщик архитектурных решений.",
         "footer_quick": "Быстрые ссылки", "footer_res": "Материалы", "footer_contact": "Контакты",
@@ -68,7 +68,7 @@ LANGS = {
         "dir": "ko", "html": "ko", "rel": "../", "locale": "ko_KR",
         "nav": [("홈", ""), ("제품", "products"), ("인증서", "certificates"),
                 ("적용 사례", "applications"), ("프로젝트", "projects"), ("공장", "factory"),
-                ("뉴스", "news"), ("자주 묻는 질문", "faq"), ("문의하기", "contact")],
+                ("뉴스", "news"), ("자료실", "resources"), ("자주 묻는 질문", "faq"), ("문의하기", "contact")],
         "quote": "무료 견적 받기",
         "footer_about": "플렉시블 스톤 제조사이자 건축 마감재 솔루션 공급 기업입니다.",
         "footer_quick": "바로가기", "footer_res": "자료실", "footer_contact": "연락처",
@@ -82,7 +82,7 @@ LANGS = {
         "dir": "fr", "html": "fr", "rel": "../", "locale": "fr_FR",
         "nav": [("Accueil", ""), ("Produits", "products"), ("Certificats", "certificates"),
                 ("Applications", "applications"), ("Projets", "projects"), ("Usine", "factory"),
-                ("Actualités", "news"), ("FAQ", "faq"), ("Contact", "contact")],
+                ("Actualités", "news"), ("Ressources", "resources"), ("FAQ", "faq"), ("Contact", "contact")],
         "quote": "Obtenir un devis",
         "footer_about": "Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.",
         "footer_quick": "Liens rapides", "footer_res": "Ressources", "footer_contact": "Contact",
@@ -96,7 +96,7 @@ LANGS = {
         "dir": "es", "html": "es", "rel": "../", "locale": "es_ES",
         "nav": [("Inicio", ""), ("Productos", "products"), ("Certificados", "certificates"),
                 ("Aplicaciones", "applications"), ("Proyectos", "projects"), ("Fábrica", "factory"),
-                ("Noticias", "news"), ("FAQ", "faq"), ("Contacto", "contact")],
+                ("Noticias", "news"), ("Recursos", "resources"), ("FAQ", "faq"), ("Contacto", "contact")],
         "quote": "Solicitar cotización",
         "footer_about": "Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.",
         "footer_quick": "Enlaces rápidos", "footer_res": "Recursos", "footer_contact": "Contacto",
@@ -110,7 +110,7 @@ LANGS = {
         "dir": "ar", "html": "ar", "rel": "../", "locale": "ar_AR",
         "nav": [("الرئيسية", ""), ("المنتجات", "products"), ("الشهادات", "certificates"),
                 ("التطبيقات", "applications"), ("المشاريع", "projects"), ("المصنع", "factory"),
-                ("الأخبار", "news"), ("الأسئلة الشائعة", "faq"), ("اتصل بنا", "contact")],
+                ("الأخبار", "news"), ("الموارد", "resources"), ("الأسئلة الشائعة", "faq"), ("اتصل بنا", "contact")],
         "quote": "اطلب عرض سعر",
         "footer_about": "مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.",
         "footer_quick": "روابط سريعة", "footer_res": "الموارد", "footer_contact": "اتصل بنا",
@@ -477,7 +477,7 @@ def footer_html(lang):
     <div class="footer-grid">
       <div class="footer-col"><h4>{org_name}</h4><p>{cfg['footer_about']}</p></div>
       <div class="footer-col"><h4>{cfg['footer_quick']}</h4><a href="products">{cfg['nav'][1][0]}</a><a href="applications">{cfg['nav'][3][0]}</a><a href="projects">{cfg['nav'][4][0]}</a><a href="factory">{cfg['nav'][5][0]}</a></div>
-      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][7][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
+      <div class="footer-col"><h4>{cfg['footer_res']}</h4><a href="resources">{cfg['nav'][7][0]}</a><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][8][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
       <div class="footer-col"><h4>{cfg['footer_contact']}</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}</p></div>
     </div>
     <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span></div>

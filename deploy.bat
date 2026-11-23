@@ -35,6 +35,14 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
+echo [3.5/12] Generating resources (知库) pages...
+py generate_resources.py
+if %errorlevel% neq 0 (
+    echo [ERROR] Resources page generation failed.
+    pause
+    exit /b 1
+)
+
 echo [4/12] Regenerating certificates / about / privacy / faq pages...
 py generate_pages.py
 if %errorlevel% neq 0 (

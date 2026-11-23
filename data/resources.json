@@ -1,0 +1,186 @@
+{
+  "categories": [
+    {
+      "id": "facade-retrofit",
+      "name": {"en": "Facade Retrofit", "zh": "翻新方案", "ru": "Реновация фасадов", "ko": "파사드 리트로핏", "fr": "Rénovation de façade", "es": "Reforma de fachadas", "ar": "تجديد الواجهات"},
+      "desc": {"en": "How flexible stone enables non-demolition facade renewal for ageing buildings — structural, wind-load and compliance guidance for retrofit projects.", "zh": "软瓷如何实现旧建筑免拆除外墙翻新——结构、风荷载与合规要点，覆盖住宅、公建与高层翻新场景。"}
+    },
+    {
+      "id": "installation",
+      "name": {"en": "Installation", "zh": "施工指南", "ru": "Монтаж", "ko": "시공 가이드", "fr": "Pose", "es": "Instalación", "ar": "دليل التركيب"},
+      "desc": {"en": "Step-by-step flexible stone installation: substrate preparation, adhesive selection, temperature limits, jointing, acceptance and common defects to avoid.", "zh": "软瓷施工分步指南：基层处理、粘结剂选择、温度限制、留缝、验收与常见通病规避。"}
+    },
+    {
+      "id": "technology",
+      "name": {"en": "Technology & Certification", "zh": "技术认证", "ru": "Технологии и сертификация", "ko": "기술 및 인증", "fr": "Technologie & Certification", "es": "Tecnología y Certificación", "ar": "التقنية والاعتماد"},
+      "desc": {"en": "The science behind flexible stone: A2 fire rating, SGS test reports, patented technologies, and ISO/CE/SGS certification explained for specifiers.", "zh": "软瓷背后的技术：A2 防火、SGS 检测报告、专利技术与 ISO/CE/SGS 认证，为设计师和采购方解读。"}
+    },
+    {
+      "id": "case-studies",
+      "name": {"en": "Case Studies", "zh": "项目案例", "ru": "Кейсы проектов", "ko": "프로젝트 사례", "fr": "Études de cas", "es": "Casos de estudio", "ar": "دراسات الحالة"},
+      "desc": {"en": "Real flexible stone projects worldwide — hotels, schools, hospitals, offices and villas with location, area and application details.", "zh": "软瓷全球真实项目案例——酒店、学校、医院、写字楼与别墅，含地点、面积与应用详情。"}
+    }
+  ],
+  "articles": [
+    {
+      "id": "why-flexible-stone-for-facade-retrofit",
+      "category": "facade-retrofit",
+      "title": "Why Flexible Stone Is the Smart Choice for Facade Retrofit",
+      "date": "2026-11-23",
+      "summary": "Flexible stone enables non-demolition facade renewal: lightweight, A2 fire rated, quick to install and cost-efficient — ideal for ageing building envelopes.",
+      "body": "<h2>The retrofit challenge</h2><p>Ageing buildings need facade renewal, but demolition is disruptive, costly and often impossible in occupied buildings. Traditional stone and tile are heavy and require structural reinforcement.</p><h2>Why flexible stone fits</h2><p>Flexible stone (MCM) weighs only 4.2 kg/m², so it adds almost no load to the existing structure. It bends around curves and columns, adheres with thin-bed adhesive, and installs 3–5× faster than rigid cladding.</p><h2>Key benefits</h2><ul><li>Lightweight — no structural reinforcement needed</li><li>A2-s1,d0 fire rated for high-rise safety</li><li>Thin-bed adhesion — minimal site disruption</li><li>Cost-efficient over the building lifecycle</li></ul><p>For renovation facades, flexible stone delivers the balanced package: safety, lightweight, durability and cost control.</p>"
+    },
+    {
+      "id": "facade-retrofit-without-demolition",
+      "category": "facade-retrofit",
+      "title": "Facade Retrofit Without Demolition: The Flexible Stone Method",
+      "date": "2026-11-23",
+      "summary": "Over-cladding with flexible stone renews an ageing facade without demolition — a faster, cleaner and cheaper path than tear-down and rebuild.",
+      "body": "<h2>Why avoid demolition</h2><p>Demolition creates dust, noise, waste and downtime. In occupied hotels, hospitals and residential blocks, it is often not an option.</p><h2>The over-cladding method</h2><p>Flexible stone is applied directly over the prepared existing substrate using thin-bed adhesive. The 2.5–3 mm panel follows the existing surface, covering cracks and stains with a natural stone finish.</p><h2>Workflow</h2><ul><li>Facade survey and substrate assessment</li><li>Surface cleaning, levelling and priming</li><li>Thin-bed adhesive application</li><li>Panel fixing, jointing and sealing</li></ul><p>The result is a brand-new facade appearance in a fraction of the time and cost of rebuild.</p>"
+    },
+    {
+      "id": "high-rise-facade-retrofit-considerations",
+      "category": "facade-retrofit",
+      "title": "High-Rise Facade Retrofit: Wind Load and Fire Considerations",
+      "date": "2026-11-23",
+      "summary": "For high-rise retrofits, flexible stone must meet wind-load engineering and A2 fire requirements. Here is what specifiers need to check.",
+      "body": "<h2>Two critical factors</h2><p>High-rise facades face strong wind loads and strict fire regulations. A retrofit material must satisfy both.</p><h2>Wind load</h2><p>Flexible stone is lightweight, reducing wind load compared to heavy cladding. However, bonding strength must be verified against the project's wind pressure, especially above 18 m.</p><h2>Fire safety</h2><p>Choose A2-s1,d0 rated flexible stone for high-rise cladding. Verify the full system — substrate, adhesive and panel — rather than the panel alone.</p><h2>Checklist</h2><ul><li>Confirm A2 fire certification (not just the panel)</li><li>Verify adhesive pull-off strength against wind load</li><li>Assess substrate condition and levelling</li><li>Plan inspection and maintenance access</li></ul>"
+    },
+    {
+      "id": "flexible-stone-installation-step-by-step",
+      "category": "installation",
+      "title": "Flexible Stone Installation: Step-by-Step Guide",
+      "date": "2026-11-23",
+      "summary": "A complete step-by-step guide to installing flexible stone wall panels — substrate preparation, adhesive, fixing, jointing and finishing.",
+      "body": "<h2>1. Substrate preparation</h2><p>The substrate must be clean, dry, flat and load-bearing. Remove loose material, fill cracks, and level deviations over 3 mm.</p><h2>2. Priming</h2><p>Apply a suitable primer to control dust and improve adhesive bond on absorbent substrates.</p><h2>3. Adhesive application</h2><p>Use a flexible stone-specific adhesive. Spread with a notched trowel and apply within the open time.</p><h2>4. Panel fixing</h2><p>Press the panel firmly and adjust within the adjustment time. Use spacers for consistent joints.</p><h2>5. Jointing and sealing</h2><p>Fill joints with the recommended sealant and tool smooth. Protect the finished surface during curing.</p>"
+    },
+    {
+      "id": "flexible-stone-installation-temperature",
+      "category": "installation",
+      "title": "Flexible Stone Installation: Temperature and Weather Limits",
+      "date": "2026-11-23",
+      "summary": "Flexible stone should not be installed in rain or extreme cold. Learn the temperature limits and why they matter for a lasting bond.",
+      "body": "<h2>Why temperature matters</h2><p>Adhesive bonding and curing depend on temperature. Installing outside the recommended range risks poor adhesion and premature failure.</p><h2>Recommended limits</h2><ul><li>Substrate and air temperature: 5–35 °C</li><li>Avoid installation in rain or high humidity</li><li>Do not install in direct sunlight on hot surfaces</li></ul><h2>Why rain is forbidden</h2><p>Water weakens the fresh adhesive bond and can wash out joints before curing. Protect freshly installed panels from rain for at least 24 hours.</p><h2>Cold-weather tips</h2><p>Use a winter-grade adhesive and allow longer curing time when installing below 10 °C.</p>"
+    },
+    {
+      "id": "flexible-stone-installation-common-defects",
+      "category": "installation",
+      "title": "8 Common Flexible Stone Installation Defects and How to Prevent Them",
+      "date": "2026-11-23",
+      "summary": "Blisters, hollow spots, lippage and efflorescence — the most common flexible stone installation defects and how to avoid each one.",
+      "body": "<h2>1. Hollow spots</h2><p>Cause: insufficient adhesive coverage or open-time exceeded. Prevent: full-bed coverage and timely fixing.</p><h2>2. Edge lippage</h2><p>Cause: uneven substrate. Prevent: level the substrate and use spacers.</p><h2>3. Blisters</h2><p>Cause: trapped air. Prevent: press panels from centre outward.</p><h2>4. Efflorescence</h2><p>Cause: moisture migration. Prevent: waterproof the substrate and seal joints.</p><h2>5–8. Colour mismatch, joint cracking, staining, peeling</h2><p>Prevent by using one batch per area, flexible sealant, clean tools and correct adhesive.</p>"
+    },
+    {
+      "id": "flexible-stone-a2-fire-rating-explained",
+      "category": "technology",
+      "title": "A2 Fire Rating Explained: Why It Matters for Flexible Stone Cladding",
+      "date": "2026-11-23",
+      "summary": "A2-s1,d0 means non-combustible with minimal smoke and no burning droplets. Understand what this rating means for wall cladding safety.",
+      "body": "<h2>What A2-s1,d0 means</h2><p>Under EN 13501-1, A2 means limited combustibility; s1 means minimal smoke; d0 means no flaming droplets. It is the safest class for non-combustible cladding.</p><h2>Why it matters</h2><p>High-rise facades and public buildings require A2-rated cladding to prevent fire spread. A2-rated flexible stone meets the strictest facade safety standards.</p><h2>Verify the system</h2><p>A panel rating alone is not enough. Confirm the complete system — substrate, adhesive, panel and sealant — meets the project's fire requirement.</p><h2>Fortune Stone certification</h2><p>Fortune Stone flexible stone is SGS-tested to A2-s1,d0, backed by CE and ISO triple-system certification.</p>"
+    },
+    {
+      "id": "flexible-stone-certifications-guide",
+      "category": "technology",
+      "title": "Flexible Stone Certifications: ISO, CE and SGS Explained",
+      "date": "2026-11-23",
+      "summary": "What ISO 9001, ISO 14001, ISO 45001, CE and SGS certifications mean for flexible stone quality, safety and procurement confidence.",
+      "body": "<h2>ISO 9001 — Quality management</h2><p>Ensures consistent manufacturing quality and continuous improvement across production.</p><h2>ISO 14001 — Environmental</h2><p>Confirms environmental management and reduced impact across the product lifecycle.</p><h2>ISO 45001 — Occupational safety</h2><p>Verifies safe and healthy working conditions in the factory.</p><h2>CE marking</h2><p>Allows legal sale in the EU and confirms compliance with European performance standards.</p><h2>SGS testing</h2><p>Independent third-party verification of fire rating, weathering and physical performance.</p>"
+    },
+    {
+      "id": "flexible-stone-vs-traditional-materials",
+      "category": "technology",
+      "title": "Flexible Stone vs Tile, Natural Stone and Paint",
+      "date": "2026-11-23",
+      "summary": "Compare flexible stone with ceramic tile, natural stone and paint across weight, flexibility, fire rating, installation speed and cost.",
+      "body": "<h2>Flexible stone vs ceramic tile</h2><p>Flexible stone is 5× lighter, bends around curves, and installs faster with thin-bed adhesive. Tile is rigid and heavier.</p><h2>Flexible stone vs natural stone</h2><p>Natural stone offers authentic texture but is heavy, expensive and rigid. Flexible stone delivers a natural finish at a fraction of the weight and cost.</p><h2>Flexible stone vs paint</h2><p>Paint is cheap but has no texture, no fire resistance and short lifespan. Flexible stone adds a durable, fire-rated stone finish.</p><h2>Bottom line</h2><p>For lightweight, fire-rated, cost-efficient wall finishes, flexible stone is the best all-round choice.</p>"
+    },
+    {
+      "id": "hotel-facade-retrofit-south-korea",
+      "category": "case-studies",
+      "title": "Case Study: Hotel Facade Retrofit in South Korea",
+      "date": "2026-11-23",
+      "summary": "Over-cladding facade retrofit for a South Korean hotel using flexible stone — a lightweight, A2-rated renewal without demolition.",
+      "body": "<h2>Project overview</h2><p>A hotel in South Korea needed facade renewal while remaining operational. Demolition was not feasible.</p><h2>Solution</h2><p>Flexible stone was over-cladded onto the existing facade using thin-bed adhesion, delivering a fresh stone finish without demolition.</p><h2>Results</h2><ul><li>No business interruption during renovation</li><li>Lightweight system — no structural reinforcement</li><li>A2 fire-rated cladding for safety compliance</li></ul>"
+    },
+    {
+      "id": "school-facade-retrofit-spain",
+      "category": "case-studies",
+      "title": "Case Study: School Facade Retrofit in Spain",
+      "date": "2026-11-23",
+      "summary": "A Spanish school renewed its facade with flexible stone — meeting strict fire and acoustic requirements without disrupting classes.",
+      "body": "<h2>Project overview</h2><p>A school in Spain required a facade upgrade meeting strict fire safety standards while classes continued.</p><h2>Solution</h2><p>A2-rated flexible stone was installed over the existing envelope, complying with public-building fire regulations.</p><h2>Results</h2><ul><li>A2-s1,d0 fire compliance for public buildings</li><li>Fast installation with minimal disruption</li><li>Durable, low-maintenance stone finish</li></ul>"
+    },
+    {
+      "id": "dubai-hotel-interior-project",
+      "category": "case-studies",
+      "title": "Case Study: Dubai Hotel Interior with Flexible Stone",
+      "date": "2026-11-23",
+      "summary": "A Dubai hotel used flexible stone for lobby and guest-room feature walls — a lightweight, curved-surface solution for luxury interiors.",
+      "body": "<h2>Project overview</h2><p>A luxury Dubai hotel wanted natural stone texture on curved lobby walls and guest-room feature walls.</p><h2>Solution</h2><p>Flexible stone followed the curved surfaces and columns, delivering a seamless stone finish that rigid panels could not achieve.</p><h2>Results</h2><ul><li>Seamless curved-surface stone finish</li><li>Lightweight — reduced structural load</li><li>Quick installation for fast project delivery</li></ul>"
+    },
+    {
+      "id": "russia-hotel-exterior-project",
+      "category": "case-studies",
+      "title": "Case Study: Russia Hotel Exterior Cladding",
+      "date": "2026-11-23",
+      "summary": "A Russian hotel clad its exterior with freeze-thaw resistant flexible stone — durable in extreme cold climates.",
+      "body": "<h2>Project overview</h2><p>A hotel in Russia needed an exterior cladding that withstands severe freeze-thaw cycles.</p><h2>Solution</h2><p>Weather-resistant flexible stone with excellent freeze-thaw performance was specified for the exterior facade.</p><h2>Results</h2><ul><li>Freeze-thaw durability for cold climates</li><li>A2 fire rating for safety</li><li>Low-maintenance exterior finish</li></ul>"
+    },
+    {
+      "id": "singapore-hospital-project",
+      "category": "case-studies",
+      "title": "Case Study: Singapore Hospital Interior Walls",
+      "date": "2026-11-23",
+      "summary": "A Singapore hospital used A2-rated flexible stone for interior walls — meeting strict healthcare fire and hygiene standards.",
+      "body": "<h2>Project overview</h2><p>A hospital in Singapore required interior wall finishes meeting healthcare fire and hygiene regulations.</p><h2>Solution</h2><p>A2-s1,d0 rated flexible stone provided a hygienic, fire-safe and durable wall surface.</p><h2>Results</h2><ul><li>A2 fire compliance for healthcare</li><li>Seamless, easy-to-clean surface</li><li>Rapid installation with low disruption</li></ul>"
+    },
+    {
+      "id": "indonesia-office-building-project",
+      "category": "case-studies",
+      "title": "Case Study: Indonesia Office Building Facade",
+      "date": "2026-11-23",
+      "summary": "An Indonesian office building renovated its facade with flexible stone — a lightweight solution for a tropical, humid climate.",
+      "body": "<h2>Project overview</h2><p>An office building in Indonesia needed a facade refresh suited to tropical humidity and heat.</p><h2>Solution</h2><p>Flexible stone with moisture resistance and UV-stable colour was installed over the existing facade.</p><h2>Results</h2><ul><li>Humidity-resistant, colour-stable finish</li><li>Lightweight — no structural upgrade</li><li>Cost-efficient renovation</li></ul>"
+    },
+    {
+      "id": "australia-olympic-village-project",
+      "category": "case-studies",
+      "title": "Case Study: Australia Olympic Village Contract",
+      "date": "2026-11-23",
+      "summary": "Fortune Stone secured a major Olympic Village contract in Australia — supplying flexible stone for a landmark residential development.",
+      "body": "<h2>Project overview</h2><p>Fortune Stone supplied flexible stone for a major Olympic Village residential development in Australia.</p><h2>Solution</h2><p>A2-rated flexible stone met Australia's strict NCC non-combustibility requirements for multi-storey residential facades.</p><h2>Results</h2><ul><li>NCC non-combustibility compliance</li><li>Large-volume, on-schedule supply</li><li>Verified embodied-carbon data</li></ul>"
+    },
+    {
+      "id": "coastal-resort-south-korea",
+      "category": "case-studies",
+      "title": "Case Study: South Korea Coastal Tourist Resort",
+      "date": "2026-11-23",
+      "summary": "A South Korean coastal resort used salt-spray resistant flexible stone for exterior decoration in a marine environment.",
+      "body": "<h2>Project overview</h2><p>A coastal tourist resort in South Korea needed exterior decoration resistant to salt spray and marine humidity.</p><h2>Solution</h2><p>Flexible stone with weather and salt resistance was used for the resort exterior.</p><h2>Results</h2><ul><li>Salt-spray and marine-climate durability</li><li>Natural stone appearance</li><li>Lightweight, fast installation</li></ul>"
+    },
+    {
+      "id": "high-end-club-france-italy",
+      "category": "case-studies",
+      "title": "Case Study: High-End Club Travertine Finish in France and Italy",
+      "date": "2026-11-23",
+      "summary": "A high-end club in France and Italy used travertine flexible stone for a luxury interior finish — authentic travertine texture, lightweight.",
+      "body": "<h2>Project overview</h2><p>A high-end club across France and Italy wanted authentic travertine texture for luxury interiors.</p><h2>Solution</h2><p>Travertine flexible stone delivered the look of natural travertine at a fraction of the weight and cost.</p><h2>Results</h2><ul><li>Authentic travertine texture</li><li>Lightweight for existing interiors</li><li>Fast, clean installation</li></ul>"
+    },
+    {
+      "id": "cultural-village-renovation-boluo",
+      "category": "case-studies",
+      "title": "Case Study: Boluo County Cultural Village Renovation (23,000 m²)",
+      "date": "2026-11-23",
+      "summary": "A 23,000 m² cultural village renovation in Boluo County used antique split-brick flexible stone — a heritage-sensitive facade renewal.",
+      "body": "<h2>Project overview</h2><p>A 23,000 m² cultural village in Boluo County required a heritage-sensitive facade renewal preserving antique brick character.</p><h2>Solution</h2><p>Antique split-brick flexible stone reproduced the traditional brick texture while upgrading the envelope.</p><h2>Results</h2><ul><li>23,000 m² large-scale renovation</li><li>Heritage brick appearance preserved</li><li>Lightweight, non-demolition method</li></ul>"
+    },
+    {
+      "id": "villa-exterior-project",
+      "category": "case-studies",
+      "title": "Case Study: Villa Exterior Flexible Stone Cladding",
+      "date": "2026-11-23",
+      "summary": "A residential villa clad its exterior with flexible stone — a lightweight, curved-surface solution for modern architecture.",
+      "body": "<h2>Project overview</h2><p>A modern villa needed an exterior stone finish with curved architectural features.</p><h2>Solution</h2><p>Flexible stone followed the villa's curved surfaces, delivering a seamless natural stone exterior.</p><h2>Results</h2><ul><li>Seamless curved-surface cladding</li><li>Lightweight — reduced structural cost</li><li>Durable, weather-resistant finish</li></ul>"
+    }
+  ]
+}
