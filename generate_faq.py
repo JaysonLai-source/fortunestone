@@ -417,9 +417,9 @@ def faq_schema(lang):
 def build(lang):
     t_head = GP.HEAD[lang]
     body_parts = [
-        f'<section class="page-header"><div class="container"><h1>{GP.LANGS[lang]["nav"][7][0]}</h1><p>{t_head["privacy_sub"]}</p></div></section>',
+        f'<section class="page-header"><div class="container"><h1>{GP.LANGS[lang]["nav"][8][0]}</h1><p>{t_head["privacy_sub"]}</p></div></section>',
         '<div class="section" style="padding-top:20px"><div class="container">',
-        f'<div class="breadcrumb"><a href="./">{GP.LANGS[lang]["nav"][0][0]}</a> / <span>{GP.LANGS[lang]["nav"][7][0]}</span></div>',
+        f'<div class="breadcrumb"><a href="./">{GP.LANGS[lang]["nav"][0][0]}</a> / <span>{GP.LANGS[lang]["nav"][8][0]}</span></div>',
     ]
     for cat, qas in QA[lang]:
         body_parts.append(f'<h2 class="section-title" style="margin:36px 0 16px">{esc(cat)}</h2><div class="faq-list">')
@@ -430,7 +430,7 @@ def build(lang):
     body_parts.append(f'<section class="cta-bar"><div class="container"><h2>{GP.ABOUT_CTA[lang][0]}</h2><p>{GP.ABOUT_CTA[lang][1]}</p><a href="contact" class="btn btn-primary btn-lg">{GP.ABOUT_CTA[lang][2]}</a></div></section>')
     body = "\n".join(body_parts)
     desc = FAQ_DESC[lang]
-    return GP.head_html(lang, GP.LANGS[lang]["nav"][7][0], desc, "faq", faq_schema(lang)) + body + GP.footer_html(lang)
+    return GP.head_html(lang, GP.LANGS[lang]["nav"][8][0], desc, "faq", faq_schema(lang)) + body + GP.footer_html(lang)
 
 
 FAQ_DESC = {
