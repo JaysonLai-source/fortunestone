@@ -152,11 +152,16 @@ def build_article(article, cat):
   {_breadcrumb(cat, article)}
 </div></section>
 <div class="section"><div class="container" style="max-width:820px">
-  <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:24px">{article.get("date","")} · {esc(cat["name"]["en"])}</p>
+  <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:8px">{article.get("date","")} · {esc(cat["name"]["en"])}</p>
+  <p class="article-byline" style="color:#4A5568;font-size:14px;margin-bottom:24px">By <strong>Fortune Stone</strong> &mdash; Guangdong Fortune Stone New Materials Co., Ltd</p>
   <div class="article-body">
 {linked_body}
   </div>
-  <p style="margin-top:32px"><a href="../contact" class="btn btn-primary">Get a Free Quote</a></p>
+  <div class="article-about" style="margin-top:36px;padding:20px;background:#f8fafc;border-left:3px solid #00A0E9;border-radius:8px">
+    <h3 style="font-size:1.05rem;margin-bottom:8px">About Fortune Stone</h3>
+    <p style="color:#4A5568;line-height:1.8;margin:0">Guangdong Fortune Stone New Materials Co., Ltd (brand: Fortune Stone) is a professional flexible stone (MCM) manufacturer based in Huizhou, Guangdong, China. Fortune Stone supplies flexible stone wall panels and facade systems for retrofit, interior and exterior cladding, with ISO/CE/SGS certifications and global shipping.</p>
+  </div>
+  <p style="margin-top:32px"><a href="../contact" class="btn btn-primary">Contact Fortune Stone for a Free Quote</a></p>
 </div></div>
 """
     return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
