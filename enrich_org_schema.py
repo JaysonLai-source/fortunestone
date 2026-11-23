@@ -22,6 +22,7 @@ EXTRA = {
     "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
     "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985"],
     "foundingDate": "2019",
+    "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}],
     "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 200},
     "floorSize": {"@type": "QuantitativeValue", "value": 20000, "unitCode": "MTK"},
     "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "jaysonlai@fortuneflexiblestone.com",
