@@ -143,6 +143,9 @@ def build_article(article, cat):
     canon = f"resources/{article['id']}"
     url = BASE + "/" + canon
     head = _sub_head(title, article.get("summary", ""), canon, _article_schema(article, url))
+    linked_body = GPROD.link_keyword(
+        article.get("body", ""), "flexible stone",
+        "https://www.fortuneflexiblestone.com/products")
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
@@ -151,7 +154,7 @@ def build_article(article, cat):
 <div class="section"><div class="container" style="max-width:820px">
   <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:24px">{article.get("date","")} · {esc(cat["name"]["en"])}</p>
   <div class="article-body">
-{article.get("body","")}
+{linked_body}
   </div>
   <p style="margin-top:32px"><a href="../contact" class="btn btn-primary">Get a Free Quote</a></p>
 </div></div>

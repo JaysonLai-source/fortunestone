@@ -117,6 +117,32 @@ def esc(s):
     )
 
 
+def link_keyword(html, keyword, url):
+    """Wrap the FIRST standalone occurrence of `keyword` (case-insensitive) in
+    <a href="url">, skipping matches that sit inside an HTML tag. Returns html
+    unchanged if the keyword does not appear as a standalone phrase."""
+    if not html or not keyword:
+        return html
+    kw = re.escape(keyword)
+    word_re = re.compile(r'(?i)(?<![a-z0-9-])(' + kw + r')(?![a-z0-9-])')
+    state = {"done": False}
+
+    def _repl(m):
+        tag, txt = m.group(1), m.group(2)
+        if tag is not None:
+            return tag
+        if state["done"]:
+            return txt
+
+        def _sub(mm):
+            state["done"] = True
+            return f'<a href="{url}">{mm.group(1)}</a>'
+
+        return word_re.sub(_sub, txt, count=1)
+
+    return re.sub(r'(<[^>]+>)|([^<]+)', _repl, html)
+
+
 def product_prices(p):
     """Return [(size, price), ...] with only valid numeric prices (USD/m²)."""
     out = []

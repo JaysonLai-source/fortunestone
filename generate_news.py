@@ -162,6 +162,8 @@ def page_html(item, content_html, series_html=""):
         '<p style="color:#9CA3AF;text-align:center;padding:40px">The full article is being prepared. '
         'Please check back soon, or contact us for the document.</p>'
     )
+    body = generate_products.link_keyword(
+        body, "flexible stone", "https://www.fortuneflexiblestone.com/products")
 
     schema = json.dumps(
         [_breadcrumb_schema(item, url), _article_schema(item, url)],
