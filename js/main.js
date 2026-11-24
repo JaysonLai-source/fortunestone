@@ -114,6 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── 3D Tilt Hover for Product Cards ────────────────
   (function() {
+    // Desktop-only: skip on touch devices to avoid forced reflow on mobile
+    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     let raf = null;
     document.addEventListener('mousemove', function(e) {
       const card = e.target.closest ? e.target.closest('.product-card') : null;
@@ -136,6 +138,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── Split Text Reveal (all pages, except image captions) ──
   (function() {
+    // Mobile perf: skip split-text (DOM-heavy) on small screens / reduced motion
+    if (window.matchMedia && window.matchMedia('(max-width: 768px), (prefers-reduced-motion: reduce)').matches) return;
     const skip = '.product-card, .project-card, .app-card, .blog-card, .cert-card, .factory-card, .site-footer, .site-header, .float-wa-popup, .faq-item';
     const els = [];
     document.querySelectorAll('h1, h2, h3, .section-label, .section-subtitle, p').forEach(function(el) {
