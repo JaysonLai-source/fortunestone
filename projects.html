@@ -2,20 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zczxg9nx82");
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QSE77ZYD3T"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-QSE77ZYD3T');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  function loadClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zczxg9nx82");}
+  function loadGtag(){gtag("js",new Date());gtag("config","G-QSE77ZYD3T");var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-QSE77ZYD3T";document.head.appendChild(s);}
+  function loadAll(){loadClarity();loadGtag();}
+  if(window.matchMedia && window.matchMedia("(max-width: 768px)").matches){
+    ["scroll","touchstart","click"].forEach(function(ev){window.addEventListener(ev,loadAll,{once:true,passive:true});});
+    setTimeout(loadAll,4000);
+  } else {
+    loadAll();
+  }
+})();
 </script>
 <meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -25,7 +25,7 @@
 <meta name="description" content="Browse our global project portfolio: hotels, villas, commercial towers, and residential complexes featuring MCM flexible stone wall panels across 50+ countries.">
 <meta name="keywords" content="flexible stone projects, stone wall installation cases, hotel stone walls, commercial building facade, residential stone cladding">
 <link rel="dns-prefetch" href="//formsubmit.co">
-<link rel="dns-prefetch" href="//wa.me">
+
 <link rel="canonical" href="https://www.fortuneflexiblestone.com/projects">
 <link rel="alternate" hreflang="en" href="https://www.fortuneflexiblestone.com/projects">
 <link rel="alternate" hreflang="ru" href="https://www.fortuneflexiblestone.com/ru/projects">
