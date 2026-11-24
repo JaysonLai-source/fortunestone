@@ -152,7 +152,7 @@
       <p style="font-size:1.1rem;color:#4A5568">我们相信信任始于透明。作为制造商——而非贸易公司——我们掌控生产的每一个环节。欢迎您随时参观工厂，亲眼见证我们的生产。</p>
     </div>
 
-    <div class="factory-grid" id="factory-grid"></div>
+    <div class="factory-grid" id="factory-grid"><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-01.jpg" alt="Factory Building" loading="lazy" decoding="async" width="1600" height="899" onerror="this.style.display='none'"></div><h3>Factory Building</h3><p>Our manufacturing facility spans over 20,000m² with dedicated zones for production, R&amp;D, QC, and warehousing. ISO 9001 certified management system.</p></div><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-02.jpg" alt="Automated Production Lines" loading="lazy" decoding="async" width="1600" height="1199" onerror="this.style.display='none'"></div><h3>Automated Production Lines</h3><p>Multiple automated production lines with precision mixing, casting, and curing systems. Daily capacity exceeds 10,000m² of finished panels.</p></div><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-03.jpg" alt="Advanced Equipment" loading="lazy" decoding="async" width="1600" height="1200" onerror="this.style.display='none'"></div><h3>Advanced Equipment</h3><p>Imported mixing and calendaring equipment ensures consistent material composition and surface quality across every production batch.</p></div><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-04.jpg" alt="Quality Control Lab" loading="lazy" decoding="async" width="640" height="360" onerror="this.style.display='none'"></div><h3>Quality Control Lab</h3><p>In-house testing lab conducts fire resistance, weather aging, adhesion strength, and color consistency tests on every production batch.</p></div><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-05.jpg" alt="R&amp;D Center" loading="lazy" decoding="async" width="1600" height="1200" onerror="this.style.display='none'"></div><h3>R&amp;D Center</h3><p>Dedicated R&amp;D team continuously develops new textures, colors, and formulations. We can create custom products for your specific market needs.</p></div><div class="factory-card"><div class="factory-img"><img src="../images/factory/factory-06.jpg" alt="Customer Service" loading="lazy" decoding="async" width="1600" height="1200" onerror="this.style.display='none'"></div><h3>Customer Service</h3><p>We support OEM/ODM customization, including private labeling, custom carton packaging, back coating treatment, and exclusive texture development.</p></div></div>
 
     <div class="factory-visit-cta">
       <span class="section-label">客户参观</span>
@@ -210,7 +210,7 @@ fetch('../data/factory-content.json')
   .then(r => r.json())
   .then(cards => {
     const grid = document.getElementById('factory-grid');
-    if (!grid) return;
+    if (!grid || grid.children.length) return;
     grid.innerHTML = cards.map(c => `
       <div class="factory-card">
         <div class="factory-img"><img src="../${c.image}" alt="${escHtml(c.titleZh || c.title)}" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
