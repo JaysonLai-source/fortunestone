@@ -146,6 +146,15 @@ def build_article(article, cat):
     linked_body = GPROD.link_keyword(
         article.get("body", ""), "flexible stone",
         "https://www.fortuneflexiblestone.com/products")
+    da = article.get("direct_answer")
+    da_html = ""
+    if da:
+        da_html = (
+            '<div class="quick-answer" style="margin:0 0 24px;padding:18px 22px;'
+            'background:#f0f7ff;border-left:4px solid #00A0E9;border-radius:8px">'
+            '<strong style="display:block;margin-bottom:6px;color:#1A1D20">Quick Answer</strong>'
+            f'<p style="margin:0;line-height:1.8;color:#1A1D20">{esc(da)}</p></div>'
+        )
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
@@ -154,6 +163,7 @@ def build_article(article, cat):
 <div class="section"><div class="container" style="max-width:820px">
   <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:8px">{article.get("date","")} · {esc(cat["name"]["en"])}</p>
   <p class="article-byline" style="color:#4A5568;font-size:14px;margin-bottom:24px">By <strong>Fortune Stone</strong> &mdash; Guangdong Fortune Stone New Materials Co., Ltd</p>
+  {da_html}
   <div class="article-body">
 {linked_body}
   </div>
