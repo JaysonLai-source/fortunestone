@@ -34,7 +34,7 @@ EXTRA = {
         {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Flexible Stone Facade Systems"}},
     ]},
     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}],
-    "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 200},
+    "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 60},
     "floorSize": {"@type": "QuantitativeValue", "value": 20000, "unitCode": "MTK"},
     "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "jaysonlai@fortuneflexiblestone.com",
                       "telephone": "+8613927320985", "availableLanguage": LANGS, "areaServed": "Worldwide"}],
