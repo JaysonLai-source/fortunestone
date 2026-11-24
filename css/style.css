@@ -657,9 +657,9 @@ h4{font-size:1.1rem;font-weight:600}
 }
 
 /* ── Performance ──────────────────────────────────── */
-img{content-visibility:auto;contain-intrinsic-size:auto 400px}
+/* content-visibility removed: it delayed LCP image paint */
 .product-card,.project-card,.factory-card,.blog-card,.cert-card{contain:layout style paint}
-.hero-bg img,.hero-overlay,.page-header{contain:layout style paint}
+.hero-overlay,.page-header{contain:layout style paint}
 
 
 /* ── RTL (Arabic) ─────────────────────────────────────── */
