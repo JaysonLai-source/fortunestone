@@ -427,6 +427,7 @@ def head_html(lang, title, desc, canon, schema):
 <link rel="canonical" href="{BASE}{"/" + cfg["dir"] if cfg["dir"] else ""}/{canon}">
 {chr(10).join(alts)}
 <link rel="stylesheet" href="{rel}css/style.css?v=14">
+<link rel="alternate" type="application/rss+xml" title="Fortune Stone RSS" href="{BASE}/feed.xml">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{BASE}/images/logo-icon.png">
