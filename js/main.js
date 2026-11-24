@@ -114,8 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── 3D Tilt Hover for Product Cards ────────────────
   (function() {
-    // Desktop-only: skip on touch devices to avoid forced reflow on mobile
-    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    // Desktop-only: skip on small screens / touch devices to avoid forced reflow on mobile
+    if (!window.matchMedia || window.matchMedia('(max-width: 768px)').matches || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     let raf = null;
     document.addEventListener('mousemove', function(e) {
       const card = e.target.closest ? e.target.closest('.product-card') : null;
