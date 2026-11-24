@@ -841,17 +841,17 @@ def page_html_fr(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.</p></div>
-      <div class="footer-col"><h4>Liens rapides</h4><a href="../products.html">Produits</a><a href="../applications.html">Applications</a><a href="../projects.html">Projets</a><a href="../factory.html">Usine</a></div>
-      <div class="footer-col"><h4>Ressources</h4><a href="../certificates.html">Certificats</a><a href="../news.html">Actualités</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
-      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.</p></div>
+      <div class="footer-col"><h3>Liens rapides</h3><a href="../products.html">Produits</a><a href="../applications.html">Applications</a><a href="../projects.html">Projets</a><a href="../factory.html">Usine</a></div>
+      <div class="footer-col"><h3>Ressources</h3><a href="../certificates.html">Certificats</a><a href="../news.html">Actualités</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+      <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Tous droits réservés.</span><span>ISO 9001 &middot; CE &middot; SGS certifié</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>Discutez avec nous sur WhatsApp</h4>
+  <h3>Discutez avec nous sur WhatsApp</h3>
   <p>Réponses rapides sur les produits, prix et échantillons.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Démarrer la discussion &rarr;</a>
 </div>
@@ -984,17 +984,17 @@ def page_html_es(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
-      <div class="footer-col"><h4>Enlaces rápidos</h4><a href="../products.html">Productos</a><a href="../applications.html">Aplicaciones</a><a href="../projects.html">Proyectos</a><a href="../factory.html">Fábrica</a></div>
-      <div class="footer-col"><h4>Recursos</h4><a href="../certificates.html">Certificados</a><a href="../news.html">Noticias</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contacto</a></div>
-      <div class="footer-col"><h4>Contacto</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
+      <div class="footer-col"><h3>Enlaces rápidos</h3><a href="../products.html">Productos</a><a href="../applications.html">Aplicaciones</a><a href="../projects.html">Proyectos</a><a href="../factory.html">Fábrica</a></div>
+      <div class="footer-col"><h3>Recursos</h3><a href="../certificates.html">Certificados</a><a href="../news.html">Noticias</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contacto</a></div>
+      <div class="footer-col"><h3>Contacto</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Todos los derechos reservados.</span><span>ISO 9001 &middot; CE &middot; SGS certificado</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>Chatea con nosotros en WhatsApp</h4>
+  <h3>Chatea con nosotros en WhatsApp</h3>
   <p>Respuestas rápidas sobre productos, precios y muestras.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Iniciar chat &rarr;</a>
 </div>
@@ -1127,17 +1127,17 @@ def page_html_ar(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.</p></div>
-      <div class="footer-col"><h4>روابط سريعة</h4><a href="../products.html">المنتجات</a><a href="../applications.html">التطبيقات</a><a href="../projects.html">المشاريع</a><a href="../factory.html">المصنع</a></div>
-      <div class="footer-col"><h4>الموارد</h4><a href="../certificates.html">الشهادات</a><a href="../news.html">الأخبار</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../contact.html">اتصل بنا</a></div>
-      <div class="footer-col"><h4>اتصل بنا</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.</p></div>
+      <div class="footer-col"><h3>روابط سريعة</h3><a href="../products.html">المنتجات</a><a href="../applications.html">التطبيقات</a><a href="../projects.html">المشاريع</a><a href="../factory.html">المصنع</a></div>
+      <div class="footer-col"><h3>الموارد</h3><a href="../certificates.html">الشهادات</a><a href="../news.html">الأخبار</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../contact.html">اتصل بنا</a></div>
+      <div class="footer-col"><h3>اتصل بنا</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. جميع الحقوق محفوظة.</span><span>ISO 9001 &middot; CE &middot; SGS معتمد</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>تحدث معنا على واتساب</h4>
+  <h3>تحدث معنا على واتساب</h3>
   <p>إجابات سريعة حول المنتجات والأسعار والعينات.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">ابدأ المحادثة &rarr;</a>
 </div>
@@ -1321,10 +1321,10 @@ def page_html(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
-      <div class="footer-col"><h4>Quick Links</h4><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
-      <div class="footer-col"><h4>Resources</h4><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
-      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h3>Quick Links</h3><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h3>Resources</h3><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+      <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
   </div>
@@ -1332,7 +1332,7 @@ def page_html(p, products):
 
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>Chat with us on WhatsApp</h4>
+  <h3>Chat with us on WhatsApp</h3>
   <p>Get quick answers about products, pricing, and samples.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
@@ -1489,10 +1489,10 @@ def page_html_zh(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>广东鑫润石新材料有限公司</h4><p>专业软瓷制造商和建筑饰面解决方案供应商。</p></div>
-      <div class="footer-col"><h4>快速链接</h4><a href="../products.html">产品</a><a href="../applications.html">应用场景</a><a href="../projects.html">项目案例</a><a href="../factory.html">工厂参观</a></div>
-      <div class="footer-col"><h4>资源</h4><a href="../certificates.html">证书</a><a href="../news.html">新闻</a><a href="../faq.html">常见问题</a><a href="../contact.html">联系我们</a></div>
-      <div class="footer-col"><h4>联系方式</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 广东省惠州市博罗县罗阳街道黎村村委会小登龙、大巷、新屋及杨沟</p></div>
+      <div class="footer-col"><h3>广东鑫润石新材料有限公司</h3><p>专业软瓷制造商和建筑饰面解决方案供应商。</p></div>
+      <div class="footer-col"><h3>快速链接</h3><a href="../products.html">产品</a><a href="../applications.html">应用场景</a><a href="../projects.html">项目案例</a><a href="../factory.html">工厂参观</a></div>
+      <div class="footer-col"><h3>资源</h3><a href="../certificates.html">证书</a><a href="../news.html">新闻</a><a href="../faq.html">常见问题</a><a href="../contact.html">联系我们</a></div>
+      <div class="footer-col"><h3>联系方式</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 广东省惠州市博罗县罗阳街道黎村村委会小登龙、大巷、新屋及杨沟</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 广东鑫润石新材料有限公司 版权所有</span><span>ISO 9001 &middot; CE &middot; SGS 认证</span></div>
   </div>
@@ -1500,7 +1500,7 @@ def page_html_zh(p, products):
 
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>在 WhatsApp 上联系我们</h4>
+  <h3>在 WhatsApp 上联系我们</h3>
   <p>快速了解产品、价格和样品。</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">开始聊天 &rarr;</a>
 </div>
@@ -1658,10 +1658,10 @@ def page_html_ko(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>광둥성 포춘 스톤 신소재 유한회사</h4><p>전문 플렉시블 스톤 제조사이자 건축 마감 솔루션 공급업체입니다.</p></div>
-      <div class="footer-col"><h4>바로 가기</h4><a href="../products.html">제품</a><a href="../applications.html">적용 사례</a><a href="../projects.html">프로젝트</a><a href="../factory.html">공장 둘러보기</a></div>
-      <div class="footer-col"><h4>자료</h4><a href="../certificates.html">인증서</a><a href="../news.html">뉴스</a><a href="../faq.html">자주 묻는 질문</a><a href="../contact.html">문의하기</a></div>
-      <div class="footer-col"><h4>문의처</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 중국 광둥성 후이저우시 보뤄현 뤄양 가도 리춘촌 샤오덩룽·다샹·신우·양거우, 516100</p></div>
+      <div class="footer-col"><h3>광둥성 포춘 스톤 신소재 유한회사</h3><p>전문 플렉시블 스톤 제조사이자 건축 마감 솔루션 공급업체입니다.</p></div>
+      <div class="footer-col"><h3>바로 가기</h3><a href="../products.html">제품</a><a href="../applications.html">적용 사례</a><a href="../projects.html">프로젝트</a><a href="../factory.html">공장 둘러보기</a></div>
+      <div class="footer-col"><h3>자료</h3><a href="../certificates.html">인증서</a><a href="../news.html">뉴스</a><a href="../faq.html">자주 묻는 질문</a><a href="../contact.html">문의하기</a></div>
+      <div class="footer-col"><h3>문의처</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; 중국 광둥성 후이저우시 보뤄현 뤄양 가도 리춘촌 샤오덩룽·다샹·신우·양거우, 516100</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 광둥성 포춘 스톤 신소재 유한회사 All Rights Reserved.</span><span>ISO 9001 &middot; CE &middot; SGS 인증</span></div>
   </div>
@@ -1669,7 +1669,7 @@ def page_html_ko(p, products):
 
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>WhatsApp으로 문의하세요</h4>
+  <h3>WhatsApp으로 문의하세요</h3>
   <p>제품·가격·샘플에 대해 빠르게 안내해 드립니다.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">채팅 시작 &rarr;</a>
 </div>
@@ -1828,10 +1828,10 @@ def page_html_ru(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Профессиональный производитель гибкого камня и поставщик решений для архитектурных поверхностей.</p></div>
-      <div class="footer-col"><h4>Быстрые ссылки</h4><a href="../products.html">Продукция</a><a href="../applications.html">Применение</a><a href="../projects.html">Проекты</a><a href="../factory.html">Экскурсия по фабрике</a></div>
-      <div class="footer-col"><h4>Ресурсы</h4><a href="../certificates.html">Сертификаты</a><a href="../news.html">Новости</a><a href="../faq.html">Вопросы</a><a href="../contact.html">Контакты</a></div>
-      <div class="footer-col"><h4>Контакты</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Профессиональный производитель гибкого камня и поставщик решений для архитектурных поверхностей.</p></div>
+      <div class="footer-col"><h3>Быстрые ссылки</h3><a href="../products.html">Продукция</a><a href="../applications.html">Применение</a><a href="../projects.html">Проекты</a><a href="../factory.html">Экскурсия по фабрике</a></div>
+      <div class="footer-col"><h3>Ресурсы</h3><a href="../certificates.html">Сертификаты</a><a href="../news.html">Новости</a><a href="../faq.html">Вопросы</a><a href="../contact.html">Контакты</a></div>
+      <div class="footer-col"><h3>Контакты</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Все права защищены.</span><span>ISO 9001 &middot; CE &middot; SGS</span></div>
   </div>
@@ -1839,7 +1839,7 @@ def page_html_ru(p, products):
 
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>Напишите нам в WhatsApp</h4>
+  <h3>Напишите нам в WhatsApp</h3>
   <p>Быстрые ответы о продукции, ценах и образцах.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Начать чат &rarr;</a>
 </div>

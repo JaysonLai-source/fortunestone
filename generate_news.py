@@ -272,10 +272,10 @@ def page_html(item, content_html, series_html=""):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
-      <div class="footer-col"><h4>Quick Links</h4><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
-      <div class="footer-col"><h4>Resources</h4><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
-      <div class="footer-col"><h4>Contact</h4><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h3>Quick Links</h3><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
+      <div class="footer-col"><h3>Resources</h3><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+      <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
   </div>
@@ -283,7 +283,7 @@ def page_html(item, content_html, series_html=""):
 
 <div class="float-wa">&#x1F4AC;</div>
 <div class="float-wa-popup">
-  <h4>Chat with us on WhatsApp</h4>
+  <h3>Chat with us on WhatsApp</h3>
   <p>Get quick answers about products, pricing, and samples.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>

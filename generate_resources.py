@@ -103,10 +103,10 @@ def _en_footer():
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Guangdong Fortune Stone New Materials Co., Ltd</h4><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
-      <div class="footer-col"><h4>Quick Links</h4><a href="../products">Products</a><a href="../applications">Applications</a><a href="../projects">Projects</a><a href="../factory">Factory</a></div>
-      <div class="footer-col"><h4>Resources</h4><a href="../resources">Resources</a><a href="../certificates">Certificates</a><a href="../news">News</a><a href="../faq">FAQ</a></div>
-      <div class="footer-col"><h4>Contact</h4><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h3>Quick Links</h3><a href="../products">Products</a><a href="../applications">Applications</a><a href="../projects">Projects</a><a href="../factory">Factory</a></div>
+      <div class="footer-col"><h3>Resources</h3><a href="../resources">Resources</a><a href="../certificates">Certificates</a><a href="../news">News</a><a href="../faq">FAQ</a></div>
+      <div class="footer-col"><h3>Contact</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985</p></div>
     </div>
     <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd · All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
   </div>

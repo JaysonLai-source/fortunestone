@@ -365,7 +365,7 @@ async function renderProducts() {
           <span class="no-img">📷<br>${imgName}</span>
         </div>
         <div class="card-body">
-          <h4>${esc(p.name)}</h4>
+          <h3>${esc(p.name)}</h3>
           <div class="meta">${catNames[p.category]||p.category} · ${p.id}${minPriceStr(p)}</div>
           <div class="desc">${esc(p.description)}</div>
         </div>
@@ -694,7 +694,7 @@ async function renderCerts() {
           <span class="no-img">📜<br>${c.image.split('/').pop()}</span>
         </div>
         <div class="card-body">
-          <h4>${esc(c.name)}</h4>
+          <h3>${esc(c.name)}</h3>
           <div class="desc">${esc(c.desc)}</div>
         </div>
       </div>
@@ -821,7 +821,7 @@ async function renderNews() {
           <span class="no-img">📷<br>${imgName}</span>
         </div>
         <div class="card-body" style="flex:1">
-          <h4>${esc(n.title)}</h4>
+          <h3>${esc(n.title)}</h3>
           <div class="meta">📅 ${n.date} · 🏷️ ${esc(n.tag)} · 📄 ${n.docx}</div>
           <div class="desc">${esc(n.summary)}</div>
         </div>
