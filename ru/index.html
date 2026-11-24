@@ -44,7 +44,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "Manufacturer"
+      ],
       "@id": "https://www.fortuneflexiblestone.com/#organization",
       "name": "Guangdong Fortune Stone New Materials Co., Ltd",
       "alternateName": "Fortune Stone",
@@ -204,7 +207,57 @@
           "opens": "08:00",
           "closes": "18:00"
         }
-      ]
+      ],
+      "slogan": "Lightweight flexible stone (MCM) for global architecture",
+      "knowsAbout": [
+        "flexible stone",
+        "MCM flexible stone",
+        "modified clay material",
+        "facade cladding",
+        "facade renovation",
+        "flexible stone installation",
+        "fire-rated wall panels",
+        "flexible stone veneer",
+        "soft porcelain"
+      ],
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Huizhou, Guangdong, China"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Flexible Stone Products",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Flexible Stone Wall Panels"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "MCM Flexible Stone"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Travertine Flexible Stone"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Flexible Stone Facade Systems"
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "WebSite",

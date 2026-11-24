@@ -123,9 +123,12 @@ def _article_schema(article, url):
         "headline": article["title"],
         "description": article.get("summary", ""),
         "datePublished": article.get("date", ""),
+        "dateModified": article.get("date", ""),
         "mainEntityOfPage": url,
-        "author": {"@type": "Organization", "name": "Guangdong Fortune Stone New Materials Co., Ltd"},
-        "publisher": {"@type": "Organization", "name": "Guangdong Fortune Stone New Materials Co., Ltd", "url": BASE + "/"},
+        "author": {"@id": BASE + "/#organization"},
+        "publisher": {"@id": BASE + "/#organization"},
+        "isAccessibleForFree": True,
+        "about": {"@type": "Product", "name": "Flexible stone (MCM) wall panels"},
     }, ensure_ascii=False)
 
 

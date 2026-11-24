@@ -241,8 +241,19 @@ def gen_index(lang):
     langs7 = ["en", "zh", "ru", "ko", "fr", "es", "ar"]
     schema = json.dumps({
         "@context": "https://schema.org", "@graph": [
-            {"@type": "Organization", "@id": BASE + "/#organization", "name": org,
+            {"@type": ["Organization", "Manufacturer"], "@id": BASE + "/#organization", "name": org,
              "alternateName": "Fortune Stone", "url": BASE,
+             "slogan": "Lightweight flexible stone (MCM) for global architecture",
+             "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",
+                            "facade renovation", "flexible stone installation", "fire-rated wall panels",
+                            "flexible stone veneer", "soft porcelain"],
+             "foundingLocation": {"@type": "Place", "name": "Huizhou, Guangdong, China"},
+             "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Flexible Stone Products", "itemListElement": [
+                 {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Flexible Stone Wall Panels"}},
+                 {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "MCM Flexible Stone"}},
+                 {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Travertine Flexible Stone"}},
+                 {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Flexible Stone Facade Systems"}},
+             ]},
              "logo": {"@type": "ImageObject", "url": BASE + "/images/logo-icon.png", "width": 403, "height": 561},
              "email": "jaysonlai@fortuneflexiblestone.com", "telephone": "+8613927320985",
              "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",

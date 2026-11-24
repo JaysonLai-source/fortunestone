@@ -69,15 +69,8 @@ def _article_schema(item, url):
         "datePublished": date,
         "articleSection": item.get("tag", "News"),
         "mainEntityOfPage": url,
-        "author": {
-            "@type": "Organization",
-            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
-            "url": BASE + "/",
-        },
+        "author": {"@id": BASE + "/#organization"},
+        "publisher": {"@id": BASE + "/#organization"},
         "copyrightHolder": {
             "@type": "Organization",
             "name": "Guangdong Fortune Stone New Materials Co., Ltd",

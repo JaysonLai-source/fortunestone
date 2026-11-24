@@ -22,6 +22,17 @@ EXTRA = {
     "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
     "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985"],
     "foundingDate": "2019",
+    "slogan": "Lightweight flexible stone (MCM) for global architecture",
+    "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",
+                   "facade renovation", "flexible stone installation", "fire-rated wall panels",
+                   "flexible stone veneer", "soft porcelain"],
+    "foundingLocation": {"@type": "Place", "name": "Huizhou, Guangdong, China"},
+    "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Flexible Stone Products", "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Flexible Stone Wall Panels"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "MCM Flexible Stone"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Travertine Flexible Stone"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Flexible Stone Facade Systems"}},
+    ]},
     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}],
     "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 200},
     "floorSize": {"@type": "QuantitativeValue", "value": 20000, "unitCode": "MTK"},
@@ -65,6 +76,9 @@ def enrich(text):
     if org is None:
         return text, "no-org-node"
     changed = False
+    if org.get("@type") == "Organization":
+        org["@type"] = ["Organization", "Manufacturer"]
+        changed = True
     for k, v in EXTRA.items():
         if k not in org:
             org[k] = v
