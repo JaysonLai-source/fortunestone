@@ -27,9 +27,10 @@ EN_NAV = [("Home", ""), ("Products", "products"), ("Certificates", "certificates
           ("Resources", "resources"), ("Contact", "contact")]
 
 
-def _sub_head(title, desc, canon, schema):
+def _sub_head(title, desc, canon, schema, full_title=None):
     """Full <head> for pages one level under /resources/ (rel = "../")."""
     url = BASE + "/" + canon
+    page_title = full_title if full_title else f"{esc(title)} | Fortune Stone"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -51,7 +52,7 @@ def _sub_head(title, desc, canon, schema):
 </script>
 <meta name="google-site-verification" content="8xoUMX1DT2p_Zn8LnDzeKmT-OPLNSdjDuNAaibFqzPE" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>{esc(title)} | Fortune Stone</title>
+<title>{page_title}</title>
 <link rel="icon" type="image/x-icon" href="../images/logo-icon.png">
 <link rel="shortcut icon" type="image/x-icon" href="../images/logo-icon.png">
 <meta name="description" content="{esc(desc)}">
@@ -60,7 +61,7 @@ def _sub_head(title, desc, canon, schema):
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="stylesheet" href="../css/style.css?v=15">
-<meta property="og:title" content="{esc(title)} | Fortune Stone">
+<meta property="og:title" content="{page_title}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/images/logo-icon.png">
 <meta property="og:url" content="{url}">
@@ -68,7 +69,7 @@ def _sub_head(title, desc, canon, schema):
 <meta property="og:site_name" content="Fortune Stone">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)} | Fortune Stone">
+<meta name="twitter:title" content="{page_title}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/images/logo-icon.png">
 <script type="application/ld+json">{schema}</script>
@@ -207,10 +208,10 @@ def build_category(cat, articles):
             f'<p style="color:#718096;font-size:13px;margin:6px 0">{a.get("date","")}</p>'
             f'<p>{esc(a.get("summary",""))}</p></div></div>')
     cards_html = "\n".join(cards) or "<p>Content coming soon.</p>"
-    head = _sub_head(cat["name"]["en"], cat.get("desc", {}).get("en", ""), canon, "{}")
+    head = _sub_head(cat["name"]["en"], cat.get("desc", {}).get("en", ""), canon, "{}", cat.get("seo_title_en"))
     body = f"""
 <section class="page-header"><div class="container">
-  <h1>{esc(cat['name']['en'])}</h1>
+  <h1>{esc(cat.get("h1_en") or cat['name']['en'])}</h1>
   <p style="max-width:760px;color:#4A5568">{esc(cat.get('desc', {}).get('en', ''))}</p>
   {_breadcrumb(cat)}
 </div></section>
