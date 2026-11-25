@@ -20,7 +20,7 @@ LANGS = ["en", "zh", "ru", "ko", "fr", "es", "ar"]
 
 EXTRA = {
     "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
-    "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985"],
+    "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn"],
     "foundingDate": "2019",
     "slogan": "Lightweight flexible stone (MCM) for global architecture",
     "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",
@@ -72,7 +72,9 @@ def enrich(text):
     if not m:
         return text, "no-org-script"
     data = json.loads(m.group(1))
-    org = next((n for n in data.get("@graph", []) if n.get("@type") == "Organization"), None)
+    org = next((n for n in data.get("@graph", [])
+                if n.get("@type") == "Organization"
+                or (isinstance(n.get("@type"), list) and "Organization" in n.get("@type"))), None)
     if org is None:
         return text, "no-org-node"
     changed = False
@@ -83,6 +85,11 @@ def enrich(text):
         if k not in org:
             org[k] = v
             changed = True
+    # ensure sameAs includes the .cn sub-site (bidirectional entity link)
+    sa = org.get("sameAs")
+    if isinstance(sa, list) and "https://www.fortuneflexiblestone.cn" not in sa:
+        sa.append("https://www.fortuneflexiblestone.cn")
+        changed = True
     org["knowsLanguage"] = LANGS
     if "contactPoint" in org:
         for cp in org["contactPoint"]:

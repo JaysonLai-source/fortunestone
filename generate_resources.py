@@ -124,7 +124,7 @@ def _en_footer():
       <div class="footer-col"><h3>Resources</h3><a href="../resources">Resources</a><a href="../certificates">Certificates</a><a href="../news">News</a><a href="../faq">FAQ</a></div>
       <div class="footer-col"><h3>Contact</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985</p></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd · All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span></div>
+    <div class="footer-bottom"><span>© 2026 Guangdong Fortune Stone New Materials Co., Ltd · All rights reserved.</span><span>ISO 9001 · CE · SGS Certified</span><span><a href="https://www.fortuneflexiblestone.cn" style="color:inherit;text-decoration:underline">CN Site</a></span></div>
   </div>
 </footer>
 </body>

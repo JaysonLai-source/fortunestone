@@ -496,7 +496,7 @@ def footer_html(lang):
       <div class="footer-col"><h3>{cfg['footer_res']}</h3><a href="resources">{cfg['nav'][7][0]}</a><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][8][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
       <div class="footer-col"><h3>{cfg['footer_contact']}</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}</p></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span></div>
+    <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span><span><a href="https://www.fortuneflexiblestone.cn" style="color:inherit;text-decoration:underline">CN Site</a></span></div>
   </div>
 </footer>
 
@@ -721,6 +721,7 @@ def about_page(lang):
              "about": {"@id": BASE + "/#organization"}},
             {"@type": ["Organization", "Manufacturer"], "@id": BASE + "/#organization", "name": org_name,
              "url": BASE, "foundingDate": "2019",
+             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn"],
              "slogan": "Lightweight flexible stone (MCM) for global architecture",
              "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",
                             "facade renovation", "flexible stone installation", "fire-rated wall panels",
