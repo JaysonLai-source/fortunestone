@@ -27,7 +27,7 @@ LANGS = {
         "nav": [("Home", ""), ("Products", "products"), ("Certificates", "certificates"),
                 ("Applications", "applications"), ("Projects", "projects"), ("Factory", "factory"),
                 ("News", "news"), ("Resources", "resources"), ("FAQ", "faq"), ("Contact", "contact")],
-        "dropdowns": {"projects": [("Our Projects", "projects"), ("Applications", "applications")], "factory": [("About", "about"), ("Our Factory", "factory")]},
+        "dropdowns": {"projects": [("Our Projects", "projects"), ("Applications", "applications")], "factory": [("About", "about"), ("Our Factory", "factory")], "resources": [("Resources", "resources"), ("News", "news"), ("FAQ", "faq")]},
         "quote": "Get Free Quote",
         "footer_about": "Professional flexible stone manufacturer & architectural surface solution provider.",
         "footer_quick": "Quick Links", "footer_res": "Resources", "footer_contact": "Contact",
@@ -42,7 +42,7 @@ LANGS = {
         "nav": [("首页", ""), ("产品", "products"), ("证书", "certificates"),
                 ("应用场景", "applications"), ("项目案例", "projects"), ("工厂", "factory"),
                 ("新闻", "news"), ("知库", "resources"), ("常见问题", "faq"), ("联系我们", "contact")],
-        "dropdowns": {"projects": [("我们的项目", "projects"), ("应用场景", "applications")], "factory": [("关于我们", "about"), ("我们的工厂", "factory")]},
+        "dropdowns": {"projects": [("我们的项目", "projects"), ("应用场景", "applications")], "factory": [("关于我们", "about"), ("我们的工厂", "factory")], "resources": [("知库", "resources"), ("新闻", "news"), ("常见问题", "faq")]},
         "quote": "免费获取报价",
         "footer_about": "专业软瓷制造商和建筑饰面解决方案供应商。",
         "footer_quick": "快捷链接", "footer_res": "资源", "footer_contact": "联系方式",
@@ -57,7 +57,7 @@ LANGS = {
         "nav": [("Главная", ""), ("Продукция", "products"), ("Сертификаты", "certificates"),
                 ("Применение", "applications"), ("Проекты", "projects"), ("Производство", "factory"),
                 ("Новости", "news"), ("База знаний", "resources"), ("Вопросы", "faq"), ("Контакты", "contact")],
-        "dropdowns": {"projects": [("Наши проекты", "projects"), ("Применение", "applications")], "factory": [("О нас", "about"), ("Наше производство", "factory")]},
+        "dropdowns": {"projects": [("Наши проекты", "projects"), ("Применение", "applications")], "factory": [("О нас", "about"), ("Наше производство", "factory")], "resources": [("База знаний", "resources"), ("Новости", "news"), ("Вопросы", "faq")]},
         "quote": "Получить расчёт",
         "footer_about": "Производитель гибкого камня и поставщик архитектурных решений.",
         "footer_quick": "Быстрые ссылки", "footer_res": "Материалы", "footer_contact": "Контакты",
@@ -72,7 +72,7 @@ LANGS = {
         "nav": [("홈", ""), ("제품", "products"), ("인증서", "certificates"),
                 ("적용 사례", "applications"), ("프로젝트", "projects"), ("공장", "factory"),
                 ("뉴스", "news"), ("자료실", "resources"), ("자주 묻는 질문", "faq"), ("문의하기", "contact")],
-        "dropdowns": {"projects": [("우리의 프로젝트", "projects"), ("응용 분야", "applications")], "factory": [("회사 소개", "about"), ("우리 공장", "factory")]},
+        "dropdowns": {"projects": [("우리의 프로젝트", "projects"), ("응용 분야", "applications")], "factory": [("회사 소개", "about"), ("우리 공장", "factory")], "resources": [("자료실", "resources"), ("뉴스", "news"), ("자주 묻는 질문", "faq")]},
         "quote": "무료 견적 받기",
         "footer_about": "플렉시블 스톤 제조사이자 건축 마감재 솔루션 공급 기업입니다.",
         "footer_quick": "바로가기", "footer_res": "자료실", "footer_contact": "연락처",
@@ -87,7 +87,7 @@ LANGS = {
         "nav": [("Accueil", ""), ("Produits", "products"), ("Certificats", "certificates"),
                 ("Applications", "applications"), ("Projets", "projects"), ("Usine", "factory"),
                 ("Actualités", "news"), ("Ressources", "resources"), ("FAQ", "faq"), ("Contact", "contact")],
-        "dropdowns": {"projects": [("Nos projets", "projects"), ("Applications", "applications")], "factory": [("À propos", "about"), ("Notre usine", "factory")]},
+        "dropdowns": {"projects": [("Nos projets", "projects"), ("Applications", "applications")], "factory": [("À propos", "about"), ("Notre usine", "factory")], "resources": [("Ressources", "resources"), ("Actualités", "news"), ("FAQ", "faq")]},
         "quote": "Obtenir un devis",
         "footer_about": "Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.",
         "footer_quick": "Liens rapides", "footer_res": "Ressources", "footer_contact": "Contact",
@@ -102,7 +102,7 @@ LANGS = {
         "nav": [("Inicio", ""), ("Productos", "products"), ("Certificados", "certificates"),
                 ("Aplicaciones", "applications"), ("Proyectos", "projects"), ("Fábrica", "factory"),
                 ("Noticias", "news"), ("Recursos", "resources"), ("FAQ", "faq"), ("Contacto", "contact")],
-        "dropdowns": {"projects": [("Nuestros proyectos", "projects"), ("Aplicaciones", "applications")], "factory": [("Sobre nosotros", "about"), ("Nuestra fábrica", "factory")]},
+        "dropdowns": {"projects": [("Nuestros proyectos", "projects"), ("Aplicaciones", "applications")], "factory": [("Sobre nosotros", "about"), ("Nuestra fábrica", "factory")], "resources": [("Recursos", "resources"), ("Noticias", "news"), ("FAQ", "faq")]},
         "quote": "Solicitar cotización",
         "footer_about": "Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.",
         "footer_quick": "Enlaces rápidos", "footer_res": "Recursos", "footer_contact": "Contacto",
@@ -117,7 +117,7 @@ LANGS = {
         "nav": [("الرئيسية", ""), ("المنتجات", "products"), ("الشهادات", "certificates"),
                 ("التطبيقات", "applications"), ("المشاريع", "projects"), ("المصنع", "factory"),
                 ("الأخبار", "news"), ("الموارد", "resources"), ("الأسئلة الشائعة", "faq"), ("اتصل بنا", "contact")],
-        "dropdowns": {"projects": [("مشاريعنا", "projects"), ("التطبيقات", "applications")], "factory": [("من نحن", "about"), ("مصنعنا", "factory")]},
+        "dropdowns": {"projects": [("مشاريعنا", "projects"), ("التطبيقات", "applications")], "factory": [("من نحن", "about"), ("مصنعنا", "factory")], "resources": [("الموارد", "resources"), ("الأخبار", "news"), ("الأسئلة الشائعة", "faq")]},
         "quote": "اطلب عرض سعر",
         "footer_about": "مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.",
         "footer_quick": "روابط سريعة", "footer_res": "الموارد", "footer_contact": "اتصل بنا",
@@ -455,7 +455,7 @@ def header_html(lang, active=""):
     cfg = LANGS[lang]
     rel = cfg["rel"]
     drops = cfg.get("dropdowns", {})
-    skip = {"applications"}  # moved into Projects dropdown
+    skip = {"applications", "news", "faq"}  # moved into Projects dropdown
     items = []
     for label, path in cfg["nav"]:
         if path in skip:

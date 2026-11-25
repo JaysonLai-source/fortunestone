@@ -221,11 +221,9 @@ def page_html(item, content_html, series_html=""):
         <li><a href="../index.html">Home</a></li>
         <li><a href="../products.html">Products</a></li>
         <li><a href="../certificates.html">Certificates</a></li>
-        <li class="has-dropdown"><a href="../projects.html">Projects</a><ul class="dropdown"><li><a href="../projects.html">Our Projects</a></li></ul></li>
+        <li class="has-dropdown"><a href="../projects.html">Projects</a><ul class="dropdown"><li><a href="../projects.html">Our Projects</a></li><li><a href="../applications.html">Applications</a></li></ul></li>
         <li class="has-dropdown"><a href="../factory.html">Factory</a><ul class="dropdown"><li><a href="../about.html">About</a></li><li><a href="../factory.html">Our Factory</a></li></ul></li>
-        <li><a href="../news.html" class="active">News</a></li>
-        <li><a href="../resources.html">Resources</a></li>
-        <li><a href="../faq.html">FAQ</a></li>
+        <li class="has-dropdown"><a href="../resources.html">Resources</a><ul class="dropdown"><li><a href="../resources.html">Resources</a></li><li><a href="../news.html">News</a></li><li><a href="../faq.html">FAQ</a></li></ul></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
       <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>

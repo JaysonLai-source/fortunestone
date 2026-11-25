@@ -24,7 +24,7 @@ LANGS7 = ("en", "zh", "ru", "ko", "fr", "es", "ar")
 
 EN_NAV = [("Home", ""), ("Products", "products"), ("Certificates", "certificates"),
           ("Applications", "applications"), ("Projects", "projects"), ("Factory", "factory"),
-          ("News", "news"), ("Resources", "resources"), ("FAQ", "faq"), ("Contact", "contact")]
+          ("Resources", "resources"), ("Contact", "contact")]
 
 
 def _sub_head(title, desc, canon, schema):
@@ -92,6 +92,11 @@ def _en_header(active="resources"):
             items.append(f'        <li class="has-dropdown"><a href="{href}"{cls}>{label}</a>'
                          f'<ul class="dropdown"><li><a href="../about">About</a></li>'
                          f'<li><a href="../factory">Our Factory</a></li></ul></li>')
+        elif path == "resources":
+            items.append(f'        <li class="has-dropdown"><a href="{href}"{cls}>{label}</a>'
+                         f'<ul class="dropdown"><li><a href="../resources">Resources</a></li>'
+                         f'<li><a href="../news">News</a></li>'
+                         f'<li><a href="../faq">FAQ</a></li></ul></li>')
         else:
             items.append(f'        <li><a href="{href}"{cls}>{label}</a></li>')
     return f"""<header class="site-header">

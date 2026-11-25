@@ -788,15 +788,14 @@ def page_html_fr(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="../products.html" class="active">Produits</a></li>
-        <li><a href="../certificates.html">Certificats</a></li>
-        <li class="has-dropdown"><a href="../projects.html">Projets</a><ul class="dropdown"><li><a href="../projects.html">Nos projets</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">Usine</a><ul class="dropdown"><li><a href="../about.html">À propos</a></li><li><a href="../factory.html">Notre usine</a></li></ul></li>
-        <li><a href="../news.html">Actualités</a></li>
-        <li><a href="../faq.html">FAQ</a></li>
-        <li><a href="../contact.html">Contact</a></li>
-      </ul>
+<li><a href="../">Accueil</a></li>
+<li><a href="../products" class="active">Produits</a></li>
+<li><a href="../certificates">Certificats</a></li>
+<li class="has-dropdown"><a href="../projects">Projets</a><ul class="dropdown"><li><a href="../projects">Nos projets</a></li><li><a href="../applications">Applications</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">Usine</a><ul class="dropdown"><li><a href="../about">À propos</a></li><li><a href="../factory">Notre usine</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">Ressources</a><ul class="dropdown"><li><a href="../resources">Ressources</a></li><li><a href="../news">Actualités</a></li><li><a href="../faq">FAQ</a></li></ul></li>
+<li><a href="../contact">Contact</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -930,15 +929,14 @@ def page_html_es(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="../products.html" class="active">Productos</a></li>
-        <li><a href="../certificates.html">Certificados</a></li>
-        <li class="has-dropdown"><a href="../projects.html">Proyectos</a><ul class="dropdown"><li><a href="../projects.html">Nuestros proyectos</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">Fábrica</a><ul class="dropdown"><li><a href="../about.html">Sobre nosotros</a></li><li><a href="../factory.html">Nuestra fábrica</a></li></ul></li>
-        <li><a href="../news.html">Noticias</a></li>
-        <li><a href="../faq.html">FAQ</a></li>
-        <li><a href="../contact.html">Contacto</a></li>
-      </ul>
+<li><a href="../">Inicio</a></li>
+<li><a href="../products" class="active">Productos</a></li>
+<li><a href="../certificates">Certificados</a></li>
+<li class="has-dropdown"><a href="../projects">Proyectos</a><ul class="dropdown"><li><a href="../projects">Nuestros proyectos</a></li><li><a href="../applications">Aplicaciones</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">Fábrica</a><ul class="dropdown"><li><a href="../about">Sobre nosotros</a></li><li><a href="../factory">Nuestra fábrica</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">Recursos</a><ul class="dropdown"><li><a href="../resources">Recursos</a></li><li><a href="../news">Noticias</a></li><li><a href="../faq">FAQ</a></li></ul></li>
+<li><a href="../contact">Contacto</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -1072,15 +1070,14 @@ def page_html_ar(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">الرئيسية</a></li>
-        <li><a href="../products.html" class="active">المنتجات</a></li>
-        <li><a href="../certificates.html">الشهادات</a></li>
-        <li class="has-dropdown"><a href="../projects.html">المشاريع</a><ul class="dropdown"><li><a href="../projects.html">مشاريعنا</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">المصنع</a><ul class="dropdown"><li><a href="../about.html">من نحن</a></li><li><a href="../factory.html">مصنعنا</a></li></ul></li>
-        <li><a href="../news.html">الأخبار</a></li>
-        <li><a href="../faq.html">الأسئلة الشائعة</a></li>
-        <li><a href="../contact.html">اتصل بنا</a></li>
-      </ul>
+<li><a href="../">الرئيسية</a></li>
+<li><a href="../products" class="active">المنتجات</a></li>
+<li><a href="../certificates">الشهادات</a></li>
+<li class="has-dropdown"><a href="../projects">المشاريع</a><ul class="dropdown"><li><a href="../projects">مشاريعنا</a></li><li><a href="../applications">التطبيقات</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">المصنع</a><ul class="dropdown"><li><a href="../about">من نحن</a></li><li><a href="../factory">مصنعنا</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">الموارد</a><ul class="dropdown"><li><a href="../resources">الموارد</a></li><li><a href="../news">الأخبار</a></li><li><a href="../faq">الأسئلة الشائعة</a></li></ul></li>
+<li><a href="../contact">اتصل بنا</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="القائمة"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -1255,15 +1252,14 @@ def page_html(p, products):
     <a href="../index.html" class="logo"><img src="../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../products.html" class="active">Products</a></li>
-        <li><a href="../certificates.html">Certificates</a></li>
-        <li class="has-dropdown"><a href="../projects.html">Projects</a><ul class="dropdown"><li><a href="../projects.html">Our Projects</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">Factory</a><ul class="dropdown"><li><a href="../about.html">About</a></li><li><a href="../factory.html">Our Factory</a></li></ul></li>
-        <li><a href="../news.html">News</a></li>
-        <li><a href="../faq.html">FAQ</a></li>
-        <li><a href="../contact.html">Contact</a></li>
-      </ul>
+<li><a href="../">Home</a></li>
+<li><a href="../products" class="active">Products</a></li>
+<li><a href="../certificates">Certificates</a></li>
+<li class="has-dropdown"><a href="../projects">Projects</a><ul class="dropdown"><li><a href="../projects">Our Projects</a></li><li><a href="../applications">Applications</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">Factory</a><ul class="dropdown"><li><a href="../about">About</a></li><li><a href="../factory">Our Factory</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">Resources</a><ul class="dropdown"><li><a href="../resources">Resources</a></li><li><a href="../news">News</a></li><li><a href="../faq">FAQ</a></li></ul></li>
+<li><a href="../contact">Contact</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -1421,16 +1417,14 @@ def page_html_zh(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">首页</a></li>
-        <li><a href="../products.html" class="active">产品</a></li>
-        <li><a href="../certificates.html">证书</a></li>
-        <li class="has-dropdown"><a href="../projects.html">项目案例</a><ul class="dropdown"><li><a href="../projects.html">我们的项目</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">工厂</a><ul class="dropdown"><li><a href="../about.html">关于我们</a></li><li><a href="../factory.html">我们的工厂</a></li></ul></li>
-        <li><a href="../news.html">新闻</a></li>
-        <li><a href="../faq.html">常见问题</a></li>
-        <li><a href="../contact.html">联系我们</a></li>
-
-      </ul>
+<li><a href="../">首页</a></li>
+<li><a href="../products" class="active">产品</a></li>
+<li><a href="../certificates">证书</a></li>
+<li class="has-dropdown"><a href="../projects">项目案例</a><ul class="dropdown"><li><a href="../projects">我们的项目</a></li><li><a href="../applications">应用场景</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">工厂</a><ul class="dropdown"><li><a href="../about">关于我们</a></li><li><a href="../factory">我们的工厂</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">知库</a><ul class="dropdown"><li><a href="../resources">知库</a></li><li><a href="../news">新闻</a></li><li><a href="../faq">常见问题</a></li></ul></li>
+<li><a href="../contact">联系我们</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="菜单"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -1589,16 +1583,14 @@ def page_html_ko(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">홈</a></li>
-        <li><a href="../products.html" class="active">제품</a></li>
-        <li><a href="../certificates.html">인증서</a></li>
-        <li class="has-dropdown"><a href="../projects.html">프로젝트</a><ul class="dropdown"><li><a href="../projects.html">우리의 프로젝트</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">공장</a><ul class="dropdown"><li><a href="../about.html">회사 소개</a></li><li><a href="../factory.html">우리 공장</a></li></ul></li>
-        <li><a href="../news.html">뉴스</a></li>
-        <li><a href="../faq.html">자주 묻는 질문</a></li>
-        <li><a href="../contact.html">문의하기</a></li>
-
-      </ul>
+<li><a href="../">홈</a></li>
+<li><a href="../products" class="active">제품</a></li>
+<li><a href="../certificates">인증서</a></li>
+<li class="has-dropdown"><a href="../projects">프로젝트</a><ul class="dropdown"><li><a href="../projects">우리의 프로젝트</a></li><li><a href="../applications">응용 분야</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">공장</a><ul class="dropdown"><li><a href="../about">회사 소개</a></li><li><a href="../factory">우리 공장</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">자료실</a><ul class="dropdown"><li><a href="../resources">자료실</a></li><li><a href="../news">뉴스</a></li><li><a href="../faq">자주 묻는 질문</a></li></ul></li>
+<li><a href="../contact">연락처</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="메뉴"><span></span><span></span><span></span></button>
     </nav>
   </div>
@@ -1758,16 +1750,14 @@ def page_html_ru(p, products):
     <a href="../index.html" class="logo"><img src="../../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="../index.html">Главная</a></li>
-        <li><a href="../products.html" class="active">Продукция</a></li>
-        <li><a href="../certificates.html">Сертификаты</a></li>
-        <li class="has-dropdown"><a href="../projects.html">Проекты</a><ul class="dropdown"><li><a href="../projects.html">Наши проекты</a></li></ul></li>
-        <li class="has-dropdown"><a href="../factory.html">Фабрика</a><ul class="dropdown"><li><a href="../about.html">О нас</a></li><li><a href="../factory.html">Наше производство</a></li></ul></li>
-        <li><a href="../news.html">Новости</a></li>
-        <li><a href="../faq.html">Вопросы</a></li>
-        <li><a href="../contact.html">Контакты</a></li>
-
-      </ul>
+<li><a href="../">Главная</a></li>
+<li><a href="../products" class="active">Продукция</a></li>
+<li><a href="../certificates">Сертификаты</a></li>
+<li class="has-dropdown"><a href="../projects">Проекты</a><ul class="dropdown"><li><a href="../projects">Наши проекты</a></li><li><a href="../applications">Применение</a></li></ul></li>
+<li class="has-dropdown"><a href="../factory">Производство</a><ul class="dropdown"><li><a href="../about">О нас</a></li><li><a href="../factory">Наше производство</a></li></ul></li>
+<li class="has-dropdown"><a href="../resources">База знаний</a><ul class="dropdown"><li><a href="../resources">База знаний</a></li><li><a href="../news">Новости</a></li><li><a href="../faq">Вопросы</a></li></ul></li>
+<li><a href="../contact">Контакты</a></li>
+</ul>
       <button class="mobile-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
     </nav>
   </div>
