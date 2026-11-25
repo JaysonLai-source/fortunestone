@@ -80,9 +80,20 @@ def _sub_head(title, desc, canon, schema):
 def _en_header(active="resources"):
     items = []
     for label, path in EN_NAV:
+        if path == "applications":
+            continue
         cls = ' class="active"' if path == active else ""
         href = f"../{path}" if path else "../"
-        items.append(f'        <li><a href="{href}"{cls}>{label}</a></li>')
+        if path == "projects":
+            items.append(f'        <li class="has-dropdown"><a href="{href}"{cls}>{label}</a>'
+                         f'<ul class="dropdown"><li><a href="../projects">Our Projects</a></li>'
+                         f'<li><a href="../applications">Applications</a></li></ul></li>')
+        elif path == "factory":
+            items.append(f'        <li class="has-dropdown"><a href="{href}"{cls}>{label}</a>'
+                         f'<ul class="dropdown"><li><a href="../about">About</a></li>'
+                         f'<li><a href="../factory">Our Factory</a></li></ul></li>')
+        else:
+            items.append(f'        <li><a href="{href}"{cls}>{label}</a></li>')
     return f"""<header class="site-header">
   <div class="container">
     <a href="../" class="logo"><img src="../images/logo-icon.png" alt="Fortune Stone" class="logo-icon">Fortune<span>Stone</span></a>

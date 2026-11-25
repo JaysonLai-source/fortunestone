@@ -791,9 +791,8 @@ def page_html_fr(p, products):
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="../products.html" class="active">Produits</a></li>
         <li><a href="../certificates.html">Certificats</a></li>
-        <li><a href="../applications.html">Applications</a></li>
-        <li><a href="../projects.html">Projets</a></li>
-        <li><a href="../factory.html">Usine</a></li>
+        <li class="has-dropdown"><a href="../projects.html">Projets</a><ul class="dropdown"><li><a href="../projects.html">Nos projets</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">Usine</a><ul class="dropdown"><li><a href="../about.html">À propos</a></li><li><a href="../factory.html">Notre usine</a></li></ul></li>
         <li><a href="../news.html">Actualités</a></li>
         <li><a href="../faq.html">FAQ</a></li>
         <li><a href="../contact.html">Contact</a></li>
@@ -934,9 +933,8 @@ def page_html_es(p, products):
         <li><a href="../index.html">Inicio</a></li>
         <li><a href="../products.html" class="active">Productos</a></li>
         <li><a href="../certificates.html">Certificados</a></li>
-        <li><a href="../applications.html">Aplicaciones</a></li>
-        <li><a href="../projects.html">Proyectos</a></li>
-        <li><a href="../factory.html">Fábrica</a></li>
+        <li class="has-dropdown"><a href="../projects.html">Proyectos</a><ul class="dropdown"><li><a href="../projects.html">Nuestros proyectos</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">Fábrica</a><ul class="dropdown"><li><a href="../about.html">Sobre nosotros</a></li><li><a href="../factory.html">Nuestra fábrica</a></li></ul></li>
         <li><a href="../news.html">Noticias</a></li>
         <li><a href="../faq.html">FAQ</a></li>
         <li><a href="../contact.html">Contacto</a></li>
@@ -1077,9 +1075,8 @@ def page_html_ar(p, products):
         <li><a href="../index.html">الرئيسية</a></li>
         <li><a href="../products.html" class="active">المنتجات</a></li>
         <li><a href="../certificates.html">الشهادات</a></li>
-        <li><a href="../applications.html">التطبيقات</a></li>
-        <li><a href="../projects.html">المشاريع</a></li>
-        <li><a href="../factory.html">المصنع</a></li>
+        <li class="has-dropdown"><a href="../projects.html">المشاريع</a><ul class="dropdown"><li><a href="../projects.html">مشاريعنا</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">المصنع</a><ul class="dropdown"><li><a href="../about.html">من نحن</a></li><li><a href="../factory.html">مصنعنا</a></li></ul></li>
         <li><a href="../news.html">الأخبار</a></li>
         <li><a href="../faq.html">الأسئلة الشائعة</a></li>
         <li><a href="../contact.html">اتصل بنا</a></li>
@@ -1261,9 +1258,8 @@ def page_html(p, products):
         <li><a href="../index.html">Home</a></li>
         <li><a href="../products.html" class="active">Products</a></li>
         <li><a href="../certificates.html">Certificates</a></li>
-        <li><a href="../applications.html">Applications</a></li>
-        <li><a href="../projects.html">Projects</a></li>
-        <li><a href="../factory.html">Factory</a></li>
+        <li class="has-dropdown"><a href="../projects.html">Projects</a><ul class="dropdown"><li><a href="../projects.html">Our Projects</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">Factory</a><ul class="dropdown"><li><a href="../about.html">About</a></li><li><a href="../factory.html">Our Factory</a></li></ul></li>
         <li><a href="../news.html">News</a></li>
         <li><a href="../faq.html">FAQ</a></li>
         <li><a href="../contact.html">Contact</a></li>
@@ -1428,9 +1424,8 @@ def page_html_zh(p, products):
         <li><a href="../index.html">首页</a></li>
         <li><a href="../products.html" class="active">产品</a></li>
         <li><a href="../certificates.html">证书</a></li>
-        <li><a href="../applications.html">应用场景</a></li>
-        <li><a href="../projects.html">项目案例</a></li>
-        <li><a href="../factory.html">工厂</a></li>
+        <li class="has-dropdown"><a href="../projects.html">项目案例</a><ul class="dropdown"><li><a href="../projects.html">我们的项目</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">工厂</a><ul class="dropdown"><li><a href="../about.html">关于我们</a></li><li><a href="../factory.html">我们的工厂</a></li></ul></li>
         <li><a href="../news.html">新闻</a></li>
         <li><a href="../faq.html">常见问题</a></li>
         <li><a href="../contact.html">联系我们</a></li>
@@ -1597,9 +1592,8 @@ def page_html_ko(p, products):
         <li><a href="../index.html">홈</a></li>
         <li><a href="../products.html" class="active">제품</a></li>
         <li><a href="../certificates.html">인증서</a></li>
-        <li><a href="../applications.html">적용 사례</a></li>
-        <li><a href="../projects.html">프로젝트</a></li>
-        <li><a href="../factory.html">공장</a></li>
+        <li class="has-dropdown"><a href="../projects.html">프로젝트</a><ul class="dropdown"><li><a href="../projects.html">우리의 프로젝트</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">공장</a><ul class="dropdown"><li><a href="../about.html">회사 소개</a></li><li><a href="../factory.html">우리 공장</a></li></ul></li>
         <li><a href="../news.html">뉴스</a></li>
         <li><a href="../faq.html">자주 묻는 질문</a></li>
         <li><a href="../contact.html">문의하기</a></li>
@@ -1767,9 +1761,8 @@ def page_html_ru(p, products):
         <li><a href="../index.html">Главная</a></li>
         <li><a href="../products.html" class="active">Продукция</a></li>
         <li><a href="../certificates.html">Сертификаты</a></li>
-        <li><a href="../applications.html">Применение</a></li>
-        <li><a href="../projects.html">Проекты</a></li>
-        <li><a href="../factory.html">Фабрика</a></li>
+        <li class="has-dropdown"><a href="../projects.html">Проекты</a><ul class="dropdown"><li><a href="../projects.html">Наши проекты</a></li></ul></li>
+        <li class="has-dropdown"><a href="../factory.html">Фабрика</a><ul class="dropdown"><li><a href="../about.html">О нас</a></li><li><a href="../factory.html">Наше производство</a></li></ul></li>
         <li><a href="../news.html">Новости</a></li>
         <li><a href="../faq.html">Вопросы</a></li>
         <li><a href="../contact.html">Контакты</a></li>
