@@ -19,7 +19,7 @@ BASE = GP.BASE
 T = {
     "fr": {
         "idx_title": "Pierre flexible | Fabricant de panneaux muraux en pierre légère – Fortune Stone",
-        "idx_desc": "Fabricant professionnel de pierre flexible MCM. Vente directe d'usine de placage en pierre flexible, qualité certifiée ISO/CE/SGS, livraison mondiale.",
+        "idx_desc": "Guangdong Fortune Stone New Material Co., Ltd — panneaux de pierre flexible (MCM) d&rsquo;usine : 3&ndash;5 mm, résistance au feu A2-s1,d0, certifiés ISO/CE/SGS, 50+ pays.",
         "hero_h1": "Fabricant de panneaux muraux en pierre flexible et légère pour l'architecture mondiale",
         "hero_p": "Pierre flexible MCM directe d'usine, aspect pierre naturelle, qualité certifiée et pose facile. Nous servons importateurs, distributeurs et entreprises en plus de 50 pays.",
         "explore": "Découvrir les produits", "quote": "Devis gratuit",
@@ -55,7 +55,7 @@ T = {
     },
     "es": {
         "idx_title": "Piedra flexible | Fabricante de paneles de pared de piedra ligera – Fortune Stone",
-        "idx_desc": "Fabricante profesional de piedra flexible MCM. Venta directa de fábrica, calidad certificada ISO/CE/SGS, envíos globales.",
+        "idx_desc": "Guangdong Fortune Stone New Material Co., Ltd — paneles de piedra flexible (MCM) de fábrica: 3&ndash;5 mm, resistencia al fuego A2-s1,d0, certificados ISO/CE/SGS, 50+ países.",
         "hero_h1": "Fabricante de paneles de pared de piedra flexible y ligera para la arquitectura global",
         "hero_p": "Piedra flexible MCM directa de fábrica con apariencia de piedra natural, calidad certificada e instalación sencilla. Atendemos importadores, distribuidores y contratistas en más de 50 países.",
         "explore": "Explorar productos", "quote": "Cotización gratis",
@@ -91,7 +91,7 @@ T = {
     },
     "ar": {
         "idx_title": "الحجر المرن | مصنّع ألواح الجدران الحجرية خفيفة الوزن – Fortune Stone",
-        "idx_desc": "مصنّع محترف للحجر المرن (MCM) في الصين. بيع مباشر من المصنع لألواح وتكسيات الحجر المرن، جودة معتمدة ISO/CE/SGS، أكثر من 90 خامة في 7 سلاسل، تصدير إلى أكثر من 50 دولة.",
+        "idx_desc": "Guangdong Fortune Stone New Material Co., Ltd — ألواح الحجر المرن (MCM) من المصنع مباشرة: 3&ndash;5 ملم، مقاومة حريق A2-s1,d0، معتمدة ISO/CE/SGS، 50+ دولة.",
         "hero_h1": "مصنّع ألواح الجدران من الحجر المرن خفيف الوزن للعمارة العالمية",
         "hero_p": "حجر مرن MCM مباشر من المصنع بمظهر الحجر الطبيعي وجودة معتمدة وتركيب سهل. نخدم المستوردين والموزعين والمقاولين في أكثر من 50 دولة.",
         "explore": "استكشف المنتجات", "quote": "عرض سعر مجاني",
