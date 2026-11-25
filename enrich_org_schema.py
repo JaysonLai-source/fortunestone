@@ -53,11 +53,11 @@ EXTRA = {
 
 CREDENTIALS = [
     {"@type": "EducationalOccupationalCredential", "name": "ISO 9001:2015 Quality Management System Certification",
-     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Materials Co., Ltd"}},
+     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Material Co., Ltd"}},
     {"@type": "EducationalOccupationalCredential", "name": "ISO 14001:2015 Environmental Management System Certification",
-     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Materials Co., Ltd"}},
+     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Material Co., Ltd"}},
     {"@type": "EducationalOccupationalCredential", "name": "ISO 45001:2018 Occupational Health and Safety Management System Certification",
-     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Materials Co., Ltd"}},
+     "credentialCategory": "certification", "about": {"@type": "Organization", "name": "Guangdong Fortune Stone New Material Co., Ltd"}},
     {"@type": "EducationalOccupationalCredential", "name": "CE Marking — European Conformity for Construction Products",
      "credentialCategory": "certification", "about": {"@type": "Product", "name": "Flexible stone wall panels"}},
     {"@type": "EducationalOccupationalCredential", "name": "China Green Product — Compound slab of extremely thin stone",

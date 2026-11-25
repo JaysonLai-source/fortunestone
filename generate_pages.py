@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent.resolve()
 BASE = "https://www.fortuneflexiblestone.com"
-ORG = "Guangdong Fortune Stone New Materials Co., Ltd"
+ORG = "Guangdong Fortune Stone New Material Co., Ltd"
 ORG_ZH = "广东鑫润石新材料有限公司"
 ADDRESS_EN = ("Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, "
               "Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China")
@@ -268,7 +268,7 @@ HEAD = {
     "en": {"cert_title": "Certificates | ISO 9001, CE, SGS Test Reports – Fortune Stone",
            "cert_h1": "Certificates & Test Reports",
            "cert_sub": "Quality certifications and independently verified SGS test results for our MCM flexible stone panels.",
-           "cert_note": "All certificates and SGS reports listed here are issued to Guangdong Fortune Stone New Materials Co., Ltd. Scanned copies of each certificate image can be opened below; full PDF reports are available on request.",
+           "cert_note": "All certificates and SGS reports listed here are issued to Guangdong Fortune Stone New Material Co., Ltd. Scanned copies of each certificate image can be opened below; full PDF reports are available on request.",
            "tbl_item": "Test item", "tbl_std": "Standard", "tbl_res": "Result",
            "tbl_title": "Key SGS test results",
            "cert_cta_h": "Need the full test report?",
@@ -300,7 +300,7 @@ HEAD = {
     "ru": {"cert_title": "Сертификаты и протоколы испытаний | ISO 9001 · CE · SGS",
            "cert_h1": "Сертификаты и протоколы испытаний",
            "cert_sub": "Сертификаты качества и независимые результаты испытаний SGS для панелей гибкого камня.",
-           "cert_note": "Все сертификаты и отчёты SGS выданы компании Guangdong Fortune Stone New Materials Co., Ltd. Скан-копии открываются ниже, полные PDF-отчёты — по запросу.",
+           "cert_note": "Все сертификаты и отчёты SGS выданы компании Guangdong Fortune Stone New Material Co., Ltd. Скан-копии открываются ниже, полные PDF-отчёты — по запросу.",
            "tbl_item": "Показатель", "tbl_std": "Стандарт", "tbl_res": "Результат",
            "tbl_title": "Ключевые результаты испытаний SGS",
            "cert_cta_h": "Нужен полный протокол испытаний?",
@@ -316,7 +316,7 @@ HEAD = {
     "ko": {"cert_title": "인증서 및 시험 성적서 | ISO 9001 · CE · SGS — 포춘 스톤",
            "cert_h1": "인증서 및 시험 성적서",
            "cert_sub": "플렉시블 스톤 벽재의 품질 인증과 SGS 제3자 시험 결과입니다.",
-           "cert_note": "아래 인증서와 SGS 성적서는 모두 Guangdong Fortune Stone New Materials Co., Ltd. 명의로 발급되었습니다. 인증서 원본 이미지는 아래에서 확인하실 수 있으며, 전체 PDF 성적서는 요청 시 제공해 드립니다.",
+           "cert_note": "아래 인증서와 SGS 성적서는 모두 Guangdong Fortune Stone New Material Co., Ltd. 명의로 발급되었습니다. 인증서 원본 이미지는 아래에서 확인하실 수 있으며, 전체 PDF 성적서는 요청 시 제공해 드립니다.",
            "tbl_item": "시험 항목", "tbl_std": "기준", "tbl_res": "결과",
            "tbl_title": "주요 SGS 시험 결과",
            "cert_cta_h": "전체 시험 성적서가 필요하신가요?",
@@ -332,7 +332,7 @@ HEAD = {
     "fr": {"cert_title": "Certificats | ISO 9001, CE, rapports SGS – Fortune Stone",
            "cert_h1": "Certificats et rapports d'essais",
            "cert_sub": "Certifications qualité et résultats d'essais SGS vérifiés de façon indépendante pour nos panneaux en pierre flexible MCM.",
-           "cert_note": "Tous les certificats et rapports SGS listés ici sont émis pour Guangdong Fortune Stone New Materials Co., Ltd. Les copies scannées s'ouvrent ci-dessous ; les rapports PDF complets sont disponibles sur demande.",
+           "cert_note": "Tous les certificats et rapports SGS listés ici sont émis pour Guangdong Fortune Stone New Material Co., Ltd. Les copies scannées s'ouvrent ci-dessous ; les rapports PDF complets sont disponibles sur demande.",
            "tbl_item": "Essai", "tbl_std": "Norme", "tbl_res": "Résultat",
            "tbl_title": "Principaux résultats d'essais SGS",
            "cert_cta_h": "Besoin du rapport complet ?",
@@ -348,7 +348,7 @@ HEAD = {
     "es": {"cert_title": "Certificados | ISO 9001, CE, informes SGS – Fortune Stone",
            "cert_h1": "Certificados e informes de ensayo",
            "cert_sub": "Certificaciones de calidad y resultados de ensayos SGS verificados de forma independiente para nuestros paneles de piedra flexible MCM.",
-           "cert_note": "Todos los certificados e informes SGS listados aquí han sido emitidos para Guangdong Fortune Stone New Materials Co., Ltd. Las copias escaneadas se abren abajo; los informes PDF completos están disponibles bajo pedido.",
+           "cert_note": "Todos los certificados e informes SGS listados aquí han sido emitidos para Guangdong Fortune Stone New Material Co., Ltd. Las copias escaneadas se abren abajo; los informes PDF completos están disponibles bajo pedido.",
            "tbl_item": "Ensayo", "tbl_std": "Norma", "tbl_res": "Resultado",
            "tbl_title": "Resultados clave de ensayos SGS",
            "cert_cta_h": "¿Necesitas el informe completo?",
@@ -364,7 +364,7 @@ HEAD = {
     "ar": {"cert_title": "الشهادات | ISO 9001 وCE وتقارير SGS – Fortune Stone",
            "cert_h1": "الشهادات وتقارير الاختبار",
            "cert_sub": "شهادات جودة ونتائج اختبارات SGS تم التحقق منها بشكل مستقل لألواح الحجر المرن MCM لدينا.",
-           "cert_note": "جميع الشهادات وتقارير SGS المدرجة هنا صادرة لصالح Guangdong Fortune Stone New Materials Co., Ltd. يمكن فتح النسخ الممسوحة أدناه، والتقارير الكاملة PDF متاحة عند الطلب.",
+           "cert_note": "جميع الشهادات وتقارير SGS المدرجة هنا صادرة لصالح Guangdong Fortune Stone New Material Co., Ltd. يمكن فتح النسخ الممسوحة أدناه، والتقارير الكاملة PDF متاحة عند الطلب.",
            "tbl_item": "الاختبار", "tbl_std": "المعيار", "tbl_res": "النتيجة",
            "tbl_title": "نتائج اختبارات SGS الرئيسية",
            "cert_cta_h": "هل تحتاج التقرير الكامل؟",
@@ -645,21 +645,21 @@ ABOUT = {
     ],
 
     "fr": [
-        ("Qui sommes-nous", "Guangdong Fortune Stone New Materials Co., Ltd est un fabricant de panneaux muraux en pierre flexible MCM basé dans le comté de Boluo, à Huizhou, dans le Guangdong. Fondée en 2019, l'entreprise produit sur ses propres lignes — nous ne sommes pas une société de négoce revendant la matière d'une autre usine."),
+        ("Qui sommes-nous", "Guangdong Fortune Stone New Material Co., Ltd est un fabricant de panneaux muraux en pierre flexible MCM basé dans le comté de Boluo, à Huizhou, dans le Guangdong. Fondée en 2019, l'entreprise produit sur ses propres lignes — nous ne sommes pas une société de négoce revendant la matière d'une autre usine."),
         ("Ce que nous fabriquons", "90 textures en sept séries : travertin (35), collection de textures (30), calcaire (6), ardoise (6), litchi (5), bois (4) et brique (4). Les panneaux vont de 2,5 mm à 11 mm et de 4,2 à 8,6 kg/m², sont classés A2-s1,d0 et s'incurvent autour des colonnes et des arcs. Feuille standard 1200×600 mm, avec 1200×2400 mm et 1200×3000 mm disponibles."),
         ("Comment nous travaillons", "Conception, mélange, coulage, durcissement, revêtement et contrôle qualité se font sur un même site de 20 000 m², avec R&D interne et un laboratoire qui vérifie feu, vieillissement, adhérence et stabilité des couleurs, lot par lot. Nous proposons OEM et marque privée : votre marque, votre carton, votre sous-couche et des textures exclusives."),
         ("Certifié et testé", "ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, marquage CE selon EN 15102:2007+A1:2011, certification China Green Product et rapports SGS couvrant le classement feu A2-s1,d0, RoHS, taux antibactérien supérieur à 99,9 %, vieillissement 1500 h, flexibilité, densité et conductivité thermique."),
         ("Qui servons-nous", "Importateurs, distributeurs, entreprises de façade et d'aménagement intérieur dans plus de 50 pays, de la chaleur du Moyen-Orient aux hivers russes. Nous expédions FOB et pouvons chiffrer CIF ; nous envoyons un kit d'échantillons avant commande pour que vous vérifiiez texture et couleur."),
     ],
     "es": [
-        ("Quiénes somos", "Guangdong Fortune Stone New Materials Co., Ltd es un fabricante de paneles de pared de piedra flexible MCM con sede en el condado de Boluo, Huizhou, Cantón. Fundada en 2019, produce en sus propias líneas: no somos una comercializadora que revende material de otra fábrica."),
+        ("Quiénes somos", "Guangdong Fortune Stone New Material Co., Ltd es un fabricante de paneles de pared de piedra flexible MCM con sede en el condado de Boluo, Huizhou, Cantón. Fundada en 2019, produce en sus propias líneas: no somos una comercializadora que revende material de otra fábrica."),
         ("Qué fabricamos", "90 texturas en siete series: travertino (35), colección de texturas (30), caliza (6), pizarra (6), lichi (5), madera (4) y ladrillo (4). Los paneles van de 2,5 mm a 11 mm y de 4,2 a 8,6 kg/m², son de clase A2-s1,d0 y se curvan en columnas y arcos. Lámina estándar 1200×600 mm, con 1200×2400 mm y 1200×3000 mm disponibles."),
         ("Cómo trabajamos", "Diseño, mezcla, vertido, curado, recubrimiento y control de calidad se realizan en una misma planta de 20 000 m², con I+D propia y un laboratorio que verifica fuego, envejecimiento, adherencia y estabilidad del color, lote a lote. Ofrecemos OEM y marca privada: tu marca, tu caja, tu capa posterior y texturas exclusivas."),
         ("Certificado y probado", "ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, marcado CE según EN 15102:2007+A1:2011, certificación China Green Product e informes SGS que cubren clase de fuego A2-s1,d0, RoHS, tasa antibacteriana superior al 99,9 %, envejecimiento 1500 h, flexibilidad, densidad y conductividad térmica."),
         ("A quién servimos", "Importadores, distribuidores, contratistas de fachadas e interiorismo en más de 50 países, del calor de Oriente Medio a los inviernos rusos. Enviamos FOB y podemos cotizar CIF; mandamos un kit de muestras antes del pedido para que verifiques textura y color."),
     ],
     "ar": [
-        ("من نحن", "شركة Guangdong Fortune Stone New Materials Co., Ltd هي مصنّع لألواح الجدران من الحجر المرن MCM مقرها في محافظة بولو بمدينة هويتشو في قوانغدونغ. تأسست عام 2019 وتنتج على خطوطها الخاصة — لسنا شركة تجارة تعيد بيع خامة مصنع آخر."),
+        ("من نحن", "شركة Guangdong Fortune Stone New Material Co., Ltd هي مصنّع لألواح الجدران من الحجر المرن MCM مقرها في محافظة بولو بمدينة هويتشو في قوانغدونغ. تأسست عام 2019 وتنتج على خطوطها الخاصة — لسنا شركة تجارة تعيد بيع خامة مصنع آخر."),
         ("ماذا نصنع", "90 خامة ضمن سبع سلاسل: ترافرتين (35)، مجموعة الخامات (30)، حجر جيري (6)، أردواز (6)، ليتشي (5)، خشب (4)، وطوب (4). تتراوح الألواح بين 2.5 و11 مم، وبين 4.2 و8.6 كجم/م²، وهي من فئة A2-s1,d0 وتنحني حول الأعمدة والأقواس. اللوح القياسي 1200×600 مم، مع توفر 1200×2400 مم و1200×3000 مم."),
         ("كيف نعمل", "التصميم والخلط والصب والمعالجة والطلاء ومراقبة الجودة تتم في موقع واحد بمساحة 20,000 م²، مع قسم بحث وتطوير داخلي ومختبر يفحص الحريق والتقادم والالتصاق وثبات اللون لكل دفعة. نوفر OEM والعلامة الخاصة: علامتك وعلبتك وطبقتك الخلفية وخامات حصرية."),
         ("معتمد ومُختبر", "ISO 9001:2015 وISO 14001:2015 وISO 45001:2018 وعلامة CE وفق EN 15102:2007+A1:2011 وشهادة China Green Product وتقارير SGS التي تغطي فئة الحريق A2-s1,d0 وRoHS ومعدل مضاد للبكتيريا يتجاوز 99.9% والتقادم 1500 ساعة والمرونة والكثافة والموصلية الحرارية."),
@@ -799,7 +799,7 @@ def about_page(lang):
 PRIVACY = {
     "en": [
         ("What this policy covers",
-         "This policy explains how Guangdong Fortune Stone New Materials Co., Ltd handles personal data submitted through fortuneflexiblestone.com. It applies to the inquiry form, email and WhatsApp conversations that start from this site."),
+         "This policy explains how Guangdong Fortune Stone New Material Co., Ltd handles personal data submitted through fortuneflexiblestone.com. It applies to the inquiry form, email and WhatsApp conversations that start from this site."),
         ("What we collect",
          "Through the inquiry form: your name, company name, email address, phone or WhatsApp number, country, interest category and message. Through WhatsApp or email: whatever you choose to send us. We do not run advertising trackers and we do not use cookies to profile visitors."),
         ("Why we use it",
@@ -831,7 +831,7 @@ PRIVACY = {
     ],
     "ru": [
         ("О чём эта политика",
-         "Политика описывает, как Guangdong Fortune Stone New Materials Co., Ltd обрабатывает персональные данные, отправленные через fortuneflexiblestone.com: форму запроса, электронную почту и переписку в WhatsApp, начатую с сайта."),
+         "Политика описывает, как Guangdong Fortune Stone New Material Co., Ltd обрабатывает персональные данные, отправленные через fortuneflexiblestone.com: форму запроса, электронную почту и переписку в WhatsApp, начатую с сайта."),
         ("Какие данные мы собираем",
          "В форме запроса: имя, компания, e-mail, телефон или WhatsApp, страна, категория интереса и текст сообщения. В WhatsApp и почте — то, что вы решите нам сообщить. Мы не используем рекламные трекеры и не строим профили посетителей."),
         ("Зачем мы их используем",
@@ -847,7 +847,7 @@ PRIVACY = {
     ],
     "ko": [
         ("적용 범위",
-         "본 방침은 Guangdong Fortune Stone New Materials Co., Ltd.가 fortuneflexiblestone.com을 통해 수집한 개인정보를 어떻게 처리하는지 설명합니다. 사이트의 문의 양식, 이메일, WhatsApp 상담에 적용됩니다."),
+         "본 방침은 Guangdong Fortune Stone New Material Co., Ltd.가 fortuneflexiblestone.com을 통해 수집한 개인정보를 어떻게 처리하는지 설명합니다. 사이트의 문의 양식, 이메일, WhatsApp 상담에 적용됩니다."),
         ("수집 항목",
          "문의 양식: 이름, 회사명, 이메일, 전화 또는 WhatsApp 번호, 국가, 문의 유형, 메시지. WhatsApp·이메일: 고객이 직접 보내신 내용. 본 사이트는 광고 추적 도구를 사용하지 않으며 방문자 프로파일링 쿠키를 쓰지 않습니다."),
         ("이용 목적",
@@ -863,7 +863,7 @@ PRIVACY = {
     ],
 
     "fr": [
-        ("Ce que couvre cette politique", "Cette politique explique comment Guangdong Fortune Stone New Materials Co., Ltd traite les données personnelles soumises via fortuneflexiblestone.com. Elle s'applique au formulaire de demande, aux emails et aux conversations WhatsApp démarrées depuis ce site."),
+        ("Ce que couvre cette politique", "Cette politique explique comment Guangdong Fortune Stone New Material Co., Ltd traite les données personnelles soumises via fortuneflexiblestone.com. Elle s'applique au formulaire de demande, aux emails et aux conversations WhatsApp démarrées depuis ce site."),
         ("Ce que nous collectons", "Via le formulaire : votre nom, société, email, téléphone ou WhatsApp, pays, catégorie d'intérêt et message. Via WhatsApp ou email : ce que vous choisissez de nous envoyer. Nous n'utilisons pas de traceurs publicitaires ni de cookies de profilage."),
         ("Pourquoi nous les utilisons", "Uniquement pour répondre à votre demande : chiffrer, envoyer des échantillons, confirmer les spécifications, organiser l'expédition et conserver la relation commerciale. Nous ne vendons, louons ni échangeons vos données."),
         ("Qui les traite", "Le formulaire est transmis par FormSubmit (formsubmit.co) vers notre boîte Zoho Mail. Le site est hébergé sur Cloudflare Pages. Ces prestataires traitent les données uniquement pour la livraison et le stockage."),
@@ -872,7 +872,7 @@ PRIVACY = {
         ("Modifications", "Si cette politique change, la date ci-dessous est mise à jour. Les changements importants seront communiqués par email aux contacts actifs."),
     ],
     "es": [
-        ("Qué cubre esta política", "Esta política explica cómo Guangdong Fortune Stone New Materials Co., Ltd trata los datos personales enviados a través de fortuneflexiblestone.com. Aplica al formulario de consulta, a los correos y a las conversaciones de WhatsApp iniciadas desde este sitio."),
+        ("Qué cubre esta política", "Esta política explica cómo Guangdong Fortune Stone New Material Co., Ltd trata los datos personales enviados a través de fortuneflexiblestone.com. Aplica al formulario de consulta, a los correos y a las conversaciones de WhatsApp iniciadas desde este sitio."),
         ("Qué recopilamos", "Mediante el formulario: nombre, empresa, email, teléfono o WhatsApp, país, categoría de interés y mensaje. Mediante WhatsApp o correo: lo que decidas enviarnos. No usamos rastreadores publicitarios ni cookies de perfilado."),
         ("Por qué los usamos", "Solo para responder a tu consulta: cotizar, enviar muestras, confirmar especificaciones, organizar el envío y conservar la relación comercial. No vendemos, alquilamos ni intercambiamos tus datos."),
         ("Quién los procesa", "El formulario se entrega mediante FormSubmit (formsubmit.co) a nuestro buzón de Zoho Mail. El sitio está alojado en Cloudflare Pages. Estos proveedores procesan los datos solo para entrega y almacenamiento."),
@@ -881,7 +881,7 @@ PRIVACY = {
         ("Cambios", "Si esta política cambia, se actualiza la fecha abajo. Los cambios importantes se comunicarán por correo a los contactos activos."),
     ],
     "ar": [
-        ("ما الذي تغطيه هذه السياسة", "توضح هذه السياسة كيفية تعامل Guangdong Fortune Stone New Materials Co., Ltd مع البيانات الشخصية المقدمة عبر fortuneflexiblestone.com. تنطبق على نموذج الاستفسار والبريد الإلكتروني ومحادثات واتساب التي تبدأ من هذا الموقع."),
+        ("ما الذي تغطيه هذه السياسة", "توضح هذه السياسة كيفية تعامل Guangdong Fortune Stone New Material Co., Ltd مع البيانات الشخصية المقدمة عبر fortuneflexiblestone.com. تنطبق على نموذج الاستفسار والبريد الإلكتروني ومحادثات واتساب التي تبدأ من هذا الموقع."),
         ("ما الذي نجمعه", "عبر النموذج: الاسم واسم الشركة والبريد الإلكتروني والهاتف أو واتساب والدولة وفئة الاهتمام والرسالة. عبر واتساب أو البريد: ما تختار إرساله. لا نستخدم أدوات تتبع إعلانية ولا ملفات تعريف الارتباط لتحليل الزوار."),
         ("لماذا نستخدمها", "فقط للرد على استفسارك: التسعير وإرسال العينات وتأكيد المواصفات وترتيب الشحن وحفظ سجل العلاقة التجارية. لا نبيع بياناتك أو نؤجرها أو نتبادلها مع أي طرف."),
         ("من يعالجها", "يُسلَّم النموذج عبر FormSubmit (formsubmit.co) إلى بريدنا في Zoho Mail. الموقع مستضاف على Cloudflare Pages. يعالج هؤلاء المزودون البيانات فقط للتسليم والتخزين."),
@@ -932,7 +932,7 @@ def privacy_page(lang):
     <div class="breadcrumb"><a href="./">{cfg['nav'][0][0]}</a> / <span>{t['privacy_h1']}</span></div>
     <p style="color:#9CA3AF;font-size:0.9rem;margin-bottom:28px">{t['updated']}: {today}</p>
 {blocks}
-    <p style="color:#4A5568;line-height:1.85">Guangdong Fortune Stone New Materials Co., Ltd · {ADDRESS_EN} · jaysonlai@fortuneflexiblestone.com</p>
+    <p style="color:#4A5568;line-height:1.85">Guangdong Fortune Stone New Material Co., Ltd · {ADDRESS_EN} · jaysonlai@fortuneflexiblestone.com</p>
   </div>
 </div>
 """

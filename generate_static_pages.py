@@ -237,7 +237,7 @@ def cert_table(lang):
 def gen_index(lang):
     t = T[lang]
     rel = "../"
-    org = "Guangdong Fortune Stone New Materials Co., Ltd"
+    org = "Guangdong Fortune Stone New Material Co., Ltd"
     langs7 = ["en", "zh", "ru", "ko", "fr", "es", "ar"]
     schema = json.dumps({
         "@context": "https://schema.org", "@graph": [
@@ -301,7 +301,7 @@ def gen_index(lang):
 <section class="section" id="direct-answer">
   <div class="container">
     <div style="max-width:920px;margin:0 auto;background:#f8fafc;border-left:4px solid #00A0E9;border-radius:10px;padding:24px 28px">
-      <p style="font-size:1.05rem;line-height:1.9;color:#1A1D20;margin:0"><strong>Fortune Stone (Guangdong Fortune Stone New Materials Co., Ltd)</strong> is a professional flexible stone (MCM) manufacturer based in Huizhou, Guangdong, China. The company supplies lightweight flexible stone wall panels — 3&ndash;5 mm thin, 3&ndash;5 kg/m&sup2;, A2-s1,d0 fire-rated, and ISO/CE/SGS certified — for facade retrofit, interior and exterior cladding, shipped to more than 50 countries.</p>
+      <p style="font-size:1.05rem;line-height:1.9;color:#1A1D20;margin:0"><strong>Fortune Stone (Guangdong Fortune Stone New Material Co., Ltd)</strong> is a professional flexible stone (MCM) manufacturer based in Huizhou, Guangdong, China. The company supplies lightweight flexible stone wall panels — 3&ndash;5 mm thin, 3&ndash;5 kg/m&sup2;, A2-s1,d0 fire-rated, and ISO/CE/SGS certified — for facade retrofit, interior and exterior cladding, shipped to more than 50 countries.</p>
     </div>
   </div>
 </section>

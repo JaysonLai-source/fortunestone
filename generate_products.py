@@ -839,12 +839,12 @@ def page_html_fr(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>Fabricant professionnel de pierre flexible et fournisseur de solutions de surfaces architecturales.</p></div>
       <div class="footer-col"><h3>Liens rapides</h3><a href="../products.html">Produits</a><a href="../applications.html">Applications</a><a href="../projects.html">Projets</a><a href="../factory.html">Usine</a></div>
       <div class="footer-col"><h3>Ressources</h3><a href="../certificates.html">Certificats</a><a href="../news.html">Actualités</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
       <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Tous droits réservés.</span><span>ISO 9001 &middot; CE &middot; SGS certifié</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. Tous droits réservés.</span><span>ISO 9001 &middot; CE &middot; SGS certifié</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
@@ -980,12 +980,12 @@ def page_html_es(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>Fabricante profesional de piedra flexible y proveedor de soluciones de superficies arquitectónicas.</p></div>
       <div class="footer-col"><h3>Enlaces rápidos</h3><a href="../products.html">Productos</a><a href="../applications.html">Aplicaciones</a><a href="../projects.html">Proyectos</a><a href="../factory.html">Fábrica</a></div>
       <div class="footer-col"><h3>Recursos</h3><a href="../certificates.html">Certificados</a><a href="../news.html">Noticias</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contacto</a></div>
       <div class="footer-col"><h3>Contacto</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Todos los derechos reservados.</span><span>ISO 9001 &middot; CE &middot; SGS certificado</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. Todos los derechos reservados.</span><span>ISO 9001 &middot; CE &middot; SGS certificado</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
@@ -1121,12 +1121,12 @@ def page_html_ar(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>مصنّع محترف للحجر المرن ومورّد لحلول تكسية الواجهات المعمارية.</p></div>
       <div class="footer-col"><h3>روابط سريعة</h3><a href="../products.html">المنتجات</a><a href="../applications.html">التطبيقات</a><a href="../projects.html">المشاريع</a><a href="../factory.html">المصنع</a></div>
       <div class="footer-col"><h3>الموارد</h3><a href="../certificates.html">الشهادات</a><a href="../news.html">الأخبار</a><a href="../faq.html">الأسئلة الشائعة</a><a href="../contact.html">اتصل بنا</a></div>
       <div class="footer-col"><h3>اتصل بنا</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. جميع الحقوق محفوظة.</span><span>ISO 9001 &middot; CE &middot; SGS معتمد</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. جميع الحقوق محفوظة.</span><span>ISO 9001 &middot; CE &middot; SGS معتمد</span></div>
   </div>
 </footer>
 <div class="float-wa">&#x1F4AC;</div>
@@ -1313,12 +1313,12 @@ def page_html(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
       <div class="footer-col"><h3>Quick Links</h3><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
       <div class="footer-col"><h3>Resources</h3><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
       <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span></div>
   </div>
 </footer>
 
@@ -1811,12 +1811,12 @@ def page_html_ru(p, products):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Профессиональный производитель гибкого камня и поставщик решений для архитектурных поверхностей.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>Профессиональный производитель гибкого камня и поставщик решений для архитектурных поверхностей.</p></div>
       <div class="footer-col"><h3>Быстрые ссылки</h3><a href="../products.html">Продукция</a><a href="../applications.html">Применение</a><a href="../projects.html">Проекты</a><a href="../factory.html">Экскурсия по фабрике</a></div>
       <div class="footer-col"><h3>Ресурсы</h3><a href="../certificates.html">Сертификаты</a><a href="../news.html">Новости</a><a href="../faq.html">Вопросы</a><a href="../contact.html">Контакты</a></div>
       <div class="footer-col"><h3>Контакты</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. Все права защищены.</span><span>ISO 9001 &middot; CE &middot; SGS</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. Все права защищены.</span><span>ISO 9001 &middot; CE &middot; SGS</span></div>
   </div>
 </footer>
 

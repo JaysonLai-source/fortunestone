@@ -22,9 +22,9 @@ NEWS_DIR = ROOT / "news"
 # English name in the rendered body — three different names for one company
 # confuses both buyers and search/AI engines.
 BRAND_FIXES = [
-    ("Guangdong Xinrun Stone New Materials Co., Ltd.", "Guangdong Fortune Stone New Materials Co., Ltd."),
-    ("Guangdong Xinrun Stone New Materials Co., Ltd", "Guangdong Fortune Stone New Materials Co., Ltd"),
-    ("Xinrun Stone New Materials Co., Ltd.", "Fortune Stone New Materials Co., Ltd."),
+    ("Guangdong Xinrun Stone New Materials Co., Ltd.", "Guangdong Fortune Stone New Material Co., Ltd."),
+    ("Guangdong Xinrun Stone New Materials Co., Ltd", "Guangdong Fortune Stone New Material Co., Ltd"),
+    ("Xinrun Stone New Materials Co., Ltd.", "Fortune Stone New Material Co., Ltd."),
     ("Xinrun Stone", "Fortune Stone"),
     ("XINRUN", "FORTUNE STONE"),
     ("Xinrun", "Fortune Stone"),
@@ -73,7 +73,7 @@ def _article_schema(item, url):
         "publisher": {"@id": BASE + "/#organization"},
         "copyrightHolder": {
             "@type": "Organization",
-            "name": "Guangdong Fortune Stone New Materials Co., Ltd",
+            "name": "Guangdong Fortune Stone New Material Co., Ltd",
         },
         "isAccessibleForFree": True,
     }
@@ -244,7 +244,7 @@ def page_html(item, content_html, series_html=""):
 
     <div class="article-original-notice" style="margin-top:28px;padding:14px 16px;background:#f8fafc;border-left:3px solid #1e3a5f;border-radius:8px;color:#4a5568;font-size:0.9rem;line-height:1.7">
       <strong>Original Content Notice</strong><br>
-      This article is original content written in-house by the Fortune Stone editorial team (Guangdong Fortune Stone New Materials Co., Ltd). Copyright &copy; {year} &mdash; all rights reserved. Unauthorized reproduction is prohibited.
+      This article is original content written in-house by the Fortune Stone editorial team (Guangdong Fortune Stone New Material Co., Ltd). Copyright &copy; {year} &mdash; all rights reserved. Unauthorized reproduction is prohibited.
     </div>
 
     <div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap">
@@ -269,12 +269,12 @@ def page_html(item, content_html, series_html=""):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>Guangdong Fortune Stone New Materials Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
+      <div class="footer-col"><h3>Guangdong Fortune Stone New Material Co., Ltd</h3><p>Professional flexible stone manufacturer & architectural surface solution provider.</p></div>
       <div class="footer-col"><h3>Quick Links</h3><a href="../products.html">Products</a><a href="../applications.html">Applications</a><a href="../projects.html">Projects</a><a href="../factory.html">Factory Tour</a></div>
       <div class="footer-col"><h3>Resources</h3><a href="../certificates.html">Certificates</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
       <div class="footer-col"><h3>Contact</h3><p>&#x1F4E7; jaysonlai@fortuneflexiblestone.com<br>&#x1F4F1; +86 13927320985<br>&#x1F3ED; Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County, Huizhou City, Guangdong Province, 516100, China</p></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Materials Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span><span><a href="https://www.fortuneflexiblestone.cn" style="color:inherit;text-decoration:underline">CN Site</a></span></div>
+    <div class="footer-bottom"><span>&copy; 2026 Guangdong Fortune Stone New Material Co., Ltd. All rights reserved.</span><span>ISO 9001 &middot; CE &middot; SGS Certified</span><span><a href="https://www.fortuneflexiblestone.cn" style="color:inherit;text-decoration:underline">CN Site</a></span></div>
   </div>
 </footer>
 
