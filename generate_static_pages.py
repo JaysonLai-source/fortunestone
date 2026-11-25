@@ -385,7 +385,7 @@ def gen_index(lang):
   <div class="container">
     <div class="text-center"><span class="section-label">{t['video_label']}</span><h2 class="section-title">{t['video_h2']}</h2></div>
     <div style="max-width:720px;margin:0 auto">
-      <video controls muted preload="metadata" playsinline poster="{rel}videos/texture-range-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000;display:block"><source src="{rel}videos/texture-range.mp4" type="video/mp4"></video>
+      <video controls muted preload="none" playsinline poster="{rel}videos/texture-range-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000;display:block"><source src="{rel}videos/texture-range.mp4" type="video/mp4"></video>
     </div>
   </div>
 </section>
@@ -470,9 +470,9 @@ def gen_products(lang):
     <div class="breadcrumb"><a href="./">{L[0][0]}</a> / <span>{L[1][0]}</span></div>
     <script type="application/ld+json" id="productlist-schema">[]</script>
     <div class="video-grid" style="margin-bottom:32px">
-      <video controls muted preload="metadata" playsinline poster="{rel}videos/texture-showcase-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/texture-showcase.mp4" type="video/mp4"></video>
-      <video controls muted preload="metadata" playsinline poster="{rel}videos/slate-series-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/slate-series.mp4" type="video/mp4"></video>
-      <video controls muted preload="metadata" playsinline poster="{rel}videos/flexibility-demo-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/flexibility-demo.mp4" type="video/mp4"></video>
+      <video controls muted preload="none" playsinline poster="{rel}videos/texture-showcase-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/texture-showcase.mp4" type="video/mp4"></video>
+      <video controls muted preload="none" playsinline poster="{rel}videos/slate-series-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/slate-series.mp4" type="video/mp4"></video>
+      <video controls muted preload="none" playsinline poster="{rel}videos/flexibility-demo-poster.jpg" style="aspect-ratio:1/1;width:100%;border-radius:12px;background:#000"><source src="{rel}videos/flexibility-demo.mp4" type="video/mp4"></video>
     </div>
     <div class="filter-tabs"><!--TABS-START--><!--TABS-END--></div>
     <h2 class="section-title" style="margin:32px 0 20px"><!--HEADING-START--><!--HEADING-END--></h2>
@@ -537,7 +537,7 @@ def gen_factory(lang):
 <section class="page-header"><div class="container"><h1>{L[5][0]}</h1><p>{L[5][0]}</p></div></section>
 <div class="section" style="padding-top:20px"><div class="container">
   <div class="breadcrumb"><a href="./">{L[0][0]}</a> / <span>{L[5][0]}</span></div>
-  <video controls muted preload="metadata" playsinline poster="{rel}videos/factory-tour-poster.jpg" style="aspect-ratio:16/9;width:100%;border-radius:12px;background:#000;margin:20px 0"><source src="{rel}videos/factory-tour.mp4" type="video/mp4"></video>
+  <video controls muted preload="none" playsinline poster="{rel}videos/factory-tour-poster.jpg" style="aspect-ratio:16/9;width:100%;border-radius:12px;background:#000;margin:20px 0"><source src="{rel}videos/factory-tour.mp4" type="video/mp4"></video>
   <div class="factory-grid">{cards}</div>
 </div></div>
 <section class="cta-bar"><div class="container"><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p><a href="contact" class="btn btn-primary btn-lg">{t['cta_b']}</a></div></section>
