@@ -494,7 +494,7 @@ def footer_html(lang):
       <div class="footer-col"><h3>{org_name}</h3><p>{cfg['footer_about']}</p></div>
       <div class="footer-col"><h3>{cfg['footer_quick']}</h3><a href="products">{cfg['nav'][1][0]}</a><a href="applications">{cfg['nav'][3][0]}</a><a href="projects">{cfg['nav'][4][0]}</a><a href="factory">{cfg['nav'][5][0]}</a></div>
       <div class="footer-col"><h3>{cfg['footer_res']}</h3><a href="resources">{cfg['nav'][7][0]}</a><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][8][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
-      <div class="footer-col"><h3>{cfg['footer_contact']}</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}</p></div>
+      <div class="footer-col"><h3>{cfg['footer_contact']}</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}<br>Opening Hours: Mon-Sat 08:00-18:00 (GMT+8)</p></div>
     </div>
     <div class="footer-bottom"><span>© 2026 {org_name} · {copy}</span><span>{cfg['footer_certs']}</span><span><a href="https://www.fortuneflexiblestone.cn" style="color:inherit;text-decoration:underline">CN Site</a></span></div>
   </div>
