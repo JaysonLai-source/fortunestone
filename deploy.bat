@@ -83,6 +83,9 @@ py inject_footer_links.py
 echo [9/12] Normalizing URLs to extensionless form...
 py normalize_urls.py
 
+echo [9.5/12] Adding image width/height (CLS)...
+py add_img_dims.py
+
 echo.
 echo [10/12] Checking git status...
 git status --short

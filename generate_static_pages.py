@@ -282,7 +282,7 @@ def gen_index(lang):
     }, ensure_ascii=False, indent=2)
     body = f"""
 <section class="hero">
-  <div class="hero-bg"><img src="{rel}images/bg/hero-bg.jpg" alt="{org}" width="1920" height="1080" fetchpriority="high" onerror="this.style.display='none'"></div>
+  <div class="hero-bg"><picture><source media="(max-width: 768px)" srcset="{rel}images/bg/hero-bg-mobile.webp"><img src="{rel}images/bg/hero-bg.webp" alt="{org}" width="1400" height="1050" fetchpriority="high" onerror="this.style.display='none'"></picture></div>
   <div class="hero-overlay"></div>
   <div class="container">
     <div class="hero-content">
