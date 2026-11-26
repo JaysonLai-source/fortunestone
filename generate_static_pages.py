@@ -26,7 +26,7 @@ T = {
         "who_label": "Qui sommes-nous", "who_h2": "Fabricant professionnel de pierre flexible depuis 2019",
         "who_p1": "Nous sommes un fabricant chinois de panneaux muraux en pierre flexible MCM. Contrairement aux sociétés de négoce, nous possédons nos lignes de production, notre laboratoire R&D et nos systèmes de contrôle qualité.",
         "who_p2": "Notre pierre flexible allie l'aspect authentique de la pierre naturelle à des panneaux ultra-légers et faciles à poser.",
-        "stat_exp": "Années d'expérience", "stat_countries": "Pays export", "stat_projects": "Projets réalisés",
+        "stat_exp": "Années d'expérience", "stat_countries": "Pays export", "stat_projects": "Projets réalisés", "stat_lines": "Lignes de production", "stat_patents": "Brevets",
         "adv_label": "Pourquoi nous choisir", "adv_h2": "Avantages clés",
         "adv1_h": "Vente directe d'usine", "adv1_p": "Installation propre avec lignes complètes. Sans intermédiaire.",
         "adv2_h": "R&D indépendante", "adv2_p": "Textures, couleurs et formulations innovées en interne.",
@@ -62,7 +62,7 @@ T = {
         "who_label": "Quiénes somos", "who_h2": "Fabricante profesional de piedra flexible desde 2019",
         "who_p1": "Somos un fabricante chino de paneles de pared de piedra flexible MCM. A diferencia de las comercializadoras, poseemos nuestras líneas de producción, laboratorio de I+D y control de calidad.",
         "who_p2": "Nuestra piedra flexible combina el aspecto auténtico de la piedra natural con paneles ultraligeros y fáciles de instalar.",
-        "stat_exp": "Años de experiencia", "stat_countries": "Países exportados", "stat_projects": "Proyectos terminados",
+        "stat_exp": "Años de experiencia", "stat_countries": "Países exportados", "stat_projects": "Proyectos terminados", "stat_lines": "Líneas de producción", "stat_patents": "Patentes",
         "adv_label": "Por qué elegirnos", "adv_h2": "Ventajas clave",
         "adv1_h": "Directo de fábrica", "adv1_p": "Instalación propia con líneas completas. Sin intermediarios.",
         "adv2_h": "I+D independiente", "adv2_p": "Texturas, colores y fórmulas innovadas internamente.",
@@ -98,7 +98,7 @@ T = {
         "who_label": "من نحن", "who_h2": "مصنّع محترف للحجر المرن منذ 2019",
         "who_p1": "نحن مصنّع صيني لألواح الجدران من الحجر المرن MCM. على عكس شركات التجارة، نملك خطوط الإنتاج ومختبر البحث والتطوير وأنظمة مراقبة الجودة الخاصة بنا.",
         "who_p2": "يجمع حجرنا المرن بين المظهر الأصيل للحجر الطبيعي وألواح فائقة الخفة وسهلة التركيب.",
-        "stat_exp": "سنوات الخبرة", "stat_countries": "دول التصدير", "stat_projects": "مشاريع منجزة",
+        "stat_exp": "سنوات الخبرة", "stat_countries": "دول التصدير", "stat_projects": "مشاريع منجزة", "stat_lines": "خطوط الإنتاج", "stat_patents": "براءات الاختراع",
         "adv_label": "لماذا تختارنا", "adv_h2": "المزايا الرئيسية",
         "adv1_h": "بيع مباشر من المصنع", "adv1_p": "منشأة خاصة بخطوط كاملة. دون وسطاء.",
         "adv2_h": "بحث وتطوير مستقل", "adv2_p": "خامات وألوان وتركيبات مبتكرة داخليًا.",
@@ -351,6 +351,8 @@ def gen_index(lang):
           <div class="stat-item"><div class="stat-num">7+</div><div class="stat-label">{t['stat_exp']}</div></div>
           <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">{t['stat_countries']}</div></div>
           <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">{t['stat_projects']}</div></div>
+<div class="stat-item"><div class="stat-num">24</div><div class="stat-label">{t['stat_lines']}</div></div>
+<div class="stat-item"><div class="stat-num">16</div><div class="stat-label">{t['stat_patents']}</div></div>
         </div>
       </div>
       <div class="company-image"><img src="{rel}images/factory/factory-01.jpg" alt="{org}" loading="lazy"></div>

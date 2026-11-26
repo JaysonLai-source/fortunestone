@@ -71,6 +71,7 @@ SGS performance test reports (test item — standard — result):
 - Antibacterial Rate — HG/T 3950-2007 — >99.9% (E. coli, S. aureus)
 - Antiviral Activity Rate — ISO 21702:2019 — 99.93% (Influenza A H1N1)
 - Radioactivity — GB 6566-2010 — Class A decorative material
+- Production Capacity — 20,000 m² facility, 24 production lines, 600,000 m² per month, 16 invention patents
 - Surface Density — GB/T 29059-2012 — 3.96 kg/m²
 - Water Absorption — GB/T 9966.3-2020 — 11.3%
 - Flexibility — JG/T 311-2011 — Pass (no cracking, 200 mm mandrel)
