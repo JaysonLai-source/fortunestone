@@ -1084,15 +1084,14 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
         <p>Мы — производитель из Китая, специализирующийся на гибких каменных стеновых панелях MCM (модифицированный глинистый материал). В отличие от торговых компаний, у нас собственные производственные линии, лаборатория НИОКР и система контроля качества — прямые заводские цены и стабильное качество.</p>
         <p>Наш гибкий камень сочетает натуральный вид камня с ультралёгкими и простыми в монтаже панелями для жилых, коммерческих и наружных объектов по всему миру.</p>
         <div class="company-stats">
-          <div class="stat-item"><div class="stat-num">7+
-<div class="stat-item"><div class="stat-num">24</div><div class="stat-label">Производственных линий</div></div>
-<div class="stat-item"><div class="stat-num">16</div><div class="stat-label">Патентов</div></div>
-</div><div class="stat-label">лет опыта</div></div>
+          <div class="stat-item"><div class="stat-num">7+</div><div class="stat-label">лет опыта</div></div>
           <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">стран экспорта</div></div>
           <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">завершённых проектов</div></div>
+          <div class="stat-item"><div class="stat-num">24</div><div class="stat-label">Производственных линий</div></div>
+          <div class="stat-item"><div class="stat-num">16</div><div class="stat-label">Патентов</div></div>
         </div>
-      </div>
-      <div class="company-image"><img src="../images/factory/factory-01.jpg" alt="Фабрика Fortune Stone по производству гибкого камня" loading="lazy" decoding="async" width="800" height="450"></div>'">
+        <a href="about" class="btn btn-primary" style="margin-top:1.5rem">About Us &rarr;</a>
+        <div class="company-image"><img src="../images/factory/factory-01.jpg" alt="Фабрика Fortune Stone по производству гибкого камня" loading="lazy" decoding="async" width="800" height="450"></div>'">
       </div>
     </div>
   </div>
@@ -1240,6 +1239,38 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
     <div class="text-center" style="margin-top:24px"><a href="resources/technology" class="btn btn-outline-dark">View All 20 Comparisons &rarr;</a></div>
   </div>
 </section>
+
+<section class="section" id="quote-form">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">Get a Quote</span>
+      <h2 class="section-title">Get a Free Quote &amp; Sample Kit</h2>
+      <p style="max-width:640px;margin:0 auto 2rem;color:#4A5568">Tell us your project and we will reply within 24 hours with pricing, samples and technical data.</p>
+    </div>
+    <form id="home-quote-form" style="max-width:680px;margin:0 auto" onsubmit="return false">
+      <div class="form-group"><label>Your Name *</label><input type="text" name="name" required placeholder="Full name"></div>
+      <div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div class="form-group"><label>Email *</label><input type="email" name="email" required placeholder="your@company.com"></div>
+      <div class="form-group"><label>WhatsApp / Phone</label><input type="text" name="phone" placeholder="+ country code and number"></div>
+      <div class="form-group"><label>Message / Requirement *</label><textarea name="message" rows="4" required placeholder="Product, quantity, target market, project timeline..."></textarea></div>
+      <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">Send Quote Request</button>
+      <p id="home-form-msg" style="margin-top:1rem;text-align:center"></p>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var form=document.getElementById('home-quote-form');if(!form)return;
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();var msg=document.getElementById('home-form-msg');
+    var h=form.querySelector('[name="_honey"]');if(h&&h.value)return;
+    msg.textContent='...';
+    try{var r=await fetch('https://formsubmit.co/ajax/jaysonlai@fortuneflexiblestone.com',{method:'POST',body:new FormData(form)});
+      if(r.ok){form.reset();msg.innerHTML='<span style="color:#16a34a">Thank you! We will reply within 24 hours.</span>';}else throw 0;
+    }catch(_){msg.innerHTML='Send failed. Please email us directly. <a href="mailto:jaysonlai@fortuneflexiblestone.com">jaysonlai@fortuneflexiblestone.com</a> / <a href="https://wa.me/8613927320985" target="_blank" rel="noopener">WhatsApp</a>';}
+  });
+})();
+</script>
 
 <section class="cta-bar">
   <div class="container">

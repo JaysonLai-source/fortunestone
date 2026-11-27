@@ -26,7 +26,7 @@ T = {
         "who_label": "Qui sommes-nous", "who_h2": "Fabricant professionnel de pierre flexible depuis 2019",
         "who_p1": "Nous sommes un fabricant chinois de panneaux muraux en pierre flexible MCM. Contrairement aux sociétés de négoce, nous possédons nos lignes de production, notre laboratoire R&D et nos systèmes de contrôle qualité.",
         "who_p2": "Notre pierre flexible allie l'aspect authentique de la pierre naturelle à des panneaux ultra-légers et faciles à poser.",
-        "stat_exp": "Années d'expérience", "stat_countries": "Pays export", "stat_projects": "Projets réalisés", "stat_lines": "Lignes de production", "stat_patents": "Brevets",
+        "stat_exp": "Années d'expérience", "stat_countries": "Pays export", "stat_projects": "Projets réalisés", "stat_lines": "Lignes de production", "stat_patents": "Brevets", "about_btn": "À propos", "quote_label": "Devis", "quote_title": "Demandez un devis et un kit d'échantillons", "quote_sub": "Décrivez votre projet : nous répondons sous 24 h avec prix, échantillons et données techniques.", "f_name": "Votre nom *", "f_name_ph": "Nom complet", "f_email": "Email *", "f_phone": "WhatsApp / Téléphone", "f_phone_ph": "+ indicatif et numéro", "f_msg": "Votre besoin *", "f_msg_ph": "Produit, quantité, marché cible, délai...", "f_submit": "Envoyer la demande", "f_ok": "Merci ! Nous répondons sous 24 h.", "f_fail": "Échec de l'envoi. Écrivez-nous :",
         "adv_label": "Pourquoi nous choisir", "adv_h2": "Avantages clés",
         "adv1_h": "Vente directe d'usine", "adv1_p": "Installation propre avec lignes complètes. Sans intermédiaire.",
         "adv2_h": "R&D indépendante", "adv2_p": "Textures, couleurs et formulations innovées en interne.",
@@ -62,7 +62,7 @@ T = {
         "who_label": "Quiénes somos", "who_h2": "Fabricante profesional de piedra flexible desde 2019",
         "who_p1": "Somos un fabricante chino de paneles de pared de piedra flexible MCM. A diferencia de las comercializadoras, poseemos nuestras líneas de producción, laboratorio de I+D y control de calidad.",
         "who_p2": "Nuestra piedra flexible combina el aspecto auténtico de la piedra natural con paneles ultraligeros y fáciles de instalar.",
-        "stat_exp": "Años de experiencia", "stat_countries": "Países exportados", "stat_projects": "Proyectos terminados", "stat_lines": "Líneas de producción", "stat_patents": "Patentes",
+        "stat_exp": "Años de experiencia", "stat_countries": "Países exportados", "stat_projects": "Proyectos terminados", "stat_lines": "Líneas de producción", "stat_patents": "Patentes", "about_btn": "Sobre nosotros", "quote_label": "Cotización", "quote_title": "Solicite cotización y kit de muestras", "quote_sub": "Cuéntenos su proyecto: respondemos en 24 h con precios, muestras y datos técnicos.", "f_name": "Su nombre *", "f_name_ph": "Nombre completo", "f_email": "Email *", "f_phone": "WhatsApp / Teléfono", "f_phone_ph": "+ código de país y número", "f_msg": "Su necesidad *", "f_msg_ph": "Producto, cantidad, mercado, plazo...", "f_submit": "Enviar solicitud", "f_ok": "¡Gracias! Respondemos en 24 h.", "f_fail": "Error al enviar. Escríbanos:",
         "adv_label": "Por qué elegirnos", "adv_h2": "Ventajas clave",
         "adv1_h": "Directo de fábrica", "adv1_p": "Instalación propia con líneas completas. Sin intermediarios.",
         "adv2_h": "I+D independiente", "adv2_p": "Texturas, colores y fórmulas innovadas internamente.",
@@ -98,7 +98,7 @@ T = {
         "who_label": "من نحن", "who_h2": "مصنّع محترف للحجر المرن منذ 2019",
         "who_p1": "نحن مصنّع صيني لألواح الجدران من الحجر المرن MCM. على عكس شركات التجارة، نملك خطوط الإنتاج ومختبر البحث والتطوير وأنظمة مراقبة الجودة الخاصة بنا.",
         "who_p2": "يجمع حجرنا المرن بين المظهر الأصيل للحجر الطبيعي وألواح فائقة الخفة وسهلة التركيب.",
-        "stat_exp": "سنوات الخبرة", "stat_countries": "دول التصدير", "stat_projects": "مشاريع منجزة", "stat_lines": "خطوط الإنتاج", "stat_patents": "براءات الاختراع",
+        "stat_exp": "سنوات الخبرة", "stat_countries": "دول التصدير", "stat_projects": "مشاريع منجزة", "stat_lines": "خطوط الإنتاج", "stat_patents": "براءات الاختراع", "about_btn": "من نحن", "quote_label": "عرض سعر", "quote_title": "اطلب عرض سعر وعينة مجانية", "quote_sub": "أخبرنا عن مشروعك وسنرد خلال 24 ساعة بالأسعار والعينات والبيانات الفنية.", "f_name": "الاسم *", "f_name_ph": "الاسم الكامل", "f_email": "البريد الإلكتروني *", "f_phone": "واتساب / هاتف", "f_phone_ph": "+ رمز الدولة والرقم", "f_msg": "متطلباتك *", "f_msg_ph": "المنتج والكمية والسوق والجدول الزمني...", "f_submit": "إرسال الطلب", "f_ok": "شكرًا! سنرد خلال 24 ساعة.", "f_fail": "فشل الإرسال. راسلنا:",
         "adv_label": "لماذا تختارنا", "adv_h2": "المزايا الرئيسية",
         "adv1_h": "بيع مباشر من المصنع", "adv1_p": "منشأة خاصة بخطوط كاملة. دون وسطاء.",
         "adv2_h": "بحث وتطوير مستقل", "adv2_p": "خامات وألوان وتركيبات مبتكرة داخليًا.",
@@ -354,6 +354,7 @@ def gen_index(lang):
 <div class="stat-item"><div class="stat-num">24</div><div class="stat-label">{t['stat_lines']}</div></div>
 <div class="stat-item"><div class="stat-num">16</div><div class="stat-label">{t['stat_patents']}</div></div>
         </div>
+        <a href="about" class="btn btn-primary" style="margin-top:1.5rem">{t['about_btn']} &rarr;</a>
       </div>
       <div class="company-image"><img src="{rel}images/factory/factory-01.jpg" alt="{org}" loading="lazy"></div>
     </div>
@@ -437,6 +438,38 @@ def gen_index(lang):
     <div class="text-center" style="margin-top:32px"><a href="certificates" class="btn btn-outline-dark">{t['view_certs']}</a></div>
   </div>
 </section>
+
+<section class="section" id="quote-form">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">{t['quote_label']}</span>
+      <h2 class="section-title">{t['quote_title']}</h2>
+      <p style="max-width:640px;margin:0 auto 2rem;color:#4A5568">{t['quote_sub']}</p>
+    </div>
+    <form id="home-quote-form" style="max-width:680px;margin:0 auto" onsubmit="return false">
+      <div class="form-group"><label>{t['f_name']}</label><input type="text" name="name" required placeholder="{t['f_name_ph']}"></div>
+      <div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div class="form-group"><label>{t['f_email']}</label><input type="email" name="email" required placeholder="your@company.com"></div>
+      <div class="form-group"><label>{t['f_phone']}</label><input type="text" name="phone" placeholder="{t['f_phone_ph']}"></div>
+      <div class="form-group"><label>{t['f_msg']}</label><textarea name="message" rows="4" required placeholder="{t['f_msg_ph']}"></textarea></div>
+      <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">{t['f_submit']}</button>
+      <p id="home-form-msg" style="margin-top:1rem;text-align:center"></p>
+    </form>
+  </div>
+</section>
+<script>
+(function(){{
+  var form=document.getElementById('home-quote-form');if(!form)return;
+  form.addEventListener('submit',async function(e){{
+    e.preventDefault();var msg=document.getElementById('home-form-msg');
+    var h=form.querySelector('[name="_honey"]');if(h&&h.value)return;
+    msg.textContent='...';
+    try{{var r=await fetch('https://formsubmit.co/ajax/jaysonlai@fortuneflexiblestone.com',{{method:'POST',body:new FormData(form)}});
+      if(r.ok){{form.reset();msg.innerHTML='<span style="color:#16a34a">{t['f_ok']}</span>';}}else throw 0;
+    }}catch(_){{msg.innerHTML='{t['f_fail']} <a href="mailto:jaysonlai@fortuneflexiblestone.com">jaysonlai@fortuneflexiblestone.com</a>';}}
+  }});
+}})();
+</script>
 
 <section class="cta-bar">
   <div class="container">
