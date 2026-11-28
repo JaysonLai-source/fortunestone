@@ -1925,6 +1925,774 @@
       "date": "2026-11-28",
       "summary": "Corners are the hardest part of installation. This guide covers the inside corner, the outside corner, and the three techniques for each.",
       "body": "<h2>Why corners are hard</h2><p>Two panels meet at 90°, with no gap and no overlap. Done badly, corners look amateur.</p><h2>Inside corner technique 1: butt joint</h2><p>Cut both panels to the corner line, butt them, and seal the joint. Simplest but visible.</p><h2>Inside corner technique 2: overlapping</h2><p>Overlap one panel over the other, then cut through both for a perfect fit (the 'scribe' method).</p><h2>Outside corner technique 1: mitre</h2><p>Cut both panels at 45° and join. The cleanest look, but requires precision.</p><h2>Outside corner technique 2: metal trim</h2><p>Use an L-shaped or corner trim. Easiest and most durable.</p><h2>Outside corner technique 3: wrap</h2><p>For 2.5 mm panels, wrap the panel around the corner. Requires heat and a curved corner bead.</p><h2>The story: a hotel corridor</h2><p>A hotel corridor had 40 outside corners. The installer used metal trims for durability and consistency.</p><h2>FAQ</h2><p>Q: Which corner method is best? A: Metal trim for durability, mitre for aesthetics. Q: Can I wrap a corner? A: Only with 2.5 mm panels and heat.</p>"
+    },
+    {
+      "id": "gb-8624-2012-fire-test-explained",
+      "category": "technology",
+      "title": "GB 8624-2012 Fire Test Explained: How A2-s1,d0 Is Determined",
+      "date": "2026-11-28",
+      "summary": "GB 8624-2012 is the Chinese fire classification standard for building materials. This article explains the 3 sub-tests behind our A2-s1,d0 result: GB/T 5464 (non-combustibility), GB/T 14402 (calorific value), and GB/T 20284 (SBI).",
+      "body": "<h2>What GB 8624-2012 is</h2><p>GB 8624-2012 is the Chinese national standard for fire classification of building materials. It classifies materials from A1 (non-combustible) to F (highly flammable), with sub-classes for smoke (s1/s2/s3) and flaming droplets (d0/d1/d2).</p><h2>The 3 sub-tests</h2><p>Our A2-s1,d0 classification was determined by three sub-tests: GB/T 5464 (non-combustibility test), GB/T 14402 (calorific value determination), and GB/T 20284 (single burning item test).</p><h2>GB/T 5464: Non-combustibility</h2><p>The sample is heated in a furnace at 750°C. The test measures temperature rise, mass loss, and flaming duration. For A2, the material must meet strict limits on all three.</p><h2>GB/T 14402: Calorific value</h2><p>The test measures the gross calorific value (PCS) of the material. For A2, PCS must be ≤3.0 MJ/kg. Our result is well below this threshold.</p><h2>GB/T 20284: SBI test</h2><p>The Single Burning Item test measures FIGRA (fire growth rate), THR600s (total heat release), LFS (lateral flame spread), SMOGRA (smoke growth rate), and TSP600s (total smoke production).</p><h2>The classification result</h2><p>A2: limited combustibility. s1: minimal smoke. d0: no flaming droplets. This is the result of all three sub-tests combined.</p><h2>What it qualifies for</h2><p>A2-s1,d0 satisfies the fire code requirements for high-rise facades, schools, hospitals, and public buildings in most jurisdictions.</p><h2>FAQ</h2><p>Q: What is the report number? A: SDFTS25006414R01_EN. Q: Can I see the full report? A: Yes, on request.</p>"
+    },
+    {
+      "id": "gb-t-9966-3-water-absorption",
+      "category": "technology",
+      "title": "GB/T 9966.3-2020 Water Absorption Test: 11.3% Explained",
+      "date": "2026-11-28",
+      "summary": "The water absorption test is critical for exterior durability. This article explains the GB/T 9966.3-2020 method, the 11.3% result, and what it means for facade performance.",
+      "body": "<h2>The standard</h2><p>GB/T 9966.3-2020 is the Chinese standard for water absorption of natural stone — also applied to mineral composites. Section 6.1 is the test method.</p><h2>The test method</h2><p>Samples are dried at 65°C for 48 hours, cooled in a desiccator, weighed, then immersed in water (half thickness 1h, three-quarters 1h, full immersion 48h), and re-weighed.</p><h2>The result</h2><p>11.3%. This is the percentage of water absorbed relative to the dry mass.</p><h2>Why 11.3% is acceptable</h2><p>The panel is porous, but the flexible body absorbs ice expansion without cracking. It is freeze-thaw tested to 100 cycles.</p><h2>What it means for exteriors</h2><p>Use a waterproof membrane behind the panels and seal the joints. The panel itself will not fail from water absorption.</p><h2>What it means for interiors</h2><p>Wet areas (bathrooms, kitchens) need sealing. Dry areas need nothing.</p><h2>Comparison with other materials</h2><p>Natural stone: 0.5-5%. Ceramic tile: 0.5-3%. Flexible stone: 11.3%. Higher absorption is the trade-off for flexibility.</p><h2>FAQ</h2><p>Q: Does it swell? A: No — the mineral structure is dimensionally stable. Q: Is it waterproof? A: No, but it is water-resistant with the right system.</p>"
+    },
+    {
+      "id": "jg-t-311-2011-flexibility-test",
+      "category": "technology",
+      "title": "JG/T 311-2011 Flexibility Test: The 200 mm Mandrel",
+      "date": "2026-11-28",
+      "summary": "Flexibility is the defining property of flexible stone. This article explains the JG/T 311-2011 test, the 200 mm mandrel requirement, and why it matters for curved surfaces.",
+      "body": "<h2>The standard</h2><p>JG/T 311-2011 is the Chinese standard for flexible stone (soft porcelain). Table 2 specifies the flexibility requirement.</p><h2>The test method</h2><p>A 250×50×2.5 mm specimen is bent around a 200 mm diameter mandrel. The requirement: no cracking, no delamination.</p><h2>The result</h2><p>Pass — no cracking at 200 mm mandrel. The panel can bend around a 200 mm radius.</p><h2>Why it matters</h2><p>Curved columns, arches, and irregular surfaces are common in architecture. A rigid material cannot follow these curves; flexible stone can.</p><h2>The bending radius</h2><p>Our panels bend to ≤20 mm radius for the thinnest products, and 200 mm for the standard 2.5-3 mm products.</p><h2>Application guidance</h2><p>For columns and arches with radius <200 mm, use 2.5 mm thickness and heat-assisted bending.</p><h2>FAQ</h2><p>Q: Can it bend 90°? A: Yes, with a 2.5 mm panel and heat. Q: Does bending weaken it? A: No, the composite structure remains intact.</p>"
+    },
+    {
+      "id": "gb-t-4085-2015-dimensional-stability",
+      "category": "technology",
+      "title": "GB/T 4085-2015 Dimensional Stability: 0.06% Under Heat",
+      "date": "2026-11-28",
+      "summary": "Dimensional stability determines whether a panel expands or contracts under heat. This article explains the GB/T 4085-2015 test, the 0.06%/0.03% result, and why it matters.",
+      "body": "<h2>The standard</h2><p>GB/T 4085-2015 is the Chinese standard for semi-rigid wall coverings — including flexible stone. Table 5 specifies the dimensional stability requirement.</p><h2>The test method</h2><p>Samples are conditioned at 80°C for 6 hours, then cooled at 23°C/50% RH for 24 hours. The dimensional change in X and Y directions is measured.</p><h2>The result</h2><p>X direction: 0.06%. Y direction: 0.03%. The requirement is ≤0.25%.</p><h2>Why it matters</h2><p>High dimensional change causes panel edges to lift, joints to open, and the facade to warp. 0.06% is well within the safe range.</p><h2>What causes dimensional change</h2><p>Thermal expansion, moisture absorption, and curing. Our low result is due to the stable mineral structure.</p><h2>Application guidance</h2><p>For exterior facades with large temperature swings, leave 3-5 mm expansion gaps at the perimeter.</p><h2>FAQ</h2><p>Q: Is 0.06% good? A: Yes — 4x better than the standard requires. Q: Does it expand in summer? A: Minimally.</p>"
+    },
+    {
+      "id": "gb-t-4085-2015-residual-indentation",
+      "category": "technology",
+      "title": "GB/T 4085-2015 Residual Indentation: The 0.17 mm Result",
+      "date": "2026-11-28",
+      "summary": "Residual indentation measures how much a panel deforms under point load. This article explains the test, the 0.17 mm result, and what it means for impact resistance.",
+      "body": "<h2>The standard</h2><p>GB/T 4085-2015, Section 6.9. The test measures permanent deformation after a load is applied and removed.</p><h2>The test method</h2><p>A 60×60×2 mm specimen is loaded with a 6.35 mm diameter indenter, then the permanent deformation is measured.</p><h2>The result</h2><p>0.17 mm. The requirement is 0.15 < Ir ≤ 0.40 mm — our result passes comfortably within this range.</p><h2>Why it matters</h2><p>High indentation means the panel dents under impact. Low indentation means it resists point loads.</p><h2>Application guidance</h2><p>For high-traffic areas (corridors, lobbies), use 5 mm thickness for better impact resistance.</p><h2>FAQ</h2><p>Q: Is 0.17 mm good? A: Yes — it passes the standard. Q: Does it dent from furniture? A: Only under heavy point loads.</p>"
+    },
+    {
+      "id": "gb-t-9780-2013-dirt-pickup",
+      "category": "technology",
+      "title": "GB/T 9780-2013 Dirt Pickup Resistance: The 12% Result",
+      "date": "2026-11-28",
+      "summary": "Dirt pickup resistance determines how much a facade attracts and retains dirt. This article explains the GB/T 9780-2013 test, the 12% result, and how to keep a facade clean.",
+      "body": "<h2>The standard</h2><p>GB/T 9780-2013 is the Chinese standard for dirt pickup resistance of architectural coatings. Section 5.4 is the test method.</p><h2>The test method</h2><p>The surface reflectance is measured before and after exposure to a standard dirt mixture. The dirt pickup is calculated as a percentage.</p><h2>The result</h2><p>12% (exterior). Lower is better. 12% means the facade retains relatively little dirt.</p><h2>Why it matters</h2><p>High dirt pickup means the facade looks dirty quickly, requiring frequent cleaning. Low dirt pickup means it stays clean longer.</p><h2>Cleaning guidance</h2><p>Annual cleaning with pH-neutral detergent in normal conditions; every 6 months in polluted or coastal areas.</p><h2>FAQ</h2><p>Q: Is 12% good? A: Yes — below 15% is considered good. Q: Does it self-clean? A: Rain removes loose dirt; heavy soiling needs cleaning.</p>"
+    },
+    {
+      "id": "jg-t-24-2018-artificial-weathering",
+      "category": "technology",
+      "title": "JG/T 24-2018 & GB/T 1865 Artificial Weathering: 1,500 Hours",
+      "date": "2026-11-28",
+      "summary": "Artificial weathering simulates years of outdoor exposure in weeks. This article explains the JG/T 24-2018 and GB/T 1865 tests, the 1,500-hour result, and the Delta-E measurement.",
+      "body": "<h2>The standards</h2><p>JG/T 24-2018 (Chinese standard for architectural coatings) and GB/T 1865-2009 (paints and varnishes — artificial weathering).</p><h2>The test method</h2><p>Samples are exposed to UV radiation, temperature cycles, and moisture in a weathering chamber. The exposure period is 1,500 hours.</p><h2>The result</h2><p>Pass — no chalking, no cracking, Delta-E ≤2. Delta-E ≤2 is below the threshold of visible colour change.</p><h2>What 1,500 hours means</h2><p>Approximately 5-7 years of outdoor exposure, depending on the climate.</p><h2>Why it matters</h2><p>UV is the main cause of fading and chalking. 1,500 hours of testing proves the coating's durability.</p><h2>Related tests</h2><p>GB/T 1766-2008 (rating of defects), GB/T 250-2008 (grey scale for colour change).</p><h2>FAQ</h2><p>Q: Does it fade after 5 years? A: No — Delta-E ≤2 after 1,500h. Q: Can I get 3,000h data? A: On request.</p>"
+    },
+    {
+      "id": "jg-t-25-2017-temperature-change",
+      "category": "technology",
+      "title": "JG/T 25-2017 Temperature Change Resistance: The Freeze-Thaw Test",
+      "date": "2026-11-28",
+      "summary": "Temperature change resistance tests the panel's ability to survive freeze-thaw cycles. This article explains the JG/T 25-2017 test and why it matters for cold climates.",
+      "body": "<h2>The standard</h2><p>JG/T 25-2017 is the Chinese standard for temperature change resistance of architectural coatings. It is the freeze-thaw test for flexible stone.</p><h2>The test method</h2><p>Samples are cycled: immerse in 23°C water for 18h → freeze at -18°C for 3h → dry at 50°C for 3h. The cycle repeats.</p><h2>The result</h2><p>Pass — no powdering, no cracking, no peeling after the required cycles.</p><h2>Why it matters</h2><p>Freeze-thaw is the #1 killer of exterior facades in cold climates. Water expands 9% on freezing, cracking rigid materials.</p><h2>Application guidance</h2><p>For cold climates (-20°C or below), specify the temperature-change-tested product and use a waterproof membrane.</p><h2>FAQ</h2><p>Q: How many cycles? A: Per the standard's requirement, typically 25-50 cycles. Q: Does it crack at -20°C? A: No.</p>"
+    },
+    {
+      "id": "gb-t-10294-2008-thermal-conductivity",
+      "category": "technology",
+      "title": "GB/T 10294-2008 Thermal Conductivity: 0.171 W/(m·K)",
+      "date": "2026-11-28",
+      "summary": "Thermal conductivity determines heat transfer. This article explains the GB/T 10294-2008 test, the 0.171 W/(m·K) result, and what it means for building performance.",
+      "body": "<h2>The standard</h2><p>GB/T 10294-2008 is the Chinese standard for thermal conductivity of building materials — the guarded hot plate method.</p><h2>The test method</h2><p>A 300×299×2.3 mm specimen is placed between hot and cold plates. The heat flow is measured to calculate thermal conductivity.</p><h2>The result</h2><p>0.171 W/(m·K) at a mean temperature of 40°C. Density: ~1,516 kg/m³.</p><h2>What it means</h2><p>Lower is better for insulation. 0.171 is low for a mineral — compare stone (1.7-3.0) and tile (1.0-1.5).</p><h2>Not a substitute for insulation</h2><p>The panel is 3 mm thin, so it is a thermal buffer, not an insulator. Use it as a supplement, not a replacement.</p><h2>Application benefit</h2><p>In hot climates, the low conductivity reduces heat transfer into the wall, lowering interior temperature by 2-4°C.</p><h2>FAQ</h2><p>Q: Does it insulate? A: Marginally — it is a thermal buffer. Q: Is it better than tile? A: Yes, 6-10x lower conductivity.</p>"
+    },
+    {
+      "id": "gb-t-29059-2012-surface-density",
+      "category": "technology",
+      "title": "GB/T 29059-2012 Surface Density: 3.96 kg/m² at 2 mm",
+      "date": "2026-11-28",
+      "summary": "Surface density determines weight and load. This article explains the GB/T 29059-2012 test, the 3.96 kg/m² result, and why weight is the biggest advantage.",
+      "body": "<h2>The standard</h2><p>GB/T 29059-2012 is the Chinese standard for flexible stone (MCM). Section 7.4 is the surface density test.</p><h2>The test method</h2><p>A 100×100×2 mm specimen is weighed. Surface density = mass / area.</p><h2>The result</h2><p>3.96 kg/m² at 2 mm thickness. At 3 mm: ~5.79 kg/m². At 5 mm: ~8.6 kg/m².</p><h2>Comparison</h2><p>Natural stone: 30-60 kg/m². Ceramic tile: 20-30 kg/m². Flexible stone: 4.2-8.6 kg/m².</p><h2>Why it matters</h2><p>Weight determines crane, scaffolding, structural reinforcement, and shipping cost. 5-10x lighter changes everything.</p><h2>Application benefit</h2><p>No crane for most buildings. Rope access possible. 6-8x more square metres per container.</p><h2>FAQ</h2><p>Q: Is lighter better? A: For renovation and high-rise, yes. Q: Does light weight mean weak? A: No — strength comes from the composite.</p>"
+    },
+    {
+      "id": "gb-6566-2010-radioactivity",
+      "category": "technology",
+      "title": "GB 6566-2010 Radioactivity: Class A and the IRa Index",
+      "date": "2026-11-28",
+      "summary": "Radioactivity is a concern for natural stone. This article explains the GB 6566-2010 test, the Ra/Th/K results, and the Class A classification.",
+      "body": "<h2>The standard</h2><p>GB 6566-2010 is the Chinese standard for radioactivity limits in building materials. It classifies materials into A, B, C.</p><h2>The test method</h2><p>The specific activity of Ra-226, Th-232, and K-40 is measured. The internal exposure index (IRa) and external index (Ir) are calculated.</p><h2>The result</h2><p>Ra-226: 2.73 Bq/kg. Th-232: 6.17 Bq/kg. K-40: 12.87 Bq/kg. IRa <0.1, Ir <0.1.</p><h2>What Class A means</h2><p>Class A (IRa ≤1.0 and Ir ≤1.3) has no restriction on use, including interiors and children's rooms.</p><h2>Comparison with granite</h2><p>Granite can reach IRa 0.5-0.9. Our flexible stone is <0.1 — an order of magnitude lower.</p><h2>FAQ</h2><p>Q: Is it safe for a bedroom? A: Yes, Class A has no restriction. Q: Is it safer than granite? A: Yes, by an order of magnitude.</p>"
+    },
+    {
+      "id": "iso-21702-2019-antiviral-test",
+      "category": "technology",
+      "title": "ISO 21702:2019 Antiviral Test: The 99.93% Result",
+      "date": "2026-11-28",
+      "summary": "Antiviral surfaces are increasingly specified for hospitals and schools. This article explains the ISO 21702:2019 test and the 99.93% result against Influenza A (H1N1).",
+      "body": "<h2>The standard</h2><p>ISO 21702:2019 is the international standard for antiviral activity of plastics and other non-porous surfaces.</p><h2>The test method</h2><p>The surface is inoculated with a virus (Influenza A H1N1, ATCC-VR-1469). After a defined contact time, the surviving virus is measured.</p><h2>The result</h2><p>99.93% antiviral activity rate. Calculation: [(B-C)/B] × 100, where B is the control and C is the treated sample.</p><h2>Why it matters</h2><p>Hospitals, schools, and public spaces benefit from surfaces that reduce viral load.</p><h2>The test lab</h2><p>SGS — report available on request.</p><h2>Application guidance</h2><p>For hospitals and schools, specify the antiviral coating and provide the test report.</p><h2>FAQ</h2><p>Q: Does it kill all viruses? A: It reduces viral activity by 99.93% in the test. Q: How long does it last? A: The coating is durable; re-testing is recommended after 5 years.</p>"
+    },
+    {
+      "id": "antibacterial-rate-test-explained",
+      "category": "technology",
+      "title": "Antibacterial Rate Test: The >99.9% Result Explained",
+      "date": "2026-11-28",
+      "summary": "Antibacterial surfaces are specified for healthcare and food environments. This article explains the test method and the >99.9% result against E. coli and S. aureus.",
+      "body": "<h2>The standard</h2><p>HG/T 3950-2007 (Chinese standard for antibacterial coatings) — the test method for antibacterial rate.</p><h2>The test method</h2><p>The surface is inoculated with bacteria (E. coli, S. aureus). After 24 hours, the surviving bacteria are counted.</p><h2>The result</h2><p>>99.9% antibacterial rate against both E. coli and S. aureus.</p><h2>Why it matters</h2><p>Hospitals, schools, kitchens, and food processing facilities require antibacterial surfaces.</p><h2>The test lab</h2><p>SGS — report available on request.</p><h2>Application guidance</h2><p>For healthcare and food environments, specify the antibacterial coating and provide the test report.</p><h2>FAQ</h2><p>Q: Does it kill all bacteria? A: >99.9% in the test. Q: How long does it last? A: The coating is durable; re-testing is recommended after 5 years.</p>"
+    },
+    {
+      "id": "en-62321-rohs-test",
+      "category": "technology",
+      "title": "EN 62321 RoHS Test: The 10 Restricted Substances",
+      "date": "2026-11-28",
+      "summary": "RoHS restricts hazardous substances in electrical and electronic equipment — but buyers increasingly apply it to building materials. This article explains the EN 62321 test and our ND results.",
+      "body": "<h2>The standard</h2><p>EN 62321 is the European standard for testing RoHS-restricted substances in electrotechnical products.</p><h2>The 10 substances</h2><p>Lead (Pb), mercury (Hg), cadmium (Cd), hexavalent chromium (Cr VI), PBB, PBDE, DEHP, BBP, DBP, DIBP.</p><h2>The test method</h2><p>XRF screening followed by ICP-MS confirmation for any positive results.</p><h2>The result</h2><p>All 10 substances: ND (not detected) — below the RoHS limits.</p><h2>Why it matters</h2><p>Buyers increasingly require RoHS compliance for building materials, especially in the EU and for projects with green certification.</p><h2>The test lab</h2><p>SGS — report GZIN2506002405PL01 available on request.</p><h2>FAQ</h2><p>Q: Is flexible stone a RoHS product? A: Not by definition, but we test to the standard on request. Q: Are the results ND? A: Yes, all 10 substances.</p>"
+    },
+    {
+      "id": "svhc-screening-explained",
+      "category": "technology",
+      "title": "SVHC Screening: The EU Candidate List Test",
+      "date": "2026-11-28",
+      "summary": "SVHC (Substances of Very High Concern) screening is required for EU market access. This article explains the test, the candidate list, and our results.",
+      "body": "<h2>What SVHC is</h2><p>SVHC is the EU's list of substances of very high concern (carcinogenic, mutagenic, toxic to reproduction, or persistent). The list is maintained by ECHA.</p><h2>The requirement</h2><p>If a product contains >0.1% SVHC, the supplier must declare it. This applies to all products sold in the EU.</p><h2>The test method</h2><p>Screening against the ECHA Candidate List (updated periodically). Analysis by GC-MS and ICP-MS.</p><h2>The result</h2><p>No SVHC above the 0.1% threshold. Report GZIN2610002193CM01 available on request.</p><h2>Why it matters</h2><p>EU buyers require SVHC declarations. Without it, the product cannot be sold in the EU.</p><h2>Application guidance</h2><p>For EU projects, provide the SVHC screening report and a declaration of conformity.</p><h2>FAQ</h2><p>Q: Is flexible stone SVHC-free? A: No SVHC above 0.1% in our test. Q: How often should it be re-tested? A: When the ECHA list updates.</p>"
+    },
+    {
+      "id": "safety-data-sheet-sds-explained",
+      "category": "technology",
+      "title": "Safety Data Sheet (SDS): What It Tells You",
+      "date": "2026-11-28",
+      "summary": "An SDS is required for any chemical product. This article explains the 16 sections of the SDS, our non-hazardous classification, and why buyers should request it.",
+      "body": "<h2>What an SDS is</h2><p>A Safety Data Sheet is a 16-section document that describes the hazards, handling, storage, and emergency measures for a chemical product.</p><h2>The 16 sections</h2><p>Identification, hazards, composition, first aid, firefighting, accidental release, handling/storage, exposure controls, physical properties, stability, toxicology, ecology, disposal, transport, regulatory, revision.</p><h2>Our classification</h2><p>Non-hazardous under GHS. Not classified as dangerous goods for transport.</p><h2>The standards</h2><p>GB/T 16483-2008 and GB/T 17519-2013 (Chinese SDS standards).</p><h2>Why buyers need it</h2><p>Customs, logistics, and site safety require the SDS. Without it, shipment may be refused.</p><h2>Application guidance</h2><p>Request the SDS before shipment. It is required for sea freight and for site safety induction.</p><h2>FAQ</h2><p>Q: Is flexible stone dangerous goods? A: No — non-hazardous. Q: Do I need an SDS to import? A: Yes, for customs and logistics.</p>"
+    },
+    {
+      "id": "ce-marking-en-15102",
+      "category": "technology",
+      "title": "CE Marking Under EN 15102: What It Means for Flexible Stone",
+      "date": "2026-11-28",
+      "summary": "CE marking is required for wall coverings sold in the EU. This article explains EN 15102, the Declaration of Performance, and the AVCP system.",
+      "body": "<h2>What EN 15102 is</h2><p>EN 15102 is the European standard for decorative wall coverings. It covers the performance characteristics and the CE marking requirements.</p><h2>The performance characteristics</h2><p>Reaction to fire, release of dangerous substances, water vapour permeability, and dimensional stability.</p><h2>The Declaration of Performance (DoP)</h2><p>A legal document that states the product's performance against the EN 15102 characteristics.</p><h2>The AVCP system</h2><p>Assessment and Verification of Constancy of Performance — the factory production control system required for CE marking.</p><h2>Our status</h2><p>CE marking support available, with A2-s1,d0 fire classification and DoP documentation.</p><h2>Application guidance</h2><p>For EU projects, request the DoP and the CE marking. The importer is responsible for the CE mark.</p><h2>FAQ</h2><p>Q: Is our product CE marked? A: CE marking support is available. Q: Who is responsible for CE marking? A: The EU importer.</p>"
+    },
+    {
+      "id": "iso-9001-14001-45001-explained",
+      "category": "technology",
+      "title": "ISO 9001, 14001, 45001: What the Three Certificates Mean",
+      "date": "2026-11-28",
+      "summary": "Three ISO certificates cover quality, environment, and safety. This article explains what each covers, what they prove, and why buyers ask for them.",
+      "body": "<h2>ISO 9001: Quality management</h2><p>Covers the quality management system: design, production, inspection, and customer satisfaction.</p><h2>ISO 14001: Environmental management</h2><p>Covers the environmental management system: waste, emissions, energy, and compliance.</p><h2>ISO 45001: Occupational health and safety</h2><p>Covers the safety management system: hazard identification, risk control, and incident management.</p><h2>What they prove</h2><p>A certified management system — not a product quality guarantee. The product quality is proven by test reports.</p><h2>Why buyers ask</h2><p>Large projects and government procurement often require ISO certification as a supplier qualification.</p><h2>Our status</h2><p>ISO 9001, ISO 14001, ISO 45001 certified. Certificates available on request.</p><h2>FAQ</h2><p>Q: Do ISO certificates guarantee quality? A: They guarantee a management system, not a specific product. Q: Are they required? A: For many large projects, yes.</p>"
+    },
+    {
+      "id": "installation-step-1-substrate-survey",
+      "category": "installation",
+      "title": "Step 1: Substrate Survey Before Flexible Stone Installation",
+      "date": "2026-11-28",
+      "summary": "The substrate survey is the foundation of a successful installation. This guide covers what to check, the tools, and the pass/fail criteria before any adhesive is applied.",
+      "body": "<h2>Why survey first</h2><p>80% of installation failures trace back to substrate problems that were visible before installation. A 30-minute survey saves weeks of rework.</p><h2>What to check</h2><p>Flatness (2m straightedge), moisture (<10%), strength (no dusting), cleanliness (no oil/wax), and hollowing (tap test).</p><h2>The tools</h2><p>2m straightedge, feeler gauge, moisture meter, tap hammer, and a camera for documentation.</p><h2>The pass criteria</h2><p>Flatness ≤3mm/2m (exterior), ≤2mm/2m (interior). Moisture <10%. No hollowing >20%. No dusting.</p><h2>What if it fails</h2><p>Levelling compound for flatness, waterproofing for moisture, primer for dusting, and removal for hollow areas.</p><h2>Documentation</h2><p>Photograph the substrate, record the readings, and get the main contractor to sign the survey report.</p>"
+    },
+    {
+      "id": "installation-step-2-primer-application",
+      "category": "installation",
+      "title": "Step 2: Primer and Interface Agent Application",
+      "date": "2026-11-28",
+      "summary": "The primer bonds the substrate to the adhesive. Applied wrong, the whole installation fails. This guide covers the types, the dilution, the coverage, and the drying time.",
+      "body": "<h2>Why primer matters</h2><p>The primer seals the substrate surface, reduces absorption, and improves adhesive bonding. Without it, the adhesive dries too fast and loses strength.</p><h2>The types</h2><p>Acrylic primer (general), epoxy primer (metal/dense substrates), and cementitious slurry (highly absorbent substrates).</p><h2>The coverage</h2><p>5-8 m²/kg depending on the substrate. A rough substrate needs more.</p><h2>The application</h2><p>Roller or brush, one coat, evenly. Avoid pooling.</p><h2>The drying time</h2><p>2-4 hours at 25°C. Do not apply adhesive until the primer is dry to touch.</p><h2>The common mistake</h2><p>Applying adhesive on wet primer. This dilutes the adhesive and weakens the bond.</p>"
+    },
+    {
+      "id": "installation-step-3-adhesive-mixing",
+      "category": "installation",
+      "title": "Step 3: Adhesive Mixing and Open Time",
+      "date": "2026-11-28",
+      "summary": "Adhesive mixing and open time are the most misunderstood parts of installation. This guide covers the ratio, the mixing method, and the open time.",
+      "body": "<h2>The mixing ratio</h2><p>Follow the manufacturer's ratio exactly. Typically 1 part water to 3-4 parts powder by weight.</p><h2>The mixing method</h2><p>Add powder to water, not water to powder. Mix at low speed (≤500 rpm) for 3-5 minutes to avoid air entrapment.</p><h2>The open time</h2><p>20-30 minutes at 25°C. After this, the adhesive forms a skin and loses bonding strength.</p><h2>The hot-weather adjustment</h2><p>Above 30°C, open time shortens. Mix smaller batches and work faster.</p><h2>The cold-weather adjustment</h2><p>Below 10°C, open time lengthens but curing slows. Use winter-grade adhesive.</p><h2>The common mistake</h2><p>Mixing too much adhesive. If it sits longer than the open time, discard it.</p>"
+    },
+    {
+      "id": "installation-step-4-adhesive-application",
+      "category": "installation",
+      "title": "Step 4: Adhesive Application and Coverage",
+      "date": "2026-11-28",
+      "summary": "Coverage determines whether the panel stays on the wall. This guide covers the notched trowel, the coverage percentage, and the back-buttering method.",
+      "body": "<h2>The notched trowel</h2><p>6mm for interior, 8-10mm for exterior. The tooth depth determines the adhesive ridges.</p><h2>The coverage standard</h2><p>80% minimum for interior, 90% for exterior. Coverage is measured by lifting a panel after pressing.</p><h2>The application method</h2><p>Apply with the flat side of the trowel, then comb with the notched side at 45°.</p><h2>The back-buttering</h2><p>Apply a thin layer to the back of the panel for large panels or uneven substrates. This ensures full contact.</p><h2>The common mistake</h2><p>Applying adhesive in dots instead of ridges. Dots leave air pockets and cause hollowing.</p><h2>The check</h2><p>Press a panel, lift it, and inspect the coverage. If it is below 80%, adjust the trowel.</p>"
+    },
+    {
+      "id": "installation-step-5-panel-positioning",
+      "category": "installation",
+      "title": "Step 5: Panel Positioning and Alignment",
+      "date": "2026-11-28",
+      "summary": "Positioning determines the visual result. This guide covers the layout, the spacers, and the alignment technique.",
+      "body": "<h2>The layout</h2><p>Start from the centre or from a reference line. Never start from a corner — it amplifies errors.</p><h2>The spacers</h2><p>Use 1-3mm spacers to maintain consistent joints. Remove them after the adhesive sets.</p><h2>The alignment</h2><p>Check level and plumb every 2-3 panels. A laser level is faster than a spirit level.</p><h2>The pattern continuity</h2><p>For textured or grain products, align the pattern across panels.</p><h2>The common mistake</h2><p>Installing too fast without checking alignment. Small errors accumulate over 20 panels.</p><h2>The story</h2><p>A 500 m² facade was installed starting from a corner. By the far end, the joint was 15mm off. Restarting from the centre would have prevented it.</p>"
+    },
+    {
+      "id": "installation-step-6-pressing",
+      "category": "installation",
+      "title": "Step 6: Pressing and Seating the Panel",
+      "date": "2026-11-28",
+      "summary": "Pressing removes air pockets and ensures full contact. This guide covers the tools and the technique.",
+      "body": "<h2>The tools</h2><p>Rubber mallet (white rubber), pressure roller, and a flat board for even pressure.</p><h2>The technique</h2><p>Press from the centre outward, working out air pockets. Do not hammer the edges first.</p><h2>The roller</h2><p>For large panels, use a pressure roller to ensure even contact.</p><h2>The check</h2><p>Tap the panel after pressing. A hollow sound means air pockets — press again or remove and reapply.</p><h2>The common mistake</h2><p>Pressing too hard and squeezing out the adhesive. Press until the panel seats, not beyond.</p>"
+    },
+    {
+      "id": "installation-step-7-joint-treatment",
+      "category": "installation",
+      "title": "Step 7: Joint Treatment and Sealing",
+      "date": "2026-11-28",
+      "summary": "Joints are where water enters and where the eye focuses. This guide covers the gap, the sealant, and the finishing.",
+      "body": "<h2>The gap</h2><p>1-2mm for interior, 3-5mm for exterior. The gap accommodates thermal movement.</p><h2>The sealant</h2><p>UV-stable, flexible silicone or polyurethane. For interior, acrylic or silicone.</p><h2>The application</h2><p>Mask the edges, apply the sealant, tool it smooth, remove the tape while wet.</p><h2>The common mistake</h2><p>Using rigid sealant. It cracks when the panels move.</p><h2>The finish</h2><p>For a clean look, use a colour-matched sealant. For a design look, use a contrasting colour.</p>"
+    },
+    {
+      "id": "installation-step-8-cleaning",
+      "category": "installation",
+      "title": "Step 8: Post-Installation Cleaning",
+      "date": "2026-11-28",
+      "summary": "Cleaning after installation removes adhesive residue and protects the surface. This guide covers the method and the products to avoid.",
+      "body": "<h2>The timing</h2><p>Clean before the adhesive fully cures — within 24 hours.</p><h2>The products</h2><p>pH-neutral detergent and clean water. Never use acid or strong alkali.</p><h2>The method</h2><p>Soft sponge or cloth, gentle scrubbing, rinse with clean water.</p><h2>The products to avoid</h2><p>Acid cleaners, bleach, abrasive pads, and solvent-based cleaners.</p><h2>The protection</h2><p>After cleaning, apply a water-repellent sealer for exterior facades.</p>"
+    },
+    {
+      "id": "installation-tools-checklist",
+      "category": "installation",
+      "title": "Flexible Stone Installation Tools Checklist",
+      "date": "2026-11-28",
+      "summary": "A printable checklist of every tool needed for a professional installation, from substrate preparation to final cleaning.",
+      "body": "<h2>Substrate tools</h2><p>Scraper, grinder, moisture meter, 2m straightedge, primer roller.</p><h2>Adhesive tools</h2><p>Notched trowel (6/8/10mm), mixing paddle, drill, bucket, timer.</p><h2>Cutting tools</h2><p>Utility knife, straightedge, angle grinder, jigsaw, hole saw.</p><h2>Fixing tools</h2><p>Rubber mallet, pressure roller, suction cup, spacers, temporary supports.</p><h2>Testing tools</h2><p>Tap hammer, pull-off tester, feeler gauge, water spray kit.</p><h2>Safety equipment</h2><p>Safety goggles, nitrile gloves, dust mask, non-slip boots.</p>"
+    },
+    {
+      "id": "installation-checklist-printable",
+      "category": "installation",
+      "title": "Flexible Stone Installation Checklist (Printable)",
+      "date": "2026-11-28",
+      "summary": "A step-by-step checklist for every installation, from survey to sign-off. Print it and tick each item.",
+      "body": "<h2>Pre-installation</h2><p>☐ Substrate surveyed. ☐ Moisture <10%. ☐ Flatness within tolerance. ☐ Primer applied. ☐ Layout planned.</p><h2>During installation</h2><p>☐ Adhesive mixed correctly. ☐ Open time respected. ☐ Coverage ≥80%. ☐ Panels aligned. ☐ Air pockets removed.</p><h2>Post-installation</h2><p>☐ Joints sealed. ☐ Surface cleaned. ☐ Pull-off test passed. ☐ Hollow areas repaired. ☐ Sign-off obtained.</p><h2>Documentation</h2><p>☐ Substrate survey photos. ☐ Adhesive batch records. ☐ Pull-off test results. ☐ Final acceptance certificate.</p>"
+    },
+    {
+      "id": "installation-curved-wall",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Curved Walls",
+      "date": "2026-11-28",
+      "summary": "Curved walls are where flexible stone outperforms every rigid material. This guide covers the radius, the technique, and the temporary fixing.",
+      "body": "<h2>The radius</h2><p>Standard 2.5-3mm panels bend to 200mm radius. With heat, 20mm radius is possible.</p><h2>The technique</h2><p>Apply adhesive, position the panel, press from the centre outward, and hold with temporary supports.</p><h2>The heat method</h2><p>For tight radii, heat the panel with a heat gun to 60-70°C, then bend. Hold until cool.</p><h2>The supports</h2><p>Use adjustable props or tape to hold the panel until the adhesive sets.</p><h2>The joints</h2><p>Curved surfaces need narrower joints (1-2mm) to follow the curve.</p>"
+    },
+    {
+      "id": "installation-column-wrapping",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Columns",
+      "date": "2026-11-28",
+      "summary": "Column wrapping is the most common curved application. This guide covers the measurement, the cut, and the seam placement.",
+      "body": "<h2>The measurement</h2><p>Measure the circumference and height. Add 10% for overlap.</p><h2>The cut</h2><p>Cut the panel to the circumference plus 20mm overlap. Score the back for tight radii.</p><h2>The seam placement</h2><p>Place the seam on the least visible side (usually the back or the corner).</p><h2>The technique</h2><p>Wrap from one side, press, and overlap the seam. Trim the overlap after the adhesive sets.</p><h2>The finish</h2><p>Seal the seam with a colour-matched sealant or a metal trim.</p>"
+    },
+    {
+      "id": "installation-arch",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Arches",
+      "date": "2026-11-28",
+      "summary": "Arches combine a curve with a tight radius. This guide covers the technique for both interior and exterior arches.",
+      "body": "<h2>The challenge</h2><p>Arches have a tight radius at the top and a wide radius at the sides. The panel must follow both.</p><h2>The technique</h2><p>Cut the panel into segments for tight arches, or use heat to bend a single panel.</p><h2>The segment method</h2><p>Cut 3-5 segments, install each, and seal the joints.</p><h2>The heat method</h2><p>Heat the panel, bend around the arch, and hold until cool.</p><h2>The finish</h2><p>Seal the joints with a colour-matched sealant.</p>"
+    },
+    {
+      "id": "installation-staircase",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Staircases",
+      "date": "2026-11-28",
+      "summary": "Staircases combine walls, ceilings, and tight corners. This guide covers the layout and the technique.",
+      "body": "<h2>The layout</h2><p>Measure the staircase walls and plan the panel layout to minimize cuts.</p><h2>The walls</h2><p>Standard installation on the vertical walls.</p><h2>The underside</h2><p>Flexible stone can be installed on the underside of stairs — lightweight is an advantage here.</p><h2>The corners</h2><p>Use metal trims for the corners between walls and underside.</p>"
+    },
+    {
+      "id": "installation-ceiling",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Ceilings",
+      "date": "2026-11-28",
+      "summary": "Ceilings require mechanical fixing because adhesive alone is not enough. This guide covers the method.",
+      "body": "<h2>The challenge</h2><p>Gravity works against the adhesive. A panel that weighs 5.79 kg/m² needs mechanical support.</p><h2>The method</h2><p>Adhesive plus mechanical fasteners (screws with washers) at the corners and centre.</p><h2>The fasteners</h2><p>Stainless steel screws with plastic washers, countersunk and covered with colour-matched filler.</p><h2>The substrate</h2><p>Solid substrate required — plasterboard ceilings need additional battens.</p><h2>The finish</h2><p>Fill the fastener holes and seal the joints.</p>"
+    },
+    {
+      "id": "installation-bathroom",
+      "category": "installation",
+      "title": "Installing Flexible Stone in Bathrooms",
+      "date": "2026-11-28",
+      "summary": "Bathrooms combine moisture, steam, and frequent cleaning. This guide covers the waterproofing and sealing.",
+      "body": "<h2>The waterproofing</h2><p>A waterproof membrane behind the panels is mandatory in wet areas.</p><h2>The adhesive</h2><p>Polymer-modified cementitious or polyurethane. NOT standard tile adhesive.</p><h2>The sealing</h2><p>Food-safe silicone for joints, water-repellent sealer for the surface.</p><h2>The ventilation</h2><p>Ensure the bathroom is ventilated to prevent mould.</p>"
+    },
+    {
+      "id": "installation-kitchen",
+      "category": "installation",
+      "title": "Installing Flexible Stone in Kitchens",
+      "date": "2026-11-28",
+      "summary": "Kitchens combine heat, grease, and cleaning. This guide covers the placement and the heat protection.",
+      "body": "<h2>The placement</h2><p>Backsplashes, walls, and cabinet fronts. Not countertops or directly behind gas hobs.</p><h2>The heat protection</h2><p>Keep 150mm clearance from gas hobs. Use a heat shield behind electric hobs.</p><h2>The sealing</h2><p>Food-safe silicone for joints, grease-resistant sealer for the surface.</p><h2>The cleaning</h2><p>pH-neutral detergent and a soft cloth. Avoid abrasive cleaners.</p>"
+    },
+    {
+      "id": "installation-exterior-facade",
+      "category": "installation",
+      "title": "Installing Flexible Stone on Exterior Facades",
+      "date": "2026-11-28",
+      "summary": "Exterior facades combine wind, rain, UV, and thermal movement. This guide covers the full exterior system.",
+      "body": "<h2>The system</h2><p>Substrate preparation, waterproof membrane, adhesive, panels, joint sealing, and a drained cavity for high-rise.</p><h2>The wind load</h2><p>Calculate the wind load and add mechanical fasteners for high-rise.</p><h2>The thermal movement</h2><p>3-5mm expansion gaps at the perimeter and every 3-4m.</p><h2>The waterproofing</h2><p>Continuous membrane behind the panels, sealed joints.</p><h2>The acceptance</h2><p>Pull-off test, hollowing test, and water spray test.</p>"
+    },
+    {
+      "id": "installation-high-rise",
+      "category": "installation",
+      "title": "Installing Flexible Stone on High-Rise Buildings",
+      "date": "2026-11-28",
+      "summary": "High-rise installation requires mechanical fixing, rope access, and wind-load engineering. This guide covers the method.",
+      "body": "<h2>The wind load</h2><p>High-rise facades face wind speeds of 150+ km/h. Mechanical fasteners are mandatory.</p><h2>The fastening</h2><p>Adhesive plus mechanical fasteners at the corners and centre of each panel.</p><h2>The access</h2><p>Rope access or suspended platform. No scaffolding for most high-rise work.</p><h2>The safety</h2><p>Wind limits for rope access (usually <38 km/h), fall protection, and a rescue plan.</p>"
+    },
+    {
+      "id": "installation-rope-access",
+      "category": "installation",
+      "title": "Rope Access Installation: The High-Rise Method",
+      "date": "2026-11-28",
+      "summary": "Rope access is the fastest and cheapest way to install flexible stone on high-rise facades. This guide covers the equipment, the method, and the safety.",
+      "body": "<h2>The advantages</h2><p>No scaffolding cost, faster setup, and less disruption. Ideal for occupied buildings.</p><h2>The equipment</h2><p>Rope, harness, descender, backup device, and tool bag.</p><h2>The method</h2><p>Two technicians work from ropes: one installs, one assists from the roof.</p><h2>The safety</h2><p>Certified technicians (IRATA or SPRAT), wind limits, and a rescue plan.</p>"
+    },
+    {
+      "id": "installation-winter",
+      "category": "installation",
+      "title": "Winter Installation: The Cold-Weather Method",
+      "date": "2026-11-28",
+      "summary": "Winter installation requires heating, winter-grade adhesive, and extended curing. This guide covers the method.",
+      "body": "<h2>The temperature limit</h2><p>+5°C minimum for standard adhesive. Below -5°C, no installation.</p><h2>The heating</h2><p>Heated scaffolding enclosures or space heaters to bring the workspace to +10°C.</p><h2>The adhesive</h2><p>Winter-grade adhesive with accelerators. Extended curing (72h).</p><h2>The protection</h2><p>Cover the installed panels to protect from frost.</p>"
+    },
+    {
+      "id": "installation-summer",
+      "category": "installation",
+      "title": "Summer Installation: The Hot-Weather Method",
+      "date": "2026-11-28",
+      "summary": "Summer installation faces shortened open time and rapid curing. This guide covers the adjustments.",
+      "body": "<h2>The challenge</h2><p>Above 30°C, adhesive open time shortens to 10-15 minutes. Above 35°C, it is difficult to work.</p><h2>The adjustments</h2><p>Work in shade, mix smaller batches, and work in smaller sections.</p><h2>The hydration</h2><p>Keep the adhesive covered and the substrate moist (not wet).</p><h2>The timing</h2><p>Start early morning and avoid the midday heat.</p>"
+    },
+    {
+      "id": "installation-rain",
+      "category": "installation",
+      "title": "Rain Protection During Installation",
+      "date": "2026-11-28",
+      "summary": "Rain can ruin a fresh installation. This guide covers the protection and the recovery.",
+      "body": "<h2>The risk</h2><p>Rain dilutes the adhesive and prevents curing. Water on the substrate causes bond failure.</p><h2>The protection</h2><p>Cover the work area with tarps. Stop installation 4 hours before expected rain.</p><h2>The recovery</h2><p>If rain hits a fresh installation, remove the affected panels, clean, and reinstall.</p><h2>The check</h2><p>After rain, check for hollowing and water ingress.</p>"
+    },
+    {
+      "id": "installation-dust",
+      "category": "installation",
+      "title": "Dust Control During Installation",
+      "date": "2026-11-28",
+      "summary": "Dust is the enemy of adhesion. This guide covers the control methods for occupied buildings.",
+      "body": "<h2>The risk</h2><p>Dust on the substrate prevents bonding. Dust in occupied buildings is a health hazard.</p><h2>The control</h2><p>Dust extraction on cutting tools, plastic sheeting for separation, and negative air pressure.</p><h2>The cleaning</h2><p>Vacuum the substrate before priming.</p><h2>The occupied building</h2><p>Seal the work area and use HEPA vacuums.</p>"
+    },
+    {
+      "id": "installation-occupied-building",
+      "category": "installation",
+      "title": "Installation in Occupied Buildings",
+      "date": "2026-11-28",
+      "summary": "Renovation in occupied buildings requires phasing, dust control, and noise management. This guide covers the method.",
+      "body": "<h2>The challenge</h2><p>Tenants or residents are present. Work must be phased, quiet, and clean.</p><h2>The phasing</h2><p>Floor by floor or zone by zone, with clear schedules.</p><h2>The dust control</h2><p>Plastic sheeting, dust extraction, and negative air pressure.</p><h2>The noise</h2><p>Flexible stone installation is quieter than demolition — a major advantage.</p>"
+    },
+    {
+      "id": "installation-phasing",
+      "category": "installation",
+      "title": "Phasing a Large Installation Project",
+      "date": "2026-11-28",
+      "summary": "Large projects need phasing to maintain access and quality. This guide covers the phasing plan.",
+      "body": "<h2>The phasing logic</h2><p>By floor, by zone, or by elevation. Choose based on access and occupancy.</p><h2>The sequence</h2><p>Substrate survey → primer → installation → joint sealing → cleaning → acceptance.</p><h2>The handover</h2><p>Each phase is handed over separately, with its own acceptance.</p>"
+    },
+    {
+      "id": "installation-quality-control",
+      "category": "installation",
+      "title": "Quality Control During Installation",
+      "date": "2026-11-28",
+      "summary": "QC during installation prevents defects from being hidden. This guide covers the checkpoints.",
+      "body": "<h2>The checkpoints</h2><p>Substrate, primer, adhesive coverage, alignment, joint sealing, and final acceptance.</p><h2>The records</h2><p>Photos, test results, and signed checklists for each checkpoint.</p><h2>The corrective action</h2><p>Stop work if a checkpoint fails, correct it, and re-check.</p>"
+    },
+    {
+      "id": "installation-defect-hollowing",
+      "category": "installation",
+      "title": "Fixing Hollowing: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Hollowing is the most common defect. This guide covers the detection and the repair.",
+      "body": "<h2>The detection</h2><p>Tap test with a hammer. Mark hollow areas.</p><h2>The cause</h2><p>Insufficient adhesive coverage, wet substrate, or dust.</p><h2>The repair</h2><p>Inject adhesive through small holes and press. For >30% hollowing, remove and reinstall.</p>"
+    },
+    {
+      "id": "installation-defect-detachment",
+      "category": "installation",
+      "title": "Fixing Detachment: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Detachment is a safety issue. This guide covers the diagnosis and the repair.",
+      "body": "<h2>The diagnosis</h2><p>Check the substrate, the adhesive, and the panel. The failure point tells you the cause.</p><h2>The repair</h2><p>Remove the panel, clean the substrate, reapply adhesive, press, and support.</p><h2>The prevention</h2><p>Substrate check, correct adhesive, and coverage ≥80%.</p>"
+    },
+    {
+      "id": "installation-defect-color",
+      "category": "installation",
+      "title": "Fixing Colour Mismatch: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Colour mismatch is the most visible defect. This guide covers the diagnosis and the resolution.",
+      "body": "<h2>The diagnosis</h2><p>Check the batch numbers. Different batches have different colour.</p><h2>The resolution</h2><p>Blend the panels across the facade, or replace the mismatched batch.</p><h2>The prevention</h2><p>Order one batch per project and pre-layout.</p>"
+    },
+    {
+      "id": "installation-defect-crack",
+      "category": "installation",
+      "title": "Fixing Cracks: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Cracks indicate movement or impact. This guide covers the diagnosis and the repair.",
+      "body": "<h2>The diagnosis</h2><p>Check for substrate movement, thermal expansion, or impact.</p><h2>The repair</h2><p>Small cracks: fill with repair paste. Structural cracks: replace the panel.</p><h2>The prevention</h2><p>Expansion gaps, flexible adhesive, and impact protection.</p>"
+    },
+    {
+      "id": "installation-defect-sealant",
+      "category": "installation",
+      "title": "Fixing Sealant Failure: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Sealant failure leads to water ingress. This guide covers the repair.",
+      "body": "<h2>The diagnosis</h2><p>Check the sealant for cracking, shrinkage, or detachment.</p><h2>The repair</h2><p>Remove the old sealant, clean the joint, and apply new UV-stable sealant.</p><h2>The prevention</h2><p>Use UV-stable sealant and re-seal every 5-8 years.</p>"
+    },
+    {
+      "id": "installation-defect-water",
+      "category": "installation",
+      "title": "Fixing Water Ingress: The Repair Method",
+      "date": "2026-11-28",
+      "summary": "Water ingress is the slow killer. This guide covers the diagnosis and the repair.",
+      "body": "<h2>The diagnosis</h2><p>Locate the entry point — usually a joint or a failed membrane.</p><h2>The repair</h2><p>Seal the entry point, allow the cavity to dry, and reseal.</p><h2>The prevention</h2><p>Continuous waterproof membrane, sealed joints, and a drained cavity.</p>"
+    },
+    {
+      "id": "installation-joint-width",
+      "category": "installation",
+      "title": "Joint Width: How Wide Should the Gap Be?",
+      "date": "2026-11-28",
+      "summary": "Joint width determines thermal movement and appearance. This guide covers the standard widths.",
+      "body": "<h2>The standard</h2><p>1-2mm interior, 3-5mm exterior. High-rise may need 5-8mm.</p><h2>The calculation</h2><p>Joint width ≈ 2 × panel length × thermal expansion coefficient × temperature range.</p><h2>The appearance</h2><p>Narrow joints look cleaner; wide joints accommodate more movement.</p>"
+    },
+    {
+      "id": "installation-spacer",
+      "category": "installation",
+      "title": "Using Spacers for Consistent Joints",
+      "date": "2026-11-28",
+      "summary": "Spacers keep joints consistent. This guide covers the types and the method.",
+      "body": "<h2>The types</h2><p>Plastic spacers (1-5mm), rubber spacers, and cross spacers.</p><h2>The method</h2><p>Insert the spacer between panels, remove after the adhesive sets.</p><h2>The removal</h2><p>Remove before sealing. Left-in spacers cause joint failure.</p>"
+    },
+    {
+      "id": "installation-layout-planning",
+      "category": "installation",
+      "title": "Layout Planning: The Pre-Installation Step",
+      "date": "2026-11-28",
+      "summary": "Layout planning determines the visual result and the waste. This guide covers the method.",
+      "body": "<h2>The goal</h2><p>Minimize cuts, align the pattern, and balance the design.</p><h2>The method</h2><p>Draw the facade to scale, place the panels, and identify the cut positions.</p><h2>The starting point</h2><p>Centre or a reference line, never a corner.</p>"
+    },
+    {
+      "id": "installation-waste-reduction",
+      "category": "installation",
+      "title": "Reducing Waste: The Cutting Plan",
+      "date": "2026-11-28",
+      "summary": "Waste can reach 15% without planning. This guide covers the cutting plan.",
+      "body": "<h2>The waste sources</h2><p>Edge cuts, pattern alignment, and damage.</p><h2>The plan</h2><p>Order 5-10% extra for cuts, plus 2-3% for damage.</p><h2>The optimization</h2><p>Use offcuts for small areas.</p>"
+    },
+    {
+      "id": "installation-material-calculator",
+      "category": "installation",
+      "title": "Material Calculator: How Much Do I Need?",
+      "date": "2026-11-28",
+      "summary": "Calculate the material, adhesive, and accessories for any project. This guide provides the formulas.",
+      "body": "<h2>The panels</h2><p>Area + 10% for cuts and waste.</p><h2>The adhesive</h2><p>4-5 kg/m² for cementitious, 2-3 kg/m² for epoxy.</p><h2>The primer</h2><p>0.15-0.2 kg/m² (5-8 m²/kg).</p><h2>The sealant</h2><p>1 tube per 10-15 linear metres of joint.</p>"
+    },
+    {
+      "id": "installation-labor-cost",
+      "category": "installation",
+      "title": "Installation Labour Cost: What to Expect",
+      "date": "2026-11-28",
+      "summary": "Labour is 20-25% of the project cost. This guide covers the rates and the factors.",
+      "body": "<h2>The rate</h2><p>$25-50/m² depending on the region and complexity.</p><h2>The factors</h2><p>Height, access, substrate condition, and pattern complexity.</p><h2>The crew</h2><p>2-3 installers per 100 m²/day.</p>"
+    },
+    {
+      "id": "installation-time-estimate",
+      "category": "installation",
+      "title": "Installation Time: How Long Does It Take?",
+      "date": "2026-11-28",
+      "summary": "A typical crew installs 80-120 m² per day. This guide covers the time estimate.",
+      "body": "<h2>The rate</h2><p>80-120 m²/day for a 2-3 person crew.</p><h2>The factors</h2><p>Access, substrate, pattern, and weather.</p><h2>The examples</h2><p>200 m² interior: 2-3 days. 1,000 m² exterior: 10-14 days.</p>"
+    },
+    {
+      "id": "installation-supervision",
+      "category": "installation",
+      "title": "Site Supervision: What the Supervisor Checks",
+      "date": "2026-11-28",
+      "summary": "The supervisor is responsible for quality. This guide covers the checkpoints.",
+      "body": "<h2>The checkpoints</h2><p>Substrate, primer, adhesive, alignment, joints, and acceptance.</p><h2>The records</h2><p>Photos, test results, and signed checklists.</p><h2>The authority</h2><p>Stop work if a checkpoint fails.</p>"
+    },
+    {
+      "id": "installation-handover",
+      "category": "installation",
+      "title": "Handover: The Final Acceptance Package",
+      "date": "2026-11-28",
+      "summary": "Handover requires documentation. This guide covers the package.",
+      "body": "<h2>The documents</h2><p>As-built drawings, test reports, maintenance manual, and warranty.</p><h2>The acceptance</h2><p>5-indicator test results, signed by owner and supervisor.</p><h2>The training</h2><p>Train the maintenance team on cleaning and inspection.</p>"
+    },
+    {
+      "id": "installation-warranty",
+      "category": "installation",
+      "title": "Warranty: What Is Covered and What Is Not",
+      "date": "2026-11-28",
+      "summary": "A warranty defines the supplier's responsibility. This guide covers the typical terms.",
+      "body": "<h2>The coverage</h2><p>Material defects: 15 years. Installation defects: 5-10 years.</p><h2>The exclusions</h2><p>Damage from impact, misuse, extreme weather beyond the design, and third-party modifications.</p><h2>The claim process</h2><p>Documentation, photos, and a site inspection.</p>"
+    },
+    {
+      "id": "installation-case-interior",
+      "category": "installation",
+      "title": "Case Study: 200 m² Interior Feature Wall",
+      "date": "2026-11-28",
+      "summary": "A 200 m² interior feature wall in a Seoul office. The timeline, the challenges, and the result.",
+      "body": "<h2>The project</h2><p>200 m² travertine flexible stone on a curved feature wall.</p><h2>The timeline</h2><p>5 days: 1 day substrate, 3 days installation, 1 day joints and cleaning.</p><h2>The challenge</h2><p>The curved wall required 2.5mm panels and heat bending.</p>"
+    },
+    {
+      "id": "installation-case-exterior",
+      "category": "installation",
+      "title": "Case Study: 1,000 m² Exterior Facade",
+      "date": "2026-11-28",
+      "summary": "A 1,000 m² exterior facade in Shenzhen. The timeline, the challenges, and the result.",
+      "body": "<h2>The project</h2><p>1,000 m² slate flexible stone on a 6-storey office building.</p><h2>The timeline</h2><p>14 days: 2 days substrate, 10 days installation, 2 days joints and acceptance.</p><h2>The challenge</h2><p>Wind load required mechanical fasteners at the corners.</p>"
+    },
+    {
+      "id": "installation-case-high-rise",
+      "category": "installation",
+      "title": "Case Study: 8,000 m² High-Rise Facade",
+      "date": "2026-11-28",
+      "summary": "An 8,000 m² high-rise facade in Dubai. The access, the timeline, and the result.",
+      "body": "<h2>The project</h2><p>8,000 m² sand-yellow flexible stone on a 20-storey hotel.</p><h2>The access</h2><p>Rope access, 4 technicians, 8 weeks.</p><h2>The challenge</h2><p>Heat: the panels were installed in shade, and the adhesive was rated for 80°C.</p>"
+    },
+    {
+      "id": "installation-case-renovation",
+      "category": "installation",
+      "title": "Case Study: Renovation Over Old Tile",
+      "date": "2026-11-28",
+      "summary": "A 2,000 m² renovation over old tile in Shanghai. The checks, the timeline, and the result.",
+      "body": "<h2>The project</h2><p>2,000 m² flexible stone over existing tile in a shopping mall.</p><h2>The timeline</h2><p>10 days: 1 day survey, 8 days installation, 1 day acceptance.</p><h2>The advantage</h2><p>No demolition, no dust, and the mall stayed open.</p>"
+    },
+    {
+      "id": "facade-retrofit-diagnosis",
+      "category": "facade-retrofit",
+      "title": "Facade Retrofit Diagnosis: The 6-Step Survey",
+      "date": "2026-11-28",
+      "summary": "Before any facade retrofit, you must diagnose the building. This guide covers the 6-step survey that determines whether direct adhesion, substrate treatment, or system reconstruction is required.",
+      "body": "<h2>Step 1: Visual inspection</h2><p>Document cracks, spalling, staining, and previous repairs. Photograph every elevation.</p><h2>Step 2: Hollowing test</h2><p>Tap-test the existing finish. Map hollow areas. >20% hollow means removal.</p><h2>Step 3: Moisture test</h2><p>Measure substrate moisture with a meter. >10% requires drying.</p><h2>Step 4: Strength test</h2><p>Check the substrate's pull-off strength. <0.3 MPa requires treatment.</p><h2>Step 5: Structural check</h2><p>Check for movement, settlement, or structural cracks. These require engineering review.</p><h2>Step 6: Compliance check</h2><p>Confirm the fire code, heritage status, and any local requirements.</p><h2>The decision</h2><p>Sound substrate: direct adhesion. Local defects: treatment. Widespread failure: reconstruction.</p>"
+    },
+    {
+      "id": "facade-retrofit-path-1-direct",
+      "category": "facade-retrofit",
+      "title": "Path 1: Direct Adhesion Over Sound Substrate",
+      "date": "2026-11-28",
+      "summary": "Direct adhesion is the fastest and cheapest retrofit path. This guide covers the conditions and the method.",
+      "body": "<h2>The conditions</h2><p>Substrate sound (<20% hollow), dry (<10% moisture), clean, and flat (≤3mm/2m).</p><h2>The method</h2><p>Primer, adhesive, panels, joint sealing, acceptance.</p><h2>The advantage</h2><p>No demolition, no waste removal, fastest timeline.</p><h2>The limits</h2><p>Only when the substrate passes all checks.</p>"
+    },
+    {
+      "id": "facade-retrofit-path-2-treatment",
+      "category": "facade-retrofit",
+      "title": "Path 2: Substrate Treatment Plus Adhesion",
+      "date": "2026-11-28",
+      "summary": "When the substrate has local defects, treatment is required before adhesion. This guide covers the method.",
+      "body": "<h2>The conditions</h2><p>Local hollowing (20-40%), local cracks, or surface contamination.</p><h2>The treatment</h2><p>Remove hollow areas, fill cracks, level the surface, and apply primer.</p><h2>The method</h2><p>After treatment, install flexible stone with adhesive.</p><h2>The cost</h2><p>30-50% more than direct adhesion, but 40% less than reconstruction.</p>"
+    },
+    {
+      "id": "facade-retrofit-path-3-reconstruction",
+      "category": "facade-retrofit",
+      "title": "Path 3: System Reconstruction",
+      "date": "2026-11-28",
+      "summary": "When the substrate has widespread failure, reconstruction is the only safe option. This guide covers the method.",
+      "body": "<h2>The conditions</h2><p>>40% hollowing, structural cracks, or failed waterproofing.</p><h2>The method</h2><p>Remove the existing finish, repair the structure, install a new substrate, waterproof, then install flexible stone.</p><h2>The cost</h2><p>50-100% more than direct adhesion, but the only option when the substrate fails.</p>"
+    },
+    {
+      "id": "facade-retrofit-six-modules",
+      "category": "facade-retrofit",
+      "title": "The 6 Modules of a Facade Retrofit System",
+      "date": "2026-11-28",
+      "summary": "A facade retrofit is a system, not a material. This guide covers the 6 modules: substrate, adhesion, panel, joint, waterproofing, and maintenance.",
+      "body": "<h2>Module 1: Substrate</h2><p>Repair, level, and prime the substrate.</p><h2>Module 2: Adhesion</h2><p>Select the adhesive for the substrate and climate.</p><h2>Module 3: Panel</h2><p>Select the series, thickness, and colour.</p><h2>Module 4: Joint</h2><p>Seal the joints with UV-stable sealant.</p><h2>Module 5: Waterproofing</h2><p>Continuous membrane and drained cavity.</p><h2>Module 6: Maintenance</h2><p>Acceptance, cleaning schedule, and warranty.</p>"
+    },
+    {
+      "id": "facade-retrofit-four-matches",
+      "category": "facade-retrofit",
+      "title": "The 4 Matches: Substrate, Climate, Building, Budget",
+      "date": "2026-11-28",
+      "summary": "A facade system must match four dimensions. This guide explains each.",
+      "body": "<h2>Substrate match</h2><p>The adhesive and preparation must match the substrate type and condition.</p><h2>Climate match</h2><p>The panel, coating, and adhesive must match the climate (heat, cold, salt, humidity).</p><h2>Building match</h2><p>The thickness and fixing must match the building height and wind load.</p><h2>Budget match</h2><p>The system must fit the budget without compromising safety.</p>"
+    },
+    {
+      "id": "facade-retrofit-cost-breakdown",
+      "category": "facade-retrofit",
+      "title": "Facade Retrofit Cost: The Full Breakdown",
+      "date": "2026-11-28",
+      "summary": "Understanding the cost structure prevents surprises. This guide breaks down a typical retrofit budget.",
+      "body": "<h2>Material</h2><p>40-50% — panels, adhesive, primer, sealant.</p><h2>Labour</h2><p>20-25% — installation, substrate prep, joints.</p><h2>Access</h2><p>10-15% — scaffolding or rope access.</p><h2>Demolition</h2><p>0-15% — zero for direct adhesion, higher for reconstruction.</p><h2>Contingency</h2><p>5-10% — for unexpected substrate issues.</p>"
+    },
+    {
+      "id": "facade-retrofit-schedule",
+      "category": "facade-retrofit",
+      "title": "Facade Retrofit Schedule: Week by Week",
+      "date": "2026-11-28",
+      "summary": "A retrofit schedule determines whether the building reopens on time. This guide provides a typical schedule.",
+      "body": "<h2>Week 1-2</h2><p>Survey and diagnosis.</p><h2>Week 3-4</h2><p>Material ordering and sample approval.</p><h2>Week 5-6</h2><p>Substrate preparation.</p><h2>Week 7-12</h2><p>Installation.</p><h2>Week 13</h2><p>Joint sealing and cleaning.</p><h2>Week 14</h2><p>Acceptance and handover.</p>"
+    },
+    {
+      "id": "facade-retrofit-scaffolding",
+      "category": "facade-retrofit",
+      "title": "Scaffolding vs Rope Access for Retrofit",
+      "date": "2026-11-28",
+      "summary": "Access is 10-15% of the cost. This guide compares scaffolding and rope access.",
+      "body": "<h2>Scaffolding</h2><p>Traditional, stable, but slow to erect and expensive for high-rise.</p><h2>Rope access</h2><p>Fast, cheap, but requires certified technicians and wind limits.</p><h2>The choice</h2><p>High-rise: rope access. Low-rise: scaffolding.</p><h2>The hybrid</h2><p>Scaffolding for the base, rope access for the upper floors.</p>"
+    },
+    {
+      "id": "facade-retrofit-occupied",
+      "category": "facade-retrofit",
+      "title": "Retrofit in Occupied Buildings: The Phasing Plan",
+      "date": "2026-11-28",
+      "summary": "Occupied buildings require phasing. This guide covers the plan.",
+      "body": "<h2>The phasing</h2><p>Floor by floor or zone by zone.</p><h2>The protection</h2><p>Plastic sheeting, dust extraction, and noise control.</p><h2>The communication</h2><p>Advance notice to occupants and clear schedules.</p>"
+    },
+    {
+      "id": "facade-retrofit-heritage",
+      "category": "facade-retrofit",
+      "title": "Heritage Retrofit: The Approval Process",
+      "date": "2026-11-28",
+      "summary": "Heritage buildings require committee approval. This guide covers the process.",
+      "body": "<h2>The approval</h2><p>Sample submission, mock-up, and committee review.</p><h2>The requirements</h2><p>Reversibility, breathability, and visual fidelity.</p><h2>The timeline</h2><p>2-6 months for approval.</p>"
+    },
+    {
+      "id": "facade-retrofit-school",
+      "category": "facade-retrofit",
+      "title": "School Retrofit: The 2-Month Window",
+      "date": "2026-11-28",
+      "summary": "School retrofits must finish before term starts. This guide covers the schedule.",
+      "body": "<h2>The window</h2><p>6-8 weeks in summer.</p><h2>The method</h2><p>Lightweight installation, no demolition, phased by building.</p><h2>The result</h2><p>8,000 m² in 45 days.</p>"
+    },
+    {
+      "id": "facade-retrofit-hospital",
+      "category": "facade-retrofit",
+      "title": "Hospital Retrofit: Non-Stop Operation",
+      "date": "2026-11-28",
+      "summary": "Hospitals cannot close. This guide covers the phased retrofit.",
+      "body": "<h2>The phasing</h2><p>Department by department.</p><h2>The dust control</h2><p>HEPA vacuums and sealed zones.</p><h2>The result</h2><p>4,000 m² over 6 months with no service interruption.</p>"
+    },
+    {
+      "id": "facade-retrofit-hotel",
+      "category": "facade-retrofit",
+      "title": "Hotel Retrofit: Protecting Revenue",
+      "date": "2026-11-28",
+      "summary": "Hotel retrofits must protect revenue. This guide covers the approach.",
+      "body": "<h2>The phasing</h2><p>Floor by floor.</p><h2>The access</h2><p>Rope access for the facade.</p><h2>The result</h2><p>5,000 m² in 8 weeks with zero guest complaints.</p>"
+    },
+    {
+      "id": "facade-retrofit-office",
+      "category": "facade-retrofit",
+      "title": "Office Retrofit: The Business Continuity Plan",
+      "date": "2026-11-28",
+      "summary": "Office retrofits must maintain business continuity. This guide covers the plan.",
+      "body": "<h2>The phasing</h2><p>Zone by zone, outside business hours.</p><h2>The noise</h2><p>Flexible stone is quieter than demolition.</p><h2>The result</h2><p>Minimal disruption.</p>"
+    },
+    {
+      "id": "facade-retrofit-residential",
+      "category": "facade-retrofit",
+      "title": "Residential Retrofit: Resident Cooperation",
+      "date": "2026-11-28",
+      "summary": "Residential retrofits require resident cooperation. This guide covers the approach.",
+      "body": "<h2>The challenge</h2><p>Residents must approve access and tolerate disruption.</p><h2>The communication</h2><p>Meetings, notices, and a single point of contact.</p><h2>The result</h2><p>Phased installation with resident cooperation.</p>"
+    },
+    {
+      "id": "facade-retrofit-wind-load",
+      "category": "facade-retrofit",
+      "title": "Wind Load Calculation for Retrofit Facades",
+      "date": "2026-11-28",
+      "summary": "Wind load determines the fixing system. This guide covers the calculation.",
+      "body": "<h2>The factors</h2><p>Building height, location, exposure, and shape.</p><h2>The calculation</h2><p>Per ASCE 7 or the local code.</p><h2>The result</h2><p>Determines adhesive vs adhesive + mechanical fasteners.</p>"
+    },
+    {
+      "id": "facade-retrofit-seismic",
+      "category": "facade-retrofit",
+      "title": "Seismic Considerations for Retrofit Facades",
+      "date": "2026-11-28",
+      "summary": "Earthquake zones require lightweight, flexible facades. This guide covers the design.",
+      "body": "<h2>The advantage</h2><p>5.79 kg/m² vs 30-60 for stone — mass is force in an earthquake.</p><h2>The fixing</h2><p>Adhesive plus mechanical fasteners designed for seismic movement.</p><h2>The result</h2><p>No falling debris in a seismic event.</p>"
+    },
+    {
+      "id": "facade-retrofit-fire-compliance",
+      "category": "facade-retrofit",
+      "title": "Fire Compliance for Retrofit Facades",
+      "date": "2026-11-28",
+      "summary": "Fire codes are the first filter for any facade material. This guide covers the requirements.",
+      "body": "<h2>The requirement</h2><p>A2-s1,d0 for high-rise, schools, hospitals.</p><h2>The test</h2><p>GB 8624-2012 or EN 13501-1.</p><h2>The documentation</h2><p>Test report + certificate.</p>"
+    },
+    {
+      "id": "facade-retrofit-epd",
+      "category": "facade-retrofit",
+      "title": "EPD and Green Certification for Retrofit",
+      "date": "2026-11-28",
+      "summary": "Green certification increasingly requires EPDs. This guide covers the pathway.",
+      "body": "<h2>The requirement</h2><p>LEED, BREEAM, GB/T 51129.</p><h2>The data</h2><p>Raw material, energy, transport, end-of-life.</p><h2>The result</h2><p>EPD-ready data package.</p>"
+    },
+    {
+      "id": "facade-retrofit-defects",
+      "category": "facade-retrofit",
+      "title": "Common Retrofit Defects and How to Prevent Them",
+      "date": "2026-11-28",
+      "summary": "Retrofit defects are predictable. This guide covers the 6 most common.",
+      "body": "<h2>Defect 1</h2><p>Hollowing — from insufficient adhesive coverage.</p><h2>Defect 2</h2><p>Detachment — from wet substrate.</p><h2>Defect 3</h2><p>Colour mismatch — from different batches.</p><h2>Defect 4</h2><p>Joint failure — from rigid sealant.</p><h2>Defect 5</h2><p>Water ingress — from missing membrane.</p><h2>Defect 6</h2><p>Cracking — from no expansion gaps.</p>"
+    },
+    {
+      "id": "facade-retrofit-maintenance",
+      "category": "facade-retrofit",
+      "title": "Maintenance Planning After Retrofit",
+      "date": "2026-11-28",
+      "summary": "A retrofit needs a maintenance plan. This guide covers the schedule.",
+      "body": "<h2>The inspection</h2><p>Annual inspection of joints, hollowing, and water ingress.</p><h2>The cleaning</h2><p>Every 1-2 years.</p><h2>The re-sealing</h2><p>Every 5-8 years.</p>"
+    },
+    {
+      "id": "facade-retrofit-warranty",
+      "category": "facade-retrofit",
+      "title": "Retrofit Warranty: What to Expect",
+      "date": "2026-11-28",
+      "summary": "Warranty terms vary. This guide covers the typical coverage.",
+      "body": "<h2>Material</h2><p>15 years.</p><h2>Installation</h2><p>5-10 years.</p><h2>The exclusions</h2><p>Impact, misuse, and extreme weather beyond design.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-shanghai",
+      "category": "facade-retrofit",
+      "title": "Case Study: Shanghai School Retrofit in 45 Days",
+      "date": "2026-11-28",
+      "summary": "A 8,000 m² school retrofit completed in 45 days during the summer holiday.",
+      "body": "<h2>The project</h2><p>8,000 m² over 12 buildings.</p><h2>The timeline</h2><p>45 days.</p><h2>The key</h2><p>No demolition, no crane, phased installation.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-porto",
+      "category": "facade-retrofit",
+      "title": "Case Study: Porto Heritage Building",
+      "date": "2026-11-28",
+      "summary": "A 9,000 m² heritage retrofit in Porto's historic centre.",
+      "body": "<h2>The project</h2><p>9,000 m² over a 1930s limestone building.</p><h2>The challenge</h2><p>Heritage committee approval.</p><h2>The result</h2><p>Approved after the third sample matched.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-moscow",
+      "category": "facade-retrofit",
+      "title": "Case Study: Moscow Office Retrofit",
+      "date": "2026-11-28",
+      "summary": "A 3,800 m² office retrofit in Moscow, installed in winter.",
+      "body": "<h2>The project</h2><p>3,800 m² over a 6-storey office.</p><h2>The challenge</h2><p>-15°C winter installation.</p><h2>The result</h2><p>Heated enclosures, zero failures after 3 winters.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-lagos",
+      "category": "facade-retrofit",
+      "title": "Case Study: Lagos Hotel Retrofit Without Crane",
+      "date": "2026-11-28",
+      "summary": "A 9,000 m² hotel retrofit in Lagos with no crane and the hotel operating.",
+      "body": "<h2>The project</h2><p>9,000 m² over a 9-storey hotel.</p><h2>The challenge</h2><p>No crane, no scaffolding, hotel operating.</p><h2>The result</h2><p>7 weeks, zero guest complaints.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-singapore",
+      "category": "facade-retrofit",
+      "title": "Case Study: Singapore Hospital Retrofit",
+      "date": "2026-11-28",
+      "summary": "A 4,000 m² hospital corridor retrofit over 6 months.",
+      "body": "<h2>The project</h2><p>4,000 m² of corridors.</p><h2>The challenge</h2><p>Hospital operating 24/7.</p><h2>The result</h2><p>Phased by department, no service interruption.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-fiji",
+      "category": "facade-retrofit",
+      "title": "Case Study: Fiji Resort Retrofit",
+      "date": "2026-11-28",
+      "summary": "A 4,200 m² resort retrofit in Fiji's salt environment.",
+      "body": "<h2>The project</h2><p>4,200 m² over a beachfront resort.</p><h2>The challenge</h2><p>Salt spray and humidity.</p><h2>The result</h2><p>4 years, zero maintenance.</p>"
+    },
+    {
+      "id": "facade-retrofit-case-santiago",
+      "category": "facade-retrofit",
+      "title": "Case Study: Santiago School Programme",
+      "date": "2026-11-28",
+      "summary": "A 22,000 m² school retrofit across three regions of Chile.",
+      "body": "<h2>The project</h2><p>22,000 m² over 12 schools.</p><h2>The challenge</h2><p>Seismic zone, Spanish documentation.</p><h2>The result</h2><p>Won on speed: the test report was delivered in 90 minutes.</p>"
+    },
+    {
+      "id": "facade-retrofit-timeline",
+      "category": "facade-retrofit",
+      "title": "Realistic Timeline for a Facade Retrofit",
+      "date": "2026-11-28",
+      "summary": "Timelines are often underestimated. This guide covers the realistic schedule.",
+      "body": "<h2>Survey</h2><p>1-2 weeks.</p><h2>Material</h2><p>3-4 weeks.</p><h2>Installation</h2><p>1-2 weeks per 1,000 m².</p><h2>Total</h2><p>8-16 weeks for a typical project.</p>"
     }
   ]
 }
