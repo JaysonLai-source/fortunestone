@@ -491,7 +491,7 @@ def footer_html(lang):
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h3>{org_name}</h3><p>{cfg['footer_about']}</p></div>
+      <div class="footer-col"><h3>{org_name}</h3><p>{cfg['footer_about']}</p><p style="margin-top:12px"><a href="https://www.facebook.com/FortuneFlexibleStone" target="_blank" rel="noopener" style="display:inline-block;margin-right:14px">Facebook</a></p></div>
       <div class="footer-col"><h3>{cfg['footer_quick']}</h3><a href="products">{cfg['nav'][1][0]}</a><a href="applications">{cfg['nav'][3][0]}</a><a href="projects">{cfg['nav'][4][0]}</a><a href="factory">{cfg['nav'][5][0]}</a></div>
       <div class="footer-col"><h3>{cfg['footer_res']}</h3><a href="resources">{cfg['nav'][7][0]}</a><a href="certificates">{cfg['nav'][2][0]}</a><a href="news">{cfg['nav'][6][0]}</a><a href="faq">{cfg['nav'][8][0]}</a><a href="about">{cfg['about_label']}</a><a href="privacy">{cfg['privacy_label']}</a></div>
       <div class="footer-col"><h3>{cfg['footer_contact']}</h3><p>📧 jaysonlai@fortuneflexiblestone.com<br>📱 +86 13927320985<br>🏭 {ADDRESS_EN}<br>Opening Hours: Mon-Sat 08:00-18:00 (GMT+8)</p></div>
@@ -735,7 +735,7 @@ def about_page(lang):
              "about": {"@id": BASE + "/#organization"}},
             {"@type": ["Organization", "Manufacturer"], "@id": BASE + "/#organization", "name": org_name,
              "url": BASE, "foundingDate": "2019",
-             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn"],
+             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn", "https://www.facebook.com/FortuneFlexibleStone"],
              "slogan": "Lightweight flexible stone (MCM) for global architecture",
              "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",
                             "facade renovation", "flexible stone installation", "fire-rated wall panels",

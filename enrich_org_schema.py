@@ -20,7 +20,7 @@ LANGS = ["en", "zh", "ru", "ko", "fr", "es", "ar"]
 
 EXTRA = {
     "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
-    "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn"],
+    "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn", "https://www.facebook.com/FortuneFlexibleStone"],
     "foundingDate": "2019",
     "slogan": "Lightweight flexible stone (MCM) for global architecture",
     "knowsAbout": ["flexible stone", "MCM flexible stone", "modified clay material", "facade cladding",

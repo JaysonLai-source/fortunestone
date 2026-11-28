@@ -258,7 +258,7 @@ def gen_index(lang):
              "email": "jaysonlai@fortuneflexiblestone.com", "telephone": "+8613927320985",
              "description": "Professional MCM flexible stone manufacturer. Factory direct supply of flexible stone veneer, soft stone wall panels, certified quality (ISO/CE/SGS), global shipping.",
              "address": {"@type": "PostalAddress", "streetAddress": "Group Xiaodenglong, Daxiang, Xinwu and Yanggou, Licun Village, Luoyang Subdistrict, Boluo County", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "postalCode": "516100", "addressCountry": "CN"},
-             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn"],
+             "sameAs": ["https://gdfortunestone.en.alibaba.com", "https://wa.me/8613927320985", "https://www.fortuneflexiblestone.cn", "https://www.facebook.com/FortuneFlexibleStone"],
              "foundingDate": "2019",
              "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 60},
              "floorSize": {"@type": "QuantitativeValue", "value": 20000, "unitCode": "MTK"},
