@@ -688,3 +688,94 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
   .nav-links .dropdown{display:block;position:static;transform:none;box-shadow:none;border:none;background:transparent;padding:2px 0 4px 16px;min-width:0}
   .nav-links .dropdown a{padding:6px 0;font-size:0.85rem;color:#718096}
 }
+
+/* ═══════════════════════════════════════════════════════════
+   ARTICLE TYPOGRAPHY — readable, balanced, well-spaced
+   ═══════════════════════════════════════════════════════════ */
+.article-body{
+  font-size:1.05rem;
+  line-height:1.9;
+  color:#2D3748;
+  letter-spacing:0.005em;
+}
+.article-body > p{margin:0 0 1.35em}
+.article-body > p:first-of-type{font-size:1.1rem;color:#1A1D20}
+.article-body h2{
+  font-size:1.55rem;
+  line-height:1.35;
+  font-weight:700;
+  color:#1A1D20;
+  margin:2.6em 0 0.9em;
+  padding-bottom:0.4em;
+  border-bottom:2px solid #E5E7EB;
+}
+.article-body h3{
+  font-size:1.2rem;
+  line-height:1.45;
+  font-weight:700;
+  color:#1A1D20;
+  margin:2em 0 0.7em;
+}
+.article-body h4{
+  font-size:1.05rem;
+  font-weight:700;
+  color:#1A1D20;
+  margin:1.6em 0 0.5em;
+}
+.article-body ul,.article-body ol{
+  margin:0 0 1.35em;
+  padding-left:1.6em;
+}
+.article-body li{margin-bottom:0.55em;line-height:1.8}
+.article-body blockquote{
+  margin:1.6em 0;
+  padding:16px 22px;
+  background:#F8FAFC;
+  border-left:4px solid #00A0E9;
+  border-radius:0 8px 8px 0;
+  color:#4A5568;
+}
+.article-body strong{color:#1A1D20;font-weight:700}
+/* ── Tables: full gridlines ── */
+.article-body table{
+  width:100%;
+  border-collapse:collapse;
+  margin:1.8em 0;
+  font-size:0.95rem;
+  line-height:1.65;
+  background:#FFF;
+  border:1px solid #CBD5E0;
+  border-radius:8px;
+  overflow:hidden;
+}
+.article-body thead{background:#1A1D20}
+.article-body th{
+  padding:13px 16px;
+  text-align:left;
+  font-weight:700;
+  font-size:0.92rem;
+  color:#FFF;
+  background:#1A1D20;
+  border:1px solid #4A5568;
+  white-space:nowrap;
+}
+.article-body td{
+  padding:12px 16px;
+  border:1px solid #CBD5E0;
+  color:#2D3748;
+  vertical-align:top;
+}
+.article-body tbody tr:nth-child(even){background:#F7FAFC}
+.article-body tbody tr:hover{background:#EDF2F7}
+.article-body td:first-child{font-weight:600;color:#1A1D20}
+/* ── Mobile: wider side padding ── */
+@media(max-width:768px){
+  .article-body{font-size:1rem;line-height:1.85}
+  .article-body h2{font-size:1.35rem}
+  .article-body h3{font-size:1.12rem}
+  .article-body table{font-size:0.88rem}
+  .article-body th,.article-body td{padding:9px 11px}
+}
+/* ── Article container: comfortable reading width + padding ── */
+.article-wrap{max-width:820px;margin:0 auto;padding:0 32px}
+@media(max-width:768px){.article-wrap{padding:0 20px}}
