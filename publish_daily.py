@@ -40,10 +40,18 @@ subprocess.run([PY, "normalize_urls.py"], cwd=str(ROOT), check=False)
 
 # 2. deploy
 deploy = ROOT / "_deploy"
-if deploy.exists():
-    import shutil
-    shutil.rmtree(deploy, ignore_errors=True)
-deploy.mkdir()
+import shutil, time
+for _attempt in range(5):
+    if deploy.exists():
+        shutil.rmtree(deploy, ignore_errors=True)
+    if not deploy.exists():
+        break
+    time.sleep(1.5)
+try:
+    deploy.mkdir(exist_ok=True)
+except OSError as e:
+    print("WARNING: could not reset _deploy:", e)
+    deploy.mkdir(parents=True, exist_ok=True)
 subprocess.run([
     "robocopy", str(ROOT), str(deploy), "/E", "/NFL", "/NDL", "/NJH", "/NJS", "/NP",
     "/XD", str(ROOT / ".git"), str(ROOT / ".claude"), str(ROOT / "__pycache__"),
