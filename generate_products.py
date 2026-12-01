@@ -767,7 +767,7 @@ def page_html_fr(p, products):
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 <meta property="og:title" content="{esc(name)} | Panneau mural en pierre flexible – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/{p['image']}">
@@ -908,7 +908,7 @@ def page_html_es(p, products):
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 <meta property="og:title" content="{esc(name)} | Panel de pared de piedra flexible – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/{p['image']}">
@@ -1049,7 +1049,7 @@ def page_html_ar(p, products):
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 <meta property="og:title" content="{esc(name)} | لوح جدران من الحجر المرن – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/{p['image']}">
@@ -1227,7 +1227,7 @@ def page_html(p, products):
 <link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
 <link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=29">
+<link rel="stylesheet" href="../css/style.css?v=30">
 
 <meta property="og:title" content="{esc(p['name'])} | Flexible Stone Wall Panel – Fortune Stone">
 <meta property="og:description" content="{esc(p.get('description', ''))}">
@@ -1392,7 +1392,7 @@ def page_html_zh(p, products):
 <link rel="alternate" hreflang="ru" href="{BASE}/ru/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{BASE}/ko/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 
 <meta property="og:title" content="{esc(name)} | 软瓷墙板 – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
@@ -1558,7 +1558,7 @@ def page_html_ko(p, products):
 <link rel="alternate" hreflang="es" href="{BASE}/es/product/{slug}.html">
 <link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 
 <meta property="og:title" content="{esc(name)} | 플렉시블 스톤 벽재 – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
@@ -1725,7 +1725,7 @@ def page_html_ru(p, products):
 <link rel="alternate" hreflang="ar" href="{BASE}/ar/product/{slug}.html">
 <link rel="alternate" hreflang="ko" href="{ko_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="../../css/style.css?v=29">
+<link rel="stylesheet" href="../../css/style.css?v=30">
 
 <meta property="og:title" content="{esc(name)} | Гибкая каменная стеновая панель – Fortune Stone">
 <meta property="og:description" content="{esc(desc)}">
