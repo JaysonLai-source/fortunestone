@@ -996,3 +996,205 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
   .page-header p{font-size:.98rem;max-width:100%}
   .page-header .breadcrumb{font-size:.82rem}
 }
+/* ═══════════════════════════════════════════════════════════════
+   CARD HOVER: image zoom + light sweep
+   Applies to every card type across the site.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* All cards become the positioning context for the shine layer */
+.product-card,
+.project-card,
+.app-card,
+.adv-card,
+.expo-card,
+.cert-card,
+.blog-card,
+.news-card,
+.resource-card,
+.art-card,
+.hub-card,
+.factory-card{
+  position:relative;
+  isolation:isolate;
+}
+
+/* ── 1. Image zoom on hover ───────────────────────────────────── */
+.product-card img,
+.project-card img,
+.app-card img,
+.adv-card img,
+.expo-card img,
+.cert-card img,
+.blog-card img,
+.news-card img,
+.resource-card img,
+.art-card img,
+.hub-card img,
+.factory-card img{
+  transition:transform .75s cubic-bezier(.22,.61,.36,1);
+  will-change:transform;
+  transform-origin:center center;
+}
+.product-card:hover img,
+.project-card:hover img,
+.app-card:hover img,
+.adv-card:hover img,
+.expo-card:hover img,
+.cert-card:hover img,
+.blog-card:hover img,
+.news-card:hover img,
+.resource-card:hover img,
+.art-card:hover img,
+.hub-card:hover img,
+.factory-card:hover img{
+  transform:scale(1.08);
+}
+
+/* The image wrapper also needs overflow hidden so the zoom doesn't bleed */
+.product-img,
+.project-img,
+.app-img,
+.blog-img,
+.cert-img,
+.news-img,
+.card-img{
+  overflow:hidden;
+}
+
+/* ── 2. Light sweep across the card on hover ──────────────────── */
+.product-card::after,
+.project-card::after,
+.app-card::after,
+.adv-card::after,
+.expo-card::after,
+.cert-card::after,
+.blog-card::after,
+.news-card::after,
+.resource-card::after,
+.art-card::after,
+.hub-card::after,
+.factory-card::after{
+  content:"";
+  position:absolute;
+  top:0;left:0;
+  width:60%;height:100%;
+  background:linear-gradient(
+    105deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,.10) 35%,
+    rgba(255,255,255,.42) 50%,
+    rgba(255,255,255,.10) 65%,
+    rgba(255,255,255,0) 100%
+  );
+  transform:translateX(-180%) skewX(-14deg);
+  transition:transform .9s cubic-bezier(.22,.61,.36,1);
+  pointer-events:none;
+  z-index:3;
+}
+.product-card:hover::after,
+.project-card:hover::after,
+.app-card:hover::after,
+.adv-card:hover::after,
+.expo-card:hover::after,
+.cert-card:hover::after,
+.blog-card:hover::after,
+.news-card:hover::after,
+.resource-card:hover::after,
+.art-card:hover::after,
+.hub-card:hover::after,
+.factory-card:hover::after{
+  transform:translateX(320%) skewX(-14deg);
+}
+
+/* Keep the card's own content above the sweep only where needed */
+.product-info,
+.project-info,
+.app-info,
+.art-card-body,
+.hub-card{
+  position:relative;
+  z-index:4;
+}
+
+/* ── 3. Slightly richer lift on hover (combined with the sweep) ── */
+.product-card,
+.project-card,
+.app-card,
+.adv-card,
+.expo-card,
+.cert-card,
+.blog-card,
+.news-card,
+.resource-card,
+.art-card,
+.hub-card,
+.factory-card{
+  transition:
+    transform .3s cubic-bezier(.22,.61,.36,1),
+    box-shadow .35s cubic-bezier(.22,.61,.36,1),
+    border-color .35s ease;
+}
+.product-card:hover,
+.project-card:hover,
+.app-card:hover,
+.adv-card:hover,
+.expo-card:hover,
+.cert-card:hover,
+.blog-card:hover,
+.news-card:hover,
+.resource-card:hover,
+.art-card:hover,
+.hub-card:hover,
+.factory-card:hover{
+  box-shadow:0 16px 44px rgba(10,37,64,.14), 0 4px 12px rgba(10,37,64,.06);
+  border-color:rgba(0,160,233,.30);
+}
+
+/* ── 4. Respect reduced motion & touch devices ────────────────── */
+@media(prefers-reduced-motion:reduce){
+  .product-card::after,
+  .project-card::after,
+  .app-card::after,
+  .adv-card::after,
+  .expo-card::after,
+  .cert-card::after,
+  .blog-card::after,
+  .news-card::after,
+  .resource-card::after,
+  .art-card::after,
+  .hub-card::after,
+  .factory-card::after{
+    display:none;
+  }
+  .product-card:hover img,
+  .project-card:hover img,
+  .app-card:hover img,
+  .adv-card:hover img,
+  .expo-card:hover img,
+  .cert-card:hover img,
+  .blog-card:hover img,
+  .news-card:hover img,
+  .resource-card:hover img,
+  .art-card:hover img,
+  .hub-card:hover img,
+  .factory-card:hover img{
+    transform:none;
+  }
+}
+
+@media(hover:none){
+  .product-card::after,
+  .project-card::after,
+  .app-card::after,
+  .adv-card::after,
+  .expo-card::after,
+  .cert-card::after,
+  .blog-card::after,
+  .news-card::after,
+  .resource-card::after,
+  .art-card::after,
+  .hub-card::after,
+  .factory-card::after{
+    display:none;
+  }
+}

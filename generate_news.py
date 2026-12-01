@@ -193,7 +193,7 @@ def page_html(item, content_html, series_html=""):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=25">
+<link rel="stylesheet" href="../css/style.css?v=26">
 
 <meta property="og:title" content="{esc(title)} | Fortune Stone News">
 <meta property="og:description" content="{esc(summary)}">

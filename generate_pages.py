@@ -433,7 +433,7 @@ def head_html(lang, title, desc, canon, schema):
 <meta name="keywords" content="{SITE_KEYWORDS[lang]}">
 <link rel="canonical" href="{BASE}{"/" + cfg["dir"] if cfg["dir"] else ""}/{canon}">
 {chr(10).join(alts)}
-<link rel="stylesheet" href="{rel}css/style.css?v=25">
+<link rel="stylesheet" href="{rel}css/style.css?v=26">
 <link rel="alternate" type="application/rss+xml" title="Fortune Stone RSS" href="{BASE}/feed.xml">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
