@@ -1,0 +1,97 @@
+name: Daily Article Publishing
+
+# Publishes any scheduled articles whose date has arrived, rebuilds the site,
+# and deploys to Cloudflare Pages.
+on:
+  schedule:
+    # 09:00 China time (UTC+8) = 01:00 UTC
+    - cron: '0 1 * * *'
+  workflow_dispatch: {}   # allow manual trigger from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Show publish window
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import date, timezone, datetime
+          d = json.load(open('data/resources.json', encoding='utf-8'))
+          today = datetime.now(timezone.utc).astimezone().date().isoformat()
+          live = [a for a in d['articles'] if a.get('date','9999') <= today]
+          sched = [a for a in d['articles'] if a.get('date','9999') > today]
+          print(f"today (runner local): {today}")
+          print(f"live: {len(live)} | scheduled: {len(sched)}")
+          if sched:
+              nxt = min(a['date'] for a in sched)
+              print(f"next batch: {nxt} ({sum(1 for a in sched if a['date']==nxt)} articles)")
+          PY
+
+      - name: Regenerate site (publish gate applied)
+        run: |
+          set -e
+          for s in generate_resources.py generate_pages.py generate_products.py \
+                   generate_news.py generate_static_pages.py generate_faq.py; do
+            if [ -f "$s" ]; then
+              echo "--- $s ---"
+              python "$s" || echo "WARN: $s exited non-zero"
+            fi
+          done
+          python normalize_urls.py || true
+
+      - name: Build deploy folder
+        run: |
+          set -e
+          rm -rf _deploy
+          mkdir -p _deploy
+          rsync -a --delete \
+            --exclude '.git' --exclude '.github' --exclude '.claude' \
+            --exclude '__pycache__' --exclude '_deploy' --exclude '.agents' \
+            --exclude 'news/docx' --exclude '.wrangler' \
+            --exclude 'publish.log' \
+            ./ _deploy/
+          # remove build scripts from the deployed bundle
+          find _deploy -maxdepth 1 -name '*.py' -delete
+          find _deploy -maxdepth 1 -name '*.bat' -delete
+          find _deploy -maxdepth 1 -name '*.jsonc' -delete
+          echo "deploy folder: $(find _deploy -type f | wc -l) files"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy _deploy --project-name=dulizhan --commit-dirty=true
+
+      - name: Commit regenerated HTML back to the repo
+        run: |
+          git config user.name "Fortune Stone Bot"
+          git config user.email "bot@fortuneflexiblestone.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "chore: daily publish $(date -u +%Y-%m-%d)"
+            git push
+          fi
