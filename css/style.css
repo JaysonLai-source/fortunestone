@@ -914,3 +914,85 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
   .page-btn{min-width:38px;height:38px;font-size:.85rem}
   .page-prev,.page-next{padding:0 12px}
 }
+/* ═══════════════════════════════════════════════════════════════
+   PAGE BANNER — stronger typography, higher contrast, more presence
+   Applies to every .page-header banner across the site.
+   ═══════════════════════════════════════════════════════════════ */
+
+.page-header{
+  background:
+    radial-gradient(900px 380px at 50% -10%, rgba(0,160,233,.28), transparent 65%),
+    linear-gradient(180deg, #0A2540 0%, #0D2E4E 100%);
+  color:#FFFFFF;
+  padding:78px 0 72px;
+  text-align:center;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+/* Title — bigger, tighter, with a soft glow */
+.page-header h1,
+.page-header h2{
+  font-size:clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height:1.1;
+  letter-spacing:-0.03em;
+  font-weight:800;
+  color:#FFFFFF;
+  margin:0 0 18px;
+  text-shadow:0 2px 32px rgba(0,0,0,.35);
+}
+
+/* Description — much higher contrast + larger */
+.page-header p{
+  color:rgba(255,255,255,.94);
+  font-size:clamp(1rem, 1.3vw, 1.12rem);
+  line-height:1.7;
+  max-width:720px;
+  margin:0 auto;
+  text-shadow:0 1px 14px rgba(0,0,0,.25);
+}
+
+/* Secondary line (article/category counts) */
+.page-header .hub-total,
+.page-header .page-count,
+.page-header .subtotal{
+  margin-top:16px;
+  font-size:.95rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  color:rgba(255,255,255,.82);
+}
+
+/* Breadcrumb inside the banner must be light, not dark grey */
+.page-header .breadcrumb{
+  padding:22px 0 0;
+  font-size:.88rem;
+  color:rgba(255,255,255,.78);
+}
+.page-header .breadcrumb a{
+  color:#7DD3FC;
+  text-decoration:none;
+  font-weight:600;
+}
+.page-header .breadcrumb a:hover{
+  color:#FFFFFF;
+  text-decoration:underline;
+}
+.page-header .breadcrumb span{
+  color:rgba(255,255,255,.92);
+  font-weight:600;
+}
+
+/* Any inline dark text inside the banner -> light */
+.page-header [style*="color:#4A5568"],
+.page-header .page-sub{
+  color:rgba(255,255,255,.94) !important;
+}
+
+/* ── Mobile ───────────────────────────────────────────────────── */
+@media(max-width:768px){
+  .page-header{padding:56px 0 52px}
+  .page-header h1,
+  .page-header h2{font-size:clamp(1.85rem, 7vw, 2.4rem)}
+  .page-header p{font-size:.98rem;max-width:100%}
+  .page-header .breadcrumb{font-size:.82rem}
+}

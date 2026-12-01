@@ -60,7 +60,7 @@ def _sub_head(title, desc, canon, schema, full_title=None):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=24">
+<link rel="stylesheet" href="../css/style.css?v=25">
 <meta property="og:title" content="{page_title}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/images/logo-icon.png">
@@ -292,7 +292,7 @@ def build_category(cat, articles, page=1):
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(cat.get("h1_en") or cat['name']['en'])}</h1>
-  <p style="max-width:760px;color:#4A5568;margin:0 auto">{esc(cat.get('desc', {}).get('en', ''))}</p>
+  <p style="max-width:760px;margin:0 auto">{esc(cat.get('desc', {}).get('en', ''))}</p>
   {_breadcrumb(cat)}
 </div></section>
 <div class="section"><div class="container">
@@ -346,7 +346,7 @@ def build_hub(lang, cats):
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
-  <p style="max-width:760px;color:#4A5568;margin:0 auto">{esc(sub)}</p>
+  <p style="max-width:760px;margin:0 auto">{esc(sub)}</p>
   <p class="hub-total">{total_articles} articles across {len(cats)} categories</p>
 </div></section>
 <div class="section"><div class="container">
