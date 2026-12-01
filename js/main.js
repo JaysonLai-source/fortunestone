@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
   jobs.forEach(function (j) { io.observe(j.el); });
 })();
 
-/* == GSAP ScrollTrigger reveals (cards only — text uses split-text) == */
+/* == GSAP ScrollTrigger reveals (deeper slide-up + fade) == */
 (function () {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -339,7 +339,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   gsap.registerPlugin(ScrollTrigger);
 
-  var sel = [
+  var cardSel = [
     '.adv-card',
     '.stat-item',
     '.app-card',
@@ -347,20 +347,36 @@ document.addEventListener('DOMContentLoaded', () => {
     '.factory-card',
     '.hub-card',
     '.art-card',
-    '.expo-card'
+    '.expo-card',
+    '.product-card'
   ].join(',');
 
-  gsap.utils.toArray(sel).forEach(function (el) {
+  // Cards: deeper rise + fade + slight scale + soft blur
+  gsap.utils.toArray(cardSel).forEach(function (el) {
     gsap.from(el, {
-      y: 24,
+      y: 64,
       opacity: 0,
-      duration: 0.8,
+      scale: 0.96,
+      filter: 'blur(6px)',
+      duration: 1.05,
       ease: 'power3.out',
-      scrollTrigger: { trigger: el, start: 'top 92%', once: true }
+      clearProps: 'filter,scale',
+      scrollTrigger: { trigger: el, start: 'top 88%', once: true }
     });
   });
 
-  // Subtle parallax on the hero background image only
+  // Larger blocks get a slightly different feel
+  gsap.utils.toArray('.company-text, .company-image, .cta-bar').forEach(function (el) {
+    gsap.from(el, {
+      y: 60,
+      opacity: 0,
+      duration: 1.1,
+      ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+    });
+  });
+
+  // Subtle parallax on the hero background image
   var heroBg = document.querySelector('.hero-bg img');
   if (heroBg) {
     gsap.to(heroBg, {

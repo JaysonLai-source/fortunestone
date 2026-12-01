@@ -507,7 +507,7 @@ def footer_html(lang):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">{cfg['wa_btn']}</a>
 </div>
 
-<script src="{rel}js/gsap.min.js?v=1" defer></script><script src="{rel}js/ScrollTrigger.min.js?v=1" defer></script><script src="{rel}js/lenis.min.js?v=1" defer></script><script src="{rel}js/main.js?v=17" defer></script>
+<script src="{rel}js/gsap.min.js?v=1" defer></script><script src="{rel}js/ScrollTrigger.min.js?v=1" defer></script><script src="{rel}js/lenis.min.js?v=1" defer></script><script src="{rel}js/main.js?v=18" defer></script>
 </body>
 </html>
 """
