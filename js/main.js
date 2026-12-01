@@ -259,3 +259,88 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 })();
+
+/* == Number counter (animates .stat-num when scrolled into view) == */
+(function () {
+  var els = document.querySelectorAll('.stat-num');
+  if (!els.length) return;
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function parse(el) {
+    var raw = (el.textContent || '').trim();
+    // split into prefix + number + suffix, e.g. "7+" -> ["", "7", "+"]
+    var m = raw.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
+    if (!m) return null;
+    var target = parseFloat(m[2].replace(/,/g, ''));
+    if (isNaN(target)) return null;
+    return {
+      prefix: m[1],
+      target: target,
+      suffix: m[3],
+      decimals: (m[2].split('.')[1] || '').length,
+      useComma: m[2].indexOf(',') !== -1
+    };
+  }
+
+  function fmt(val, info) {
+    var s;
+    if (info.decimals > 0) {
+      s = val.toFixed(info.decimals);
+    } else {
+      s = String(Math.round(val));
+    }
+    if (info.useComma) {
+      s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+    return info.prefix + s + info.suffix;
+  }
+
+  function animate(el, info) {
+    var duration = 1600;
+    var start = null;
+    function step(ts) {
+      if (start === null) start = ts;
+      var p = Math.min(1, (ts - start) / duration);
+      // easeOutExpo
+      var eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
+      el.textContent = fmt(info.target * eased, info);
+      if (p < 1) requestAnimationFrame(step);
+      else el.textContent = fmt(info.target, info);
+    }
+    requestAnimationFrame(step);
+  }
+
+  els.forEach(function (el) {
+    var info = parse(el);
+    if (!info) return;
+    if (reduce) {
+      el.textContent = fmt(info.target, info);
+      return;
+    }
+    el.textContent = fmt(0, info);
+    el.setAttribute('data-counted', '0');
+  });
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function (el) {
+      var info = parse(el);
+      if (info) el.textContent = fmt(info.target, info);
+    });
+    return;
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var el = entry.target;
+      if (el.getAttribute('data-counted') === '1') return;
+      el.setAttribute('data-counted', '1');
+      var info = parse(el);
+      if (info) animate(el, info);
+      io.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+
+  els.forEach(function (el) { io.observe(el); });
+})();
