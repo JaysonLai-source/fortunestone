@@ -180,3 +180,38 @@ document.addEventListener('DOMContentLoaded', () => {
   })();
 
 });
+
+/* == Lenis smooth scroll (desktop only, respects reduced motion) == */
+(function () {
+  if (typeof Lenis === 'undefined') return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var touch = window.matchMedia && window.matchMedia('(hover: none)').matches;
+  if (reduce || touch) return;
+
+  var lenis = new Lenis({
+    duration: 1.1,
+    easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
+    smoothWheel: true,
+    wheelMultiplier: 1,
+    touchMultiplier: 1.5,
+    infinite: false
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+  requestAnimationFrame(raf);
+
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href');
+      if (id && id.length > 1) {
+        var el = document.querySelector(id);
+        if (el) { e.preventDefault(); lenis.scrollTo(el, { offset: -80 }); }
+      }
+    });
+  });
+
+  window.__lenis = lenis;
+})();
