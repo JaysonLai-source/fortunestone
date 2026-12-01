@@ -262,15 +262,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /* == Number counter (animates .stat-num when scrolled into view) == */
 (function () {
-  var els = document.querySelectorAll('.stat-num');
+  var els = Array.prototype.slice.call(document.querySelectorAll('.stat-num'));
   if (!els.length) return;
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function parse(el) {
-    var raw = (el.textContent || '').trim();
-    // split into prefix + number + suffix, e.g. "7+" -> ["", "7", "+"]
-    var m = raw.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
+  function parse(raw) {
+    var t = (raw || '').trim();
+    var m = t.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
     if (!m) return null;
     var target = parseFloat(m[2].replace(/,/g, ''));
     if (isNaN(target)) return null;
@@ -284,26 +283,33 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function fmt(val, info) {
-    var s;
-    if (info.decimals > 0) {
-      s = val.toFixed(info.decimals);
-    } else {
-      s = String(Math.round(val));
-    }
-    if (info.useComma) {
-      s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-    }
+    var s = info.decimals > 0 ? val.toFixed(info.decimals) : String(Math.round(val));
+    if (info.useComma) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
     return info.prefix + s + info.suffix;
   }
 
-  function animate(el, info) {
+  // Cache the original target BEFORE we zero the text
+  var jobs = [];
+  els.forEach(function (el) {
+    var info = parse(el.textContent);
+    if (!info) return;
+    jobs.push({ el: el, info: info });
+    if (!reduce) el.textContent = fmt(0, info);
+  });
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    jobs.forEach(function (j) { j.el.textContent = fmt(j.info.target, j.info); });
+    return;
+  }
+
+  function animate(job) {
+    var el = job.el, info = job.info;
     var duration = 1600;
-    var start = null;
+    var startTs = null;
     function step(ts) {
-      if (start === null) start = ts;
-      var p = Math.min(1, (ts - start) / duration);
-      // easeOutExpo
-      var eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
+      if (startTs === null) startTs = ts;
+      var p = Math.min(1, (ts - startTs) / duration);
+      var eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p); // easeOutExpo
       el.textContent = fmt(info.target * eased, info);
       if (p < 1) requestAnimationFrame(step);
       else el.textContent = fmt(info.target, info);
@@ -311,36 +317,16 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(step);
   }
 
-  els.forEach(function (el) {
-    var info = parse(el);
-    if (!info) return;
-    if (reduce) {
-      el.textContent = fmt(info.target, info);
-      return;
-    }
-    el.textContent = fmt(0, info);
-    el.setAttribute('data-counted', '0');
-  });
-
-  if (reduce || !('IntersectionObserver' in window)) {
-    els.forEach(function (el) {
-      var info = parse(el);
-      if (info) el.textContent = fmt(info.target, info);
-    });
-    return;
-  }
-
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (!entry.isIntersecting) return;
-      var el = entry.target;
-      if (el.getAttribute('data-counted') === '1') return;
-      el.setAttribute('data-counted', '1');
-      var info = parse(el);
-      if (info) animate(el, info);
-      io.unobserve(el);
+      var job = jobs.find(function (j) { return j.el === entry.target; });
+      if (!job || job.done) return;
+      job.done = true;
+      animate(job);
+      io.unobserve(entry.target);
     });
-  }, { threshold: 0.4 });
+  }, { threshold: 0.35 });
 
-  els.forEach(function (el) { io.observe(el); });
+  jobs.forEach(function (j) { io.observe(j.el); });
 })();

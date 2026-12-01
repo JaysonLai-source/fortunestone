@@ -285,7 +285,7 @@ def page_html(item, content_html, series_html=""):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
 
-<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=14" defer></script>
+<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=15" defer></script>
 </body>
 </html>
 """

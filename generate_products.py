@@ -853,7 +853,7 @@ def page_html_fr(p, products):
   <p>Réponses rapides sur les produits, prix et échantillons.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Démarrer la discussion &rarr;</a>
 </div>
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -994,7 +994,7 @@ def page_html_es(p, products):
   <p>Respuestas rápidas sobre productos, precios y muestras.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Iniciar chat &rarr;</a>
 </div>
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -1135,7 +1135,7 @@ def page_html_ar(p, products):
   <p>إجابات سريعة حول المنتجات والأسعار والعينات.</p>
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">ابدأ المحادثة &rarr;</a>
 </div>
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -1329,7 +1329,7 @@ def page_html(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
 
-<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=14" defer></script>
+<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -1494,7 +1494,7 @@ def page_html_zh(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">开始聊天 &rarr;</a>
 </div>
 
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -1660,7 +1660,7 @@ def page_html_ko(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">채팅 시작 &rarr;</a>
 </div>
 
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
@@ -1827,7 +1827,7 @@ def page_html_ru(p, products):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Начать чат &rarr;</a>
 </div>
 
-<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=14" defer></script>
+<script src="../../js/lenis.min.js?v=1" defer></script><script src="../../js/main.js?v=15" defer></script>
 {LIGHTBOX}
 </body>
 </html>
