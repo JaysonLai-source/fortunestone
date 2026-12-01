@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}   # allow manual trigger from the Actions tab
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: daily-publish
@@ -84,14 +84,14 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy _deploy --project-name=dulizhan --commit-dirty=true
 
-      - name: Commit regenerated HTML back to the repo
+      - name: Summary
         run: |
-          git config user.name "Fortune Stone Bot"
-          git config user.email "bot@fortuneflexiblestone.com"
-          git add -A
-          if git diff --staged --quiet; then
-            echo "no changes to commit"
-          else
-            git commit -m "chore: daily publish $(date -u +%Y-%m-%d)"
-            git push
-          fi
+          python - <<'PY'
+          import json
+          from datetime import date
+          d = json.load(open('data/resources.json', encoding='utf-8'))
+          today = date.today().isoformat()
+          live = [a for a in d['articles'] if a.get('date','9999') <= today]
+          sched = [a for a in d['articles'] if a.get('date','9999') > today]
+          print(f"published today: {len(live)} articles | still scheduled: {len(sched)}")
+          PY
