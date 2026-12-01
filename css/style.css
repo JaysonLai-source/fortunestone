@@ -1314,33 +1314,6 @@ body::after{
 .product-info,.project-info,.art-card-body,.app-info{padding:24px 24px 22px!important}
 .hub-card{padding:28px 26px 24px!important}
 
-/* ── 5. HAIRLINE DIVIDERS + SMALL LABELS ─────────────────────── */
-.section + .section{border-top:var(--hairline)}
-.page-header{border-bottom:var(--hairline)}
-
-/* small uppercase label */
-.section-label,
-.eyebrow,
-.kicker{
-  display:inline-block;
-  font-size:.72rem!important;
-  font-weight:700;
-  letter-spacing:.16em;
-  text-transform:uppercase;
-  color:#00A0E9;
-  margin-bottom:.7rem;
-}
-/* tighten the section title next to its label */
-.section-label + .section-title,
-.eyebrow + h2{margin-top:.2rem}
-
-/* thin divider utility */
-.hairline{
-  border:0;
-  border-top:var(--hairline);
-  margin:clamp(36px,4vw,56px) 0;
-}
-
 /* ── Micro-polish: link underline offset ─────────────────────── */
 .content a,
 .article-body a{
@@ -1354,3 +1327,6 @@ body::after{
   .product-info,.project-info,.art-card-body,.app-info{padding:18px 18px 16px!important}
   .hub-card{padding:22px 20px 20px!important}
 }
+
+/* Hide the small section labels (removed per request) */
+.section-label{display:none!important}
