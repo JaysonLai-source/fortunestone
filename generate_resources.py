@@ -159,7 +159,93 @@ def _breadcrumb(cat, article=None):
             f'<span>{esc(cat["name"]["en"])}</span></div>')
 
 
-def build_article(article, cat):
+AUTHOR_ID = "jayson-lai"
+AUTHOR_NAME = "Jayson Lai"
+
+# Authoritative external references used across the knowledge base
+EXTERNAL_REFS = [
+    ("SGS — inspection, testing and certification", "https://www.sgs.com/en/services/testing"),
+    ("ISO 9001 — quality management", "https://www.iso.org/iso-9001-quality-management.html"),
+    ("ISO 14001 — environmental management", "https://www.iso.org/iso-14001-environmental-management.html"),
+    ("ISO 45001 — occupational health and safety", "https://www.iso.org/iso-45001-occupational-health-and-safety.html"),
+    ("ISO 13501-1 — European fire classification", "https://www.iso.org/standard/60339.html"),
+    ("ASTM E84 — surface burning characteristics", "https://www.astm.org/e0084-23a.html"),
+    ("NFPA 285 — exterior wall fire propagation", "https://www.nfpa.org/codes-and-standards/nfpa-285-standard-development/285"),
+    ("GB 8624-2012 — Chinese fire classification", "https://openstd.samr.gov.cn/"),
+    ("SCIE / Pubmed — silica and mineral dust research", "https://pubmed.ncbi.nlm.nih.gov/"),
+    ("European Commission — Construction Products Regulation", "https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr_en"),
+]
+
+
+def _byline(article):
+    return (
+        f'<p class="article-byline" style="color:#4A5568;font-size:14px;margin-bottom:6px">'
+        f'By <a href="../author/{AUTHOR_ID}"><strong>{AUTHOR_NAME}</strong></a>, '
+        f'Sales Director &amp; Export Manager &mdash; Fortune Stone</p>'
+        f'<p class="article-updated" style="color:#94A3B8;font-size:13px;margin-bottom:24px">'
+        f'Published {article.get("date", "")}</p>'
+    )
+
+
+def _related_block(article, all_articles, by_sub):
+    """Build ~20 internal links: 12 related + 6 pillar + subcategory peers."""
+    import random
+    pool = []
+    # 1) same subcategory (up to 6)
+    same = [a for a in all_articles if a.get("subcategory") == article.get("subcategory") and a["id"] != article["id"]]
+    pool += same[:6]
+    # 2) same category (up to 4)
+    same_cat = [a for a in all_articles if a["category"] == article["category"] and a["id"] != article["id"] and a not in pool]
+    pool += same_cat[:4]
+    # 3) different category for breadth (2)
+    other = [a for a in all_articles if a["category"] != article["category"] and a not in pool]
+    pool += other[:2]
+
+    items = "".join(f'<li><a href="../resources/{a["id"]}">{esc(a["title"])}</a></li>' for a in pool)
+
+    pillars = [
+        ("complete-guide-flexible-stone-installation", "The Complete Guide to Flexible Stone Installation"),
+        ("complete-guide-facade-retrofit", "The Complete Guide to Facade Retrofit"),
+        ("complete-guide-fire-safety-compliance", "The Complete Guide to Fire Safety and Compliance"),
+        ("complete-guide-cold-climate", "The Complete Guide to Cold Climates"),
+        ("complete-guide-adhesives-substrates", "The Complete Guide to Adhesives and Substrates"),
+        ("complete-guide-over-cladding", "The Complete Guide to Over-Cladding"),
+    ]
+    pil = "".join(f'<li><a href="../resources/{s}">{esc(t)}</a></li>' for s, t in pillars)
+
+    cat_links = "".join(
+        f'<li><a href="../resources/{c}">{esc(n)}</a></li>'
+        for c, n in [
+            ("facade-retrofit", "Facade Retrofit"),
+            ("installation", "Installation"),
+            ("technology", "Technology &amp; Certification"),
+            ("case-studies", "Case Studies"),
+            ("global-markets", "Global Markets"),
+            ("whitepaper", "Engineering Whitepaper"),
+        ]
+    )
+
+    return (
+        f'<h2>Related reading</h2><ul>{items}</ul>'
+        f'<h2>Complete guides</h2><ul>{pil}</ul>'
+        f'<h2>Browse by topic</h2><ul>{cat_links}</ul>'
+    )
+
+
+def _references_block():
+    items = "".join(
+        f'<li><a href="{u}" target="_blank" rel="noopener">{esc(t)}</a></li>'
+        for t, u in EXTERNAL_REFS
+    )
+    return (
+        '<h2>Standards and external references</h2>'
+        '<p>The figures cited in this article are drawn from the standards and testing bodies below. '
+        'Report numbers are available on request for submittals.</p>'
+        f'<ul>{items}</ul>'
+    )
+
+
+def build_article(article, cat, all_articles=None):
     """English article page at resources/{slug}.html (one level deep -> ../)."""
     title = article["title"]
     canon = f"resources/{article['id']}"
@@ -177,18 +263,30 @@ def build_article(article, cat):
             '<strong style="display:block;margin-bottom:6px;color:#1A1D20">Quick Answer</strong>'
             f'<p style="margin:0;line-height:1.8;color:#1A1D20">{esc(da)}</p></div>'
         )
+    tags = article.get("tags", [])
+    tag_html = "".join(
+        f'<a class="tag-pill" href="../resources/tag/{t}">#{esc(t)}</a>' for t in tags
+    )
+    rel = _related_block(article, all_articles or [], None)
+    refs = _references_block()
+    sub = article.get("subcategory", "")
+    sub_link = f'<a href="../resources/{cat["id"]}/{sub}">{esc(sub.replace("-", " ").title())}</a>' if sub else ""
+
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
   {_breadcrumb(cat, article)}
 </div></section>
 <div class="section"><div class="container" style="max-width:820px">
-  <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:8px">{article.get("date","")} · {esc(cat["name"]["en"])}</p>
-  <p class="article-byline" style="color:#4A5568;font-size:14px;margin-bottom:24px">By <strong>Fortune Stone</strong> &mdash; Guangdong Fortune Stone New Material Co., Ltd</p>
+  <p class="article-meta" style="color:#718096;font-size:14px;margin-bottom:8px">{article.get("date","")} &middot; {esc(cat["name"]["en"])}{(" &middot; " + sub_link) if sub_link else ""}</p>
+  {_byline(article)}
   {da_html}
   <div class="article-body">
 {linked_body}
   </div>
+  <div class="article-tags" style="margin-top:28px">{tag_html}</div>
+  {rel}
+  {refs}
   <div class="article-about" style="margin-top:36px;padding:20px;background:#f8fafc;border-left:3px solid #00A0E9;border-radius:8px">
     <h3 style="font-size:1.05rem;margin-bottom:8px">About Fortune Stone</h3>
     <p style="color:#4A5568;line-height:1.8;margin:0">Guangdong Fortune Stone New Material Co., Ltd (brand: Fortune Stone) is a professional flexible stone (MCM) manufacturer based in Huizhou, Guangdong, China. Fortune Stone supplies flexible stone wall panels and facade systems for retrofit, interior and exterior cladding, with ISO/CE/SGS certifications and global shipping.</p>
@@ -360,26 +458,127 @@ def build_hub(lang, cats):
     return head + body + GP.footer_html(lang)
 
 
+def _subcat_label(sub_id):
+    return sub_id.replace("-", " ").title()
+
+
+def build_subcategory(cat, sub_id, articles, page=1):
+    """Paginated subcategory page: resources/{cat}/{sub}.html"""
+    total = len(articles)
+    total_pages = max(1, (total + PAGE_SIZE - 1) // PAGE_SIZE)
+    page = max(1, min(page, total_pages))
+    start = (page - 1) * PAGE_SIZE
+    chunk = articles[start:start + PAGE_SIZE]
+    label = _subcat_label(sub_id)
+    canon = f"resources/{cat['id']}/{sub_id}"
+    name = f"{cat['name']['en']} — {label}"
+    cards = "\n".join(_article_card(a) for a in chunk) or "<p>Content coming soon.</p>"
+    head = _sub_head(f"{name}", f"{label} articles in the Fortune Stone flexible stone knowledge base.",
+                     canon, "{}", None)
+    body = f"""
+<section class="page-header"><div class="container">
+  <h1>{esc(name)}</h1>
+  <p style="max-width:760px;margin:0 auto">{total} articles on {esc(label.lower())} &mdash; part of the {esc(cat['name']['en'])} collection.</p>
+</div></section>
+<div class="section"><div class="container">
+  <div class="list-toolbar">
+    <span class="list-count">Showing <strong>{start+1}&ndash;{min(start+PAGE_SIZE, total)}</strong> of <strong>{total}</strong></span>
+    <a class="list-back" href="../../resources/{cat['id']}">&larr; All {esc(cat['name']['en'])}</a>
+  </div>
+  <div class="art-grid">
+{cards}
+  </div>
+</div></div>
+"""
+    return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
+
+
+def build_tag(tag_id, articles):
+    """Tag aggregation page: resources/tag/{tag}.html"""
+    label = _subcat_label(tag_id)
+    cards = "\n".join(_article_card(a) for a in articles) or "<p>No articles yet.</p>"
+    canon = f"resources/tag/{tag_id}"
+    head = _sub_head(f"#{label} — Flexible Stone Articles", f"All Fortune Stone articles tagged {label}.",
+                     canon, "{}", None)
+    body = f"""
+<section class="page-header"><div class="container">
+  <h1>#{esc(label)}</h1>
+  <p style="max-width:760px;margin:0 auto">{len(articles)} articles tagged &ldquo;{esc(label)}&rdquo; in the flexible stone knowledge base.</p>
+</div></section>
+<div class="section"><div class="container">
+  <div class="list-toolbar">
+    <span class="list-count"><strong>{len(articles)}</strong> articles</span>
+    <a class="list-back" href="../../resources">&larr; All topics</a>
+  </div>
+  <div class="art-grid">
+{cards}
+  </div>
+</div></div>
+"""
+    return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
+
+
+def build_author(author, articles):
+    """Author page: author/{id}.html"""
+    canon = f"author/{author['id']}"
+    top = sorted(articles, key=lambda a: a.get("date", ""), reverse=True)[:24]
+    cards = "\n".join(_article_card(a) for a in top)
+    knows = "".join(f"<li>{esc(k)}</li>" for k in author.get("knowsAbout", []))
+    head = _sub_head(f"{author['name']} — Fortune Stone", author.get("bio", ""), canon, "{}", None)
+    body = f"""
+<section class="page-header"><div class="container">
+  <h1>{esc(author['name'])}</h1>
+  <p style="max-width:760px;margin:0 auto">{esc(author.get('role',''))} &mdash; Fortune Stone</p>
+</div></section>
+<div class="section"><div class="container" style="max-width:900px">
+  <div class="author-card">
+    <h2>About {esc(author['name'])}</h2>
+    <p>{esc(author.get('bio',''))}</p>
+    <h3>Areas of expertise</h3>
+    <ul>{knows}</ul>
+    <h3>Contact</h3>
+    <p>Email <a href="mailto:{author.get('email','')}">{esc(author.get('email',''))}</a></p>
+    <p style="color:#64748B">Writing on flexible stone since {esc(author.get('since','2019'))} &middot; {len(articles)} published articles</p>
+  </div>
+  <h2 style="margin-top:48px">Articles by {esc(author['name'])}</h2>
+  <div class="art-grid">
+{cards}
+  </div>
+  <p style="margin-top:32px"><a href="../resources" class="btn btn-outline-dark">Browse the full knowledge base</a></p>
+</div></div>
+"""
+    return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
+
+
 def main():
+    from datetime import date as _date
     data = json.loads((ROOT / "data" / "resources.json").read_text(encoding="utf-8"))
     cats = data["categories"]
-    articles = data["articles"]
+    all_articles = data["articles"]
+    subcats = data.get("subcategories", [])
+    tags_meta = data.get("tags", [])
+    authors = data.get("authors", [])
+
+    # ── publish gate: only articles whose date <= today ──
+    today = _date.today().isoformat()
+    published = [a for a in all_articles if a.get("date", "9999") <= today]
+    future = len(all_articles) - len(published)
+    print(f"publish gate: {len(published)} live / {future} scheduled for later")
+
     by_cat = {}
     for c in cats:
-        # Newest first; stable within the same date (preserves curated order)
-        by_cat[c["id"]] = sorted(
-            [a for a in articles if a.get("category") == c["id"]],
-            key=lambda a: a.get("date", ""),
-            reverse=True,
-        )
+        items = [a for a in published if a.get("category") == c["id"]]
+        # Newest first
+        by_cat[c["id"]] = sorted(items, key=lambda a: a.get("date", ""), reverse=True)
 
+    # hub (7 languages)
     for lang in LANGS7:
         rel_dir = "" if lang == "en" else lang
         out = ROOT / rel_dir / "resources.html"
         out.write_text(build_hub(lang, cats), encoding="utf-8")
 
     # paginated category pages
-    total_pages = 0
+    cat_pages = 0
     for c in cats:
         items = by_cat[c["id"]]
         pages = max(1, (len(items) + PAGE_SIZE - 1) // PAGE_SIZE)
@@ -388,15 +587,54 @@ def main():
             out_c = ROOT / "resources" / f"{c['id']}{suffix}.html"
             out_c.parent.mkdir(parents=True, exist_ok=True)
             out_c.write_text(build_category(c, items, p), encoding="utf-8")
-            total_pages += 1
+            cat_pages += 1
 
-    for a in articles:
+    # subcategory pages
+    sub_pages = 0
+    for sc in subcats:
+        parent = sc["parent"]
+        c = next((x for x in cats if x["id"] == parent), None)
+        if not c:
+            continue
+        items = [a for a in published if a.get("category") == parent and a.get("subcategory") == sc["id"]]
+        if not items:
+            continue
+        items = sorted(items, key=lambda a: a.get("date", ""), reverse=True)
+        out = ROOT / "resources" / parent / f"{sc['id']}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(build_subcategory(c, sc["id"], items), encoding="utf-8")
+        sub_pages += 1
+
+    # tag pages
+    tag_pages = 0
+    for t in tags_meta:
+        items = [a for a in published if t["id"] in a.get("tags", [])]
+        if not items:
+            continue
+        items = sorted(items, key=lambda a: a.get("date", ""), reverse=True)
+        out = ROOT / "resources" / "tag" / f"{t['id']}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(build_tag(t["id"], items), encoding="utf-8")
+        tag_pages += 1
+
+    # author pages
+    author_pages = 0
+    for au in authors:
+        items = [a for a in published if a.get("author") == au["id"]]
+        out = ROOT / "author" / f"{au['id']}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(build_author(au, items), encoding="utf-8")
+        author_pages += 1
+
+    # article pages
+    for a in published:
         cat = next(c for c in cats if c["id"] == a["category"])
         out = ROOT / "resources" / f"{a['id']}.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(build_article(a, cat), encoding="utf-8")
+        out.write_text(build_article(a, cat, published), encoding="utf-8")
 
-    print(f"Generated resources hub (7 langs) + {total_pages} category pages + {len(articles)} articles")
+    print(f"Generated: {cat_pages} category pages, {sub_pages} subcategory pages, "
+          f"{tag_pages} tag pages, {author_pages} author pages, {len(published)} articles")
 
 
 if __name__ == "__main__":

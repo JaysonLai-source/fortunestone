@@ -1965,8 +1965,28 @@ def sitemap_xml(products):
         urls.append(f'  <url><loc>{BASE}/{lang_dir}resources.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.6</priority></url>')
     for c in res_data.get("categories", []):
         urls.append(f'  <url><loc>{BASE}/resources/{c["id"]}.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.6</priority></url>')
-    for a in res_data.get("articles", []):
+    from datetime import date as _dt
+    _today = _dt.today().isoformat()
+    _pub = [a for a in res_data.get("articles", []) if a.get("date", "9999") <= _today]
+    for a in _pub:
         urls.append(f'  <url><loc>{BASE}/resources/{a["id"]}.html</loc>{res_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>')
+    # subcategory pages
+    _subs = {}
+    for a in _pub:
+        k = (a.get("category"), a.get("subcategory"))
+        if k[0] and k[1]:
+            _subs[k] = _subs.get(k, 0) + 1
+    for (cat, sub) in _subs:
+        urls.append(f'  <url><loc>{BASE}/resources/{cat}/{sub}.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.5</priority></url>')
+    # tag pages
+    _tags = set()
+    for a in _pub:
+        for tg in a.get("tags", []):
+            _tags.add(tg)
+    for tg in sorted(_tags):
+        urls.append(f'  <url><loc>{BASE}/resources/tag/{tg}.html</loc>{res_tag}<changefreq>weekly</changefreq><priority>0.4</priority></url>')
+    # author page
+    urls.append(f'  <url><loc>{BASE}/author/jayson-lai.html</loc>{res_tag}<changefreq>monthly</changefreq><priority>0.5</priority></url>')
     for f in ("llms.txt", "llms-full.txt"):
         lm = _lastmod(f)
         lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
