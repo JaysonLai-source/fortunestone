@@ -60,7 +60,7 @@ def _sub_head(title, desc, canon, schema, full_title=None):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=17">
+<link rel="stylesheet" href="../css/style.css?v=23">
 <meta property="og:title" content="{page_title}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{BASE}/images/logo-icon.png">
@@ -197,28 +197,113 @@ def build_article(article, cat):
     return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
 
 
-def build_category(cat, articles):
-    """English category listing page at resources/{cat}.html."""
-    canon = f"resources/{cat['id']}"
-    cards = []
-    for a in articles:
-        cards.append(
-            f'<div class="project-card"><div class="project-info">'
-            f'<h3><a href="../resources/{a["id"]}">{esc(a["title"])}</a></h3>'
-            f'<p style="color:#718096;font-size:13px;margin:6px 0">{a.get("date","")}</p>'
-            f'<p>{esc(a.get("summary",""))}</p></div></div>')
-    cards_html = "\n".join(cards) or "<p>Content coming soon.</p>"
-    head = _sub_head(cat["name"]["en"], cat.get("desc", {}).get("en", ""), canon, "{}", cat.get("seo_title_en"))
+PAGE_SIZE = 24
+
+
+def _read_time(text):
+    """Rough reading time in minutes (200 wpm)."""
+    import re as _re
+    words = len(_re.findall(r"[A-Za-z0-9\u4e00-\u9fff]+", text or ""))
+    return max(1, round(words / 200))
+
+
+def _article_card(a):
+    """One tidy article card."""
+    summary = esc(a.get("summary", ""))[:220]
+    rt = _read_time(a.get("body", ""))
+    date = a.get("date", "")
+    return (
+        f'<article class="art-card">'
+        f'<div class="art-card-body">'
+        f'<div class="art-card-meta"><span>{esc(date)}</span><span class="art-dot"></span><span>{rt} min read</span></div>'
+        f'<h3 class="art-card-title"><a href="../resources/{a["id"]}">{esc(a["title"])}</a></h3>'
+        f'<p class="art-card-summary">{summary}</p>'
+        f'<a class="art-card-more" href="../resources/{a["id"]}">Read article <span aria-hidden="true">&rarr;</span></a>'
+        f'</div></article>'
+    )
+
+
+def _pagination(cat_id, page, total_pages, total_items):
+    """Prev / numbers / Next, with rel prev+next hints."""
+    if total_pages <= 1:
+        return ""
+    def url(p):
+        return f"../resources/{cat_id}" if p == 1 else f"../resources/{cat_id}-p{p}"
+
+    parts = ['<nav class="pagination" aria-label="Pagination">']
+    # Prev
+    if page > 1:
+        parts.append(f'<a class="page-btn page-prev" href="{url(page-1)}" rel="prev">&larr; Prev</a>')
+    else:
+        parts.append('<span class="page-btn page-prev is-disabled">&larr; Prev</span>')
+
+    # Numbers (windowed)
+    window = set()
+    for p in (1, 2, total_pages - 1, total_pages, page - 1, page, page + 1):
+        if 1 <= p <= total_pages:
+            window.add(p)
+    prev = 0
+    for p in sorted(window):
+        if prev and p - prev > 1:
+            parts.append('<span class="page-ellipsis">&hellip;</span>')
+        cls = "page-btn page-num is-active" if p == page else "page-btn page-num"
+        parts.append(f'<a class="{cls}" href="{url(p)}"{" aria-current=\"page\"" if p == page else ""}>{p}</a>')
+        prev = p
+
+    # Next
+    if page < total_pages:
+        parts.append(f'<a class="page-btn page-next" href="{url(page+1)}" rel="next">Next &rarr;</a>')
+    else:
+        parts.append('<span class="page-btn page-next is-disabled">Next &rarr;</span>')
+    parts.append("</nav>")
+    return "".join(parts)
+
+
+def build_category(cat, articles, page=1):
+    """English category listing, paginated. Page 1 -> resources/{cat}.html,
+    page N -> resources/{cat}-pN.html."""
+    total = len(articles)
+    total_pages = max(1, (total + PAGE_SIZE - 1) // PAGE_SIZE)
+    page = max(1, min(page, total_pages))
+    start = (page - 1) * PAGE_SIZE
+    chunk = articles[start:start + PAGE_SIZE]
+
+    canon = f"resources/{cat['id']}" if page == 1 else f"resources/{cat['id']}-p{page}"
+    cards_html = "\n".join(_article_card(a) for a in chunk) or "<p>Content coming soon.</p>"
+
+    # rel prev/next for SEO
+    rel_links = ""
+    if page > 1:
+        prev_url = f"https://www.fortuneflexiblestone.com/resources/{cat['id']}" if page == 2 else f"https://www.fortuneflexiblestone.com/resources/{cat['id']}-p{page-1}"
+        rel_links += f'<link rel="prev" href="{prev_url}">'
+    if page < total_pages:
+        rel_links += f'<link rel="next" href="https://www.fortuneflexiblestone.com/resources/{cat['id']}-p{page+1}">'
+
+    shown_from = start + 1 if total else 0
+    shown_to = min(start + PAGE_SIZE, total)
+    page_label = f" &mdash; Page {page} of {total_pages}" if total_pages > 1 else ""
+    seo_title = (cat.get("seo_title_en") or cat["name"]["en"]) + (f" (Page {page})" if page > 1 else "")
+
+    head = _sub_head(seo_title, cat.get("desc", {}).get("en", ""), canon, "{}", None)
+    # inject rel links into <head>
+    if rel_links:
+        head = head.replace("</head>", rel_links + "\n</head>", 1)
+
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(cat.get("h1_en") or cat['name']['en'])}</h1>
-  <p style="max-width:760px;color:#4A5568">{esc(cat.get('desc', {}).get('en', ''))}</p>
+  <p style="max-width:760px;color:#4A5568;margin:0 auto">{esc(cat.get('desc', {}).get('en', ''))}</p>
   {_breadcrumb(cat)}
 </div></section>
 <div class="section"><div class="container">
-  <div class="project-grid">
+  <div class="list-toolbar">
+    <span class="list-count">Showing <strong>{shown_from}&ndash;{shown_to}</strong> of <strong>{total}</strong> articles{page_label}</span>
+    <a class="list-back" href="../resources">&larr; All categories</a>
+  </div>
+  <div class="art-grid">
 {cards_html}
   </div>
+  {_pagination(cat['id'], page, total_pages, total)}
 </div></div>
 """
     return head + "<main class=\"page-main\">" + _en_header() + body + _en_footer()
@@ -229,31 +314,47 @@ def build_hub(lang, cats):
     cfg = GP.LANGS[lang]
     canon = "resources" if lang == "en" else f"{lang}/resources"
     title = cfg["nav"][7][0]
+
+    # article counts per category
+    try:
+        _data = json.loads((ROOT / "data" / "resources.json").read_text(encoding="utf-8"))
+        counts = {}
+        for a in _data["articles"]:
+            counts[a.get("category")] = counts.get(a.get("category"), 0) + 1
+        total_articles = len(_data["articles"])
+    except Exception:
+        counts, total_articles = {}, 0
+
     cards = []
     for c in cats:
         name = c["name"].get(lang, c["name"]["en"])
         desc = c.get("desc", {}).get(lang, c.get("desc", {}).get("en", ""))
         href = f"resources/{c['id']}" if lang == "en" else f"../resources/{c['id']}"
+        n = counts.get(c["id"], 0)
         cards.append(
-            f'<div class="project-card"><div class="project-info">'
-            f'<h3><a href="{href}">{esc(name)}</a></h3>'
-            f'<p>{esc(desc)}</p></div></div>')
+            f'<a class="hub-card" href="{href}">'
+            f'<div class="hub-card-top"><span class="hub-count">{n} articles</span></div>'
+            f'<h3>{esc(name)}</h3>'
+            f'<p>{esc(desc)}</p>'
+            f'<span class="hub-card-more">Browse <span aria-hidden="true">&rarr;</span></span>'
+            f'</a>')
     cards_html = "\n".join(cards)
     head = GP.head_html(lang, f"{title} | Fortune Stone",
                         "Knowledge base for flexible stone: facade retrofit, installation, technology, project case studies and global market solutions.",
                         canon, "{}")
+    sub = cfg.get('resources_sub', 'Flexible stone knowledge base: facade retrofit, installation guides, technology, project case studies and global market solutions.')
     body = f"""
 <section class="page-header"><div class="container">
   <h1>{esc(title)}</h1>
-  <p style="max-width:760px;color:#4A5568">{esc(cfg.get('resources_sub', 'Flexible stone knowledge base: facade retrofit, installation guides, technology, project case studies and global market solutions.'))}</p>
+  <p style="max-width:760px;color:#4A5568;margin:0 auto">{esc(sub)}</p>
+  <p class="hub-total">{total_articles} articles across {len(cats)} categories</p>
 </div></section>
 <div class="section"><div class="container">
-  <div class="project-grid">
+  <div class="hub-grid">
 {cards_html}
   </div>
 </div></div>
 """
-    # head already includes <main> + header_html; footer_html closes </main>
     return head + body + GP.footer_html(lang)
 
 
@@ -270,10 +371,17 @@ def main():
         out = ROOT / rel_dir / "resources.html"
         out.write_text(build_hub(lang, cats), encoding="utf-8")
 
+    # paginated category pages
+    total_pages = 0
     for c in cats:
-        out_c = ROOT / "resources" / f"{c['id']}.html"
-        out_c.parent.mkdir(parents=True, exist_ok=True)
-        out_c.write_text(build_category(c, by_cat[c["id"]]), encoding="utf-8")
+        items = by_cat[c["id"]]
+        pages = max(1, (len(items) + PAGE_SIZE - 1) // PAGE_SIZE)
+        for p in range(1, pages + 1):
+            suffix = "" if p == 1 else f"-p{p}"
+            out_c = ROOT / "resources" / f"{c['id']}{suffix}.html"
+            out_c.parent.mkdir(parents=True, exist_ok=True)
+            out_c.write_text(build_category(c, items, p), encoding="utf-8")
+            total_pages += 1
 
     for a in articles:
         cat = next(c for c in cats if c["id"] == a["category"])
@@ -281,7 +389,7 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(build_article(a, cat), encoding="utf-8")
 
-    print(f"Generated resources hub (7 langs) + {len(cats)} categories + {len(articles)} articles")
+    print(f"Generated resources hub (7 langs) + {total_pages} category pages + {len(articles)} articles")
 
 
 if __name__ == "__main__":
