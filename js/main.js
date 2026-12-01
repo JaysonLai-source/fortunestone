@@ -330,3 +330,53 @@ document.addEventListener('DOMContentLoaded', () => {
 
   jobs.forEach(function (j) { io.observe(j.el); });
 })();
+
+/* == GSAP ScrollTrigger reveals == */
+(function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Elements that get a reveal
+  var sel = [
+    '.section-label',
+    '.section-title',
+    '.section-subtitle',
+    '.adv-card',
+    '.stat-item',
+    '.app-card',
+    '.cert-card',
+    '.factory-card',
+    '.hub-card',
+    '.art-card',
+    '.page-header h1',
+    '.page-header p'
+  ].join(',');
+
+  gsap.utils.toArray(sel).forEach(function (el) {
+    // skip elements already animated by split-text
+    if (el.closest('.split-text') || el.classList.contains('split-text')) return;
+    gsap.from(el, {
+      y: 26,
+      opacity: 0,
+      duration: 0.85,
+      ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+    });
+  });
+
+  // Subtle parallax on hero background
+  var heroBg = document.querySelector('.hero-bg img');
+  if (heroBg) {
+    gsap.to(heroBg, {
+      yPercent: 12,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+  }
+
+  // Refresh after images load so triggers are positioned correctly
+  window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+})();

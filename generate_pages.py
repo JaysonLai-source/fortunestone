@@ -433,7 +433,7 @@ def head_html(lang, title, desc, canon, schema):
 <meta name="keywords" content="{SITE_KEYWORDS[lang]}">
 <link rel="canonical" href="{BASE}{"/" + cfg["dir"] if cfg["dir"] else ""}/{canon}">
 {chr(10).join(alts)}
-<link rel="stylesheet" href="{rel}css/style.css?v=26">
+<link rel="stylesheet" href="{rel}css/style.css?v=27">
 <link rel="alternate" type="application/rss+xml" title="Fortune Stone RSS" href="{BASE}/feed.xml">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -507,7 +507,7 @@ def footer_html(lang):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">{cfg['wa_btn']}</a>
 </div>
 
-<script src="{rel}js/lenis.min.js?v=1" defer></script><script src="{rel}js/main.js?v=15" defer></script>
+<script src="{rel}js/gsap.min.js?v=1" defer></script><script src="{rel}js/ScrollTrigger.min.js?v=1" defer></script><script src="{rel}js/lenis.min.js?v=1" defer></script><script src="{rel}js/main.js?v=16" defer></script>
 </body>
 </html>
 """

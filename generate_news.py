@@ -193,7 +193,7 @@ def page_html(item, content_html, series_html=""):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="../css/style.css?v=26">
+<link rel="stylesheet" href="../css/style.css?v=27">
 
 <meta property="og:title" content="{esc(title)} | Fortune Stone News">
 <meta property="og:description" content="{esc(summary)}">
@@ -285,7 +285,7 @@ def page_html(item, content_html, series_html=""):
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">Start Chat &rarr;</a>
 </div>
 
-<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=15" defer></script>
+<script src="../js/gsap.min.js?v=1" defer></script><script src="../js/ScrollTrigger.min.js?v=1" defer></script><script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=16" defer></script>
 </body>
 </html>
 """

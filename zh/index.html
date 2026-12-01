@@ -730,6 +730,164 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
   .nav-links .dropdown a{padding:6px 0;font-size:0.85rem;color:#718096}
 }
 
+
+/* ═══════════════════════════════════════════════════════════════
+   PREMIUM VISUAL LAYER
+   1. grain overlay   2. glassmorphism   3. layered shadows
+   4. large radius + whitespace   5. hairline dividers + small labels
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Design tokens ───────────────────────────────────────────── */
+:root{
+  --r-card:18px;
+  --r-lg:24px;
+  --r-pill:999px;
+  --sh-1:0 1px 2px rgba(10,37,64,.04);
+  --sh-2:0 1px 2px rgba(10,37,64,.04), 0 4px 12px rgba(10,37,64,.05);
+  --sh-3:0 2px 6px rgba(10,37,64,.05), 0 12px 32px rgba(10,37,64,.07);
+  --sh-4:0 4px 12px rgba(10,37,64,.06), 0 24px 60px rgba(10,37,64,.10);
+  --hairline:1px solid #EEF2F6;
+}
+
+/* ── 1. GRAIN / NOISE OVERLAY ────────────────────────────────── */
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:9998;
+  opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat:repeat;
+  mix-blend-mode:multiply;
+}
+@media(prefers-reduced-motion:reduce){
+  body::after{display:none}
+}
+
+/* ── 2. GLASSMORPHISM ────────────────────────────────────────── */
+.site-header{
+  background:rgba(255,255,255,.72)!important;
+  backdrop-filter:saturate(180%) blur(20px)!important;
+  -webkit-backdrop-filter:saturate(180%) blur(20px)!important;
+  border-bottom:1px solid rgba(10,37,64,.06)!important;
+  box-shadow:0 1px 0 rgba(10,37,64,.03), 0 8px 28px rgba(10,37,64,.05);
+  transition:background-color .35s ease, box-shadow .35s ease;
+}
+.site-header.scrolled{
+  background:rgba(255,255,255,.86)!important;
+  box-shadow:0 1px 0 rgba(10,37,64,.06), 0 12px 36px rgba(10,37,64,.09);
+}
+/* glass surface used by hero quick-answer boxes, mobile menu, etc. */
+.glass{
+  background:rgba(255,255,255,.62);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:var(--sh-3);
+}
+
+/* ── 3. SOFT LAYERED SHADOWS on cards ────────────────────────── */
+.product-card,
+.project-card,
+.app-card,
+.adv-card,
+.expo-card,
+.cert-card,
+.blog-card,
+.news-card,
+.resource-card,
+.art-card,
+.hub-card,
+.factory-card,
+.stat-item{
+  box-shadow:var(--sh-2);
+  transition:transform .35s cubic-bezier(.22,.61,.36,1),
+             box-shadow .35s cubic-bezier(.22,.61,.36,1),
+             border-color .35s ease;
+}
+.product-card:hover,
+.project-card:hover,
+.app-card:hover,
+.adv-card:hover,
+.expo-card:hover,
+.cert-card:hover,
+.blog-card:hover,
+.news-card:hover,
+.resource-card:hover,
+.art-card:hover,
+.hub-card:hover,
+.factory-card:hover{
+  box-shadow:var(--sh-4);
+}
+
+/* ── 4. LARGE RADIUS + GENEROUS WHITESPACE ───────────────────── */
+.product-card,
+.project-card,
+.app-card,
+.adv-card,
+.expo-card,
+.cert-card,
+.blog-card,
+.news-card,
+.resource-card,
+.art-card,
+.hub-card,
+.factory-card{
+  border-radius:var(--r-card)!important;
+  overflow:hidden;
+}
+.stat-item{border-radius:var(--r-card)!important}
+.btn{border-radius:var(--r-pill)!important}
+.section{padding:clamp(72px, 8.5vw, 120px) 0}
+.section .container > h2,
+.section .container > .section-title{margin-bottom:clamp(28px, 3vw, 44px)}
+
+/* Card inner padding breathes more */
+.product-info,.project-info,.art-card-body,.app-info{padding:24px 24px 22px!important}
+.hub-card{padding:28px 26px 24px!important}
+
+/* ── 5. HAIRLINE DIVIDERS + SMALL LABELS ─────────────────────── */
+.section + .section{border-top:var(--hairline)}
+.page-header{border-bottom:var(--hairline)}
+
+/* small uppercase label */
+.section-label,
+.eyebrow,
+.kicker{
+  display:inline-block;
+  font-size:.72rem!important;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#00A0E9;
+  margin-bottom:.7rem;
+}
+/* tighten the section title next to its label */
+.section-label + .section-title,
+.eyebrow + h2{margin-top:.2rem}
+
+/* thin divider utility */
+.hairline{
+  border:0;
+  border-top:var(--hairline);
+  margin:clamp(36px,4vw,56px) 0;
+}
+
+/* ── Micro-polish: link underline offset ─────────────────────── */
+.content a,
+.article-body a{
+  text-underline-offset:3px;
+  text-decoration-thickness:1.5px;
+}
+
+/* ── Mobile ──────────────────────────────────────────────────── */
+@media(max-width:768px){
+  .section{padding:56px 0}
+  .product-info,.project-info,.art-card-body,.app-info{padding:18px 18px 16px!important}
+  .hub-card{padding:22px 20px 20px!important}
+}
+
 </style>
 <link rel="alternate" type="application/rss+xml" title="Fortune Stone RSS" href="https://www.fortuneflexiblestone.com/feed.xml">
 <script type="application/ld+json">
@@ -1305,6 +1463,6 @@ html[dir=""rtl""] .project-card { direction: rtl; text-align: right; }
   <a href="https://wa.me/8613927320985" target="_blank" class="btn btn-whatsapp">开始聊天 →</a>
 </div>
 
-<script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=15" defer></script>
+<script src="../js/gsap.min.js?v=1" defer></script><script src="../js/ScrollTrigger.min.js?v=1" defer></script><script src="../js/lenis.min.js?v=1" defer></script><script src="../js/main.js?v=16" defer></script>
 </body>
 </html>
