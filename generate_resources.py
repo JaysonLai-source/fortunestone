@@ -364,7 +364,12 @@ def main():
     articles = data["articles"]
     by_cat = {}
     for c in cats:
-        by_cat[c["id"]] = [a for a in articles if a.get("category") == c["id"]]
+        # Newest first; stable within the same date (preserves curated order)
+        by_cat[c["id"]] = sorted(
+            [a for a in articles if a.get("category") == c["id"]],
+            key=lambda a: a.get("date", ""),
+            reverse=True,
+        )
 
     for lang in LANGS7:
         rel_dir = "" if lang == "en" else lang
