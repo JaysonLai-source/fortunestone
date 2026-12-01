@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (window.matchMedia && window.matchMedia('(max-width: 768px), (prefers-reduced-motion: reduce)').matches) return;
     const skip = '.product-card, .project-card, .app-card, .blog-card, .cert-card, .factory-card, .site-footer, .site-header, .float-wa-popup, .faq-item';
     const els = [];
-    document.querySelectorAll('h1, h2, h3, .section-label, .section-subtitle, p').forEach(function(el) {
+    document.querySelectorAll('h1, h2, h3, .section-label').forEach(function(el) {
       if (el.closest(skip)) return;
       els.push(el);
     });
@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
       el.classList.add('split-text');
       el.setAttribute('aria-label', text);
       el.textContent = '';
-      const byWord = el.tagName === 'P';
+      const byWord = false;
       const delay = el.dataset.splitDelay ? parseFloat(el.dataset.splitDelay) : (byWord ? 0.06 : 0.025);
       const units = byWord ? text.split(/\s+/).filter(Boolean) : [...text];
       units.forEach(function(u, i) {
@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
   jobs.forEach(function (j) { io.observe(j.el); });
 })();
 
-/* == GSAP ScrollTrigger reveals == */
+/* == GSAP ScrollTrigger reveals (cards only — text uses split-text) == */
 (function () {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -339,11 +339,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   gsap.registerPlugin(ScrollTrigger);
 
-  // Elements that get a reveal
   var sel = [
-    '.section-label',
-    '.section-title',
-    '.section-subtitle',
     '.adv-card',
     '.stat-item',
     '.app-card',
@@ -351,32 +347,28 @@ document.addEventListener('DOMContentLoaded', () => {
     '.factory-card',
     '.hub-card',
     '.art-card',
-    '.page-header h1',
-    '.page-header p'
+    '.expo-card'
   ].join(',');
 
   gsap.utils.toArray(sel).forEach(function (el) {
-    // skip elements already animated by split-text
-    if (el.closest('.split-text') || el.classList.contains('split-text')) return;
     gsap.from(el, {
-      y: 26,
+      y: 24,
       opacity: 0,
-      duration: 0.85,
+      duration: 0.8,
       ease: 'power3.out',
-      scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+      scrollTrigger: { trigger: el, start: 'top 92%', once: true }
     });
   });
 
-  // Subtle parallax on hero background
+  // Subtle parallax on the hero background image only
   var heroBg = document.querySelector('.hero-bg img');
   if (heroBg) {
     gsap.to(heroBg, {
-      yPercent: 12,
+      yPercent: 10,
       ease: 'none',
       scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
     });
   }
 
-  // Refresh after images load so triggers are positioned correctly
   window.addEventListener('load', function () { ScrollTrigger.refresh(); });
 })();
