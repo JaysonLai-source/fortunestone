@@ -129,7 +129,7 @@ def _en_footer():
   </div>
 </footer>
 <script src="../js/lenis.min.js?v=1" defer></script>
-<script src="../js/main.js?v=12" defer></script>
+<script src="../js/main.js?v=13" defer></script>
 </body>
 </html>
 """

@@ -215,3 +215,47 @@ document.addEventListener('DOMContentLoaded', () => {
 
   window.__lenis = lenis;
 })();
+
+/* == Magnetic buttons (desktop only) == */
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var touch = window.matchMedia && window.matchMedia('(hover: none)').matches;
+  if (reduce || touch) return;
+
+  var STRENGTH = 0.30;   // how strongly the button follows the cursor
+  var MAX = 10;          // max displacement in px
+
+  function clamp(v) { return Math.max(-MAX, Math.min(MAX, v)); }
+
+  document.querySelectorAll('.btn').forEach(function (btn) {
+    var raf = null;
+    var tx = 0, ty = 0;
+
+    function apply() {
+      btn.style.transition = 'transform 0.12s ease-out';
+      btn.style.transform = 'translate(' + tx.toFixed(2) + 'px,' + ty.toFixed(2) + 'px)';
+      raf = null;
+    }
+
+    btn.addEventListener('mousemove', function (e) {
+      var r = btn.getBoundingClientRect();
+      var cx = r.left + r.width / 2;
+      var cy = r.top + r.height / 2;
+      tx = clamp((e.clientX - cx) * STRENGTH);
+      ty = clamp((e.clientY - cy) * STRENGTH);
+      if (!raf) raf = requestAnimationFrame(apply);
+    });
+
+    btn.addEventListener('mouseleave', function () {
+      if (raf) { cancelAnimationFrame(raf); raf = null; }
+      tx = 0; ty = 0;
+      btn.style.transition = 'transform 0.55s cubic-bezier(.16,1,.3,1)';
+      btn.style.transform = 'translate(0,0)';
+      // clear inline transform after the spring completes
+      setTimeout(function () {
+        btn.style.transition = '';
+        btn.style.transform = '';
+      }, 600);
+    });
+  });
+})();
