@@ -102,3 +102,28 @@
 /zh/ko/* /ko/:splat 301
 /ru/ko/ /ko/ 301
 /ru/ko/* /ko/:splat 301
+
+# --- thin-article redirects (auto) ---
+/resources/facade-retrofit-path-1-direct /resources/facade-retrofit/over-cladding 301
+/resources/facade-retrofit-path-2-treatment /resources/facade-retrofit/diagnosis 301
+/resources/facade-retrofit-path-3-reconstruction /resources/facade-retrofit/diagnosis 301
+/resources/facade-retrofit-six-modules /resources/facade-retrofit/waterproofing 301
+/resources/facade-retrofit-four-matches /resources/facade-retrofit/cost 301
+/resources/facade-retrofit-cost-breakdown /resources/facade-retrofit/cost 301
+/resources/facade-retrofit-schedule /resources/facade-retrofit/cost 301
+/resources/case-hotel-facade-seoul /resources/case-studies/hotel 301
+/resources/facade-retrofit-scaffolding /resources/facade-retrofit/phasing 301
+/resources/case-moscow-office-winter /resources/case-studies/office 301
+/resources/facade-retrofit-occupied /resources/facade-retrofit/phasing 301
+/resources/case-lagos-hotel-no-crane /resources/case-studies/hotel 301
+/resources/facade-retrofit-heritage /resources/facade-retrofit/diagnosis 301
+/resources/case-singapore-hospital-corridor /resources/case-studies/hospital 301
+/resources/facade-retrofit-school /resources/facade-retrofit/cost 301
+/resources/case-fiji-resort-salt /resources/case-studies/hotel 301
+/resources/facade-retrofit-hospital /resources/facade-retrofit/phasing 301
+/resources/installation-step-8-cleaning /resources/installation/adhesive 301
+/resources/case-porto-heritage /resources/case-studies/heritage 301
+/resources/facade-retrofit-hotel /resources/facade-retrofit/diagnosis 301
+/resources/case-shanghai-school-45days /resources/case-studies/school 301
+/resources/facade-retrofit-office /resources/facade-retrofit/diagnosis 301
+/resources/case-dubai-villa-curved /resources/case-studies/residential 301
